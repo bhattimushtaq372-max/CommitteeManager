@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/winnerCard"
+    android:layout_width="@dimen/_217sdp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_winner_frame"
+    android:elevation="@dimen/_8sdp"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/_12sdp"
+    android:paddingTop="@dimen/_18sdp"
+    android:paddingBottom="@dimen/_22sdp">
+
+    <TextView
+        android:id="@+id/tvCardCommittee"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_3sdp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.15"
+        android:maxLines="1"
+        android:textAllCaps="true"
+        android:textColor="?attr/brand900"
+        android:textSize="@dimen/_10ssp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        tools:text="Family Committee"
+        tools:visibility="visible" />
+
+    <ImageView
+        android:layout_width="@dimen/_25sdp"
+        android:layout_height="@dimen/_20sdp"
+        android:src="@drawable/ic_crown_gold"
+        tools:ignore="ContentDescription" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="serif"
+        android:letterSpacing="0.25"
+        android:text="@string/winner_label"
+        android:textColor="?attr/brand900"
+        android:textSize="@dimen/_14ssp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="@dimen/_23sdp"
+            android:layout_height="@dimen/_60sdp"
+            android:src="@drawable/ic_laurel"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvCardName"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_60sdp"
+            android:layout_weight="1"
+            android:autoSizeMaxTextSize="@dimen/_42ssp"
+            android:autoSizeMinTextSize="@dimen/_17ssp"
+            android:autoSizeTextType="uniform"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:maxLines="1"
+            android:textColor="?attr/brand900"
+            android:textStyle="bold"
+            tools:text="Ali" />
+
+        <ImageView
+            android:layout_width="@dimen/_23sdp"
+            android:layout_height="@dimen/_60sdp"
+            android:scaleX="-1"
+            android:src="@drawable/ic_laurel"
+            tools:ignore="ContentDescription" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvCardMonth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="?attr/brand900"
+        android:textSize="@dimen/_13ssp"
+        tools:text="Month 8 · Aug 2027" />
+
+    <TextView
+        android:id="@+id/tvCardAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:fontFamily="sans-serif"
+        android:textColor="?attr/brand900"
+        android:textSize="@dimen/_14ssp"
+        android:textStyle="bold"
+        tools:text="Receives Rs 10,000" />
+
+    <TextView
+        android:id="@+id/tvCardFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:fontFamily="serif"
+        android:letterSpacing="0.2"
+        android:text="@string/qura_draw_caps"
+        android:textColor="?attr/brand900"
+        android:textSize="@dimen/_9ssp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        tools:visibility="visible" />
+</LinearLayout>

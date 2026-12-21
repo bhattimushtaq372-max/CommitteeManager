@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Reports and backups shared through the share sheet -->
+    <cache-path
+        name="exports"
+        path="exports/" />
+    <files-path
+        name="backups"
+        path="backups/" />
+</paths>

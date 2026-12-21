@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/_2sdp"
+    android:layout_marginTop="@dimen/_3sdp"
+    android:layout_marginBottom="@dimen/_7sdp"
+    android:background="@drawable/bg_language_row"
+    android:clickable="true"
+    android:elevation="@dimen/_2sdp"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:paddingStart="@dimen/_12sdp"
+    android:paddingTop="@dimen/_12sdp"
+    android:paddingEnd="@dimen/_8sdp"
+    android:paddingBottom="@dimen/_10sdp">
+
+    <FrameLayout
+        android:id="@+id/iconContainer"
+        android:layout_width="@dimen/_42sdp"
+        android:layout_height="@dimen/_42sdp"
+        android:background="@drawable/bg_icon_circle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imgCommitteeIcon"
+            android:layout_width="@dimen/_22sdp"
+            android:layout_height="@dimen/_22sdp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_family"
+            app:tint="?attr/appInkBrand"
+            tools:ignore="ContentDescription" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvCommitteeName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginEnd="@dimen/_7sdp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif"
+        android:maxLines="1"
+        android:textColor="?attr/appInk"
+        android:textSize="@dimen/_13ssp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/tvStatusBadge"
+        app:layout_constraintStart_toEndOf="@+id/iconContainer"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Family Committee" />
+
+    <TextView
+        android:id="@+id/tvStatusBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_badge_active"
+        android:fontFamily="sans-serif-medium"
+        android:paddingHorizontal="@dimen/_8sdp"
+        android:paddingVertical="@dimen/_2sdp"
+        android:text="@string/active"
+        android:textColor="@color/status_paid_text"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintBottom_toBottomOf="@+id/tvCommitteeName"
+        app:layout_constraintEnd_toStartOf="@+id/imgChevron"
+        app:layout_constraintTop_toTopOf="@+id/tvCommitteeName" />
+
+    <ImageView
+        android:id="@+id/imgChevron"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_height="@dimen/_18sdp"
+        android:layout_marginStart="@dimen/_3sdp"
+        android:src="@drawable/ic_arrow_right"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="?attr/appInk"
+        tools:ignore="ContentDescription" />
+
+    <TextView
+        android:id="@+id/tvCommitteeDetails"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_muted"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintEnd_toEndOf="@+id/tvStatusBadge"
+        app:layout_constraintStart_toStartOf="@+id/tvCommitteeName"
+        app:layout_constraintTop_toBottomOf="@+id/tvCommitteeName"
+        tools:text="Rs 10,000 / month • Next: 5 Jan" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_5sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:max="100"
+        android:progressDrawable="@drawable/bg_progress_bar_yellow"
+        app:layout_constraintBottom_toBottomOf="@+id/tvPaidPercent"
+        app:layout_constraintEnd_toStartOf="@+id/tvPaidPercent"
+        app:layout_constraintStart_toStartOf="@+id/tvCommitteeName"
+        app:layout_constraintTop_toTopOf="@+id/tvPaidPercent"
+        tools:progress="75" />
+
+    <TextView
+        android:id="@+id/tvPaidPercent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_7sdp"
+        android:fontFamily="sans-serif"
+        android:textColor="?attr/appInk"
+        android:textSize="@dimen/_10ssp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/tvStatusBadge"
+        app:layout_constraintTop_toBottomOf="@+id/tvCommitteeDetails"
+        tools:text="75% Paid" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/appBg"
+    tools:context=".ui.committee.CommitteeDetailsActivity">
+
+    <View
+        android:id="@+id/headerBackground"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_header_gradient"
+        app:layout_constraintBottom_toBottomOf="@+id/headerAnchor"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <View
+        android:id="@+id/statusBarSpace"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_20sdp"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Title row -->
+    <LinearLayout
+        android:id="@+id/layoutTitle"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_53sdp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_13sdp"
+        app:layout_constraintTop_toBottomOf="@+id/statusBarSpace">
+
+        <FrameLayout
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/_33sdp"
+            android:layout_height="@dimen/_33sdp"
+            android:background="@drawable/bg_circle_white"
+            android:clickable="true"
+            android:contentDescription="@string/back"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/_17sdp"
+                android:layout_height="@dimen/_17sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_chevron_left"
+                app:tint="?attr/appInk"
+                tools:ignore="ContentDescription" />
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/ivHeaderIcon"
+            android:layout_width="@dimen/_33sdp"
+            android:layout_height="@dimen/_27sdp"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:src="@drawable/ic_header_people_light"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/tvCommitteeName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif"
+            android:maxLines="1"
+            android:textColor="?attr/onBrand"
+            android:textSize="@dimen/_18ssp"
+            android:textStyle="bold"
+            tools:text="Family Committee" />
+    </LinearLayout>
+
+    <!-- Stats -->
+    <LinearLayout
+        android:id="@+id/cardHeaderStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_13sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:background="@drawable/bg_stats_panel"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingVertical="@dimen/_10sdp"
+        app:layout_constraintTop_toBottomOf="@+id/layoutTitle">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.1"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/_7sdp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:text="@string/total_pot_label"
+                            android:textColor="?attr/brand100"
+                            android:textSize="@dimen/_10ssp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvTotalPot"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_23sdp"
+                        android:layout_marginTop="@dimen/_3sdp"
+                        android:autoSizeMaxTextSize="@dimen/_17ssp"
+                        android:autoSizeMinTextSize="@dimen/_10ssp"
+                        android:autoSizeTextType="uniform"
+                        android:fontFamily="sans-serif"
+                        android:maxLines="1"
+                        android:textColor="?attr/accent500"
+                        android:textStyle="bold"
+                        tools:text="12" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="@dimen/_1sdp"
+                    android:layout_height="@dimen/_33sdp"
+                    android:background="#33FFFFFF" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/_7sdp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="@dimen/_12sdp"
+                            android:layout_height="@dimen/_12sdp"
+                            android:layout_marginEnd="@dimen/_3sdp"
+                            android:src="@drawable/ic_people_outline"
+                            app:tint="?attr/accent500"
+                            tools:ignore="ContentDescription" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:text="@string/members_label"
+                            android:textColor="?attr/brand100"
+                            android:textSize="@dimen/_10ssp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvMembersCount"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_23sdp"
+                        android:layout_marginTop="@dimen/_3sdp"
+                        android:autoSizeMaxTextSize="@dimen/_17ssp"
+                        android:autoSizeMinTextSize="@dimen/_10ssp"
+                        android:autoSizeTextType="uniform"
+                        android:fontFamily="sans-serif"
+                        android:maxLines="1"
+                        android:textColor="?attr/onBrand"
+                        android:textStyle="bold"
+                        tools:text="12" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="@dimen/_1sdp"
+                    android:layout_height="@dimen/_33sdp"
+                    android:background="#33FFFFFF" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/_7sdp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <ImageView
+                            android:layout_width="@dimen/_12sdp"
+                            android:layout_height="@dimen/_12sdp"
+                            android:layout_marginEnd="@dimen/_3sdp"
+                            android:src="@drawable/ic_calendar_outline"
+                            app:tint="?attr/accent500"
+                            tools:ignore="ContentDescription" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:maxLines="1"
+                            android:text="@string/months_left_label"
+                            android:textColor="?attr/brand100"
+                            android:textSize="@dimen/_10ssp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvMonthsLeft"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_23sdp"
+                        android:layout_marginTop="@dimen/_3sdp"
+                        android:autoSizeMaxTextSize="@dimen/_17ssp"
+                        android:autoSizeMinTextSize="@dimen/_10ssp"
+                        android:autoSizeTextType="uniform"
+                        android:fontFamily="sans-serif"
+                        android:maxLines="1"
+                        android:textColor="?attr/onBrand"
+                        android:textStyle="bold"
+                        tools:text="12" />
+                </LinearLayout>
+    </LinearLayout>
+
+    <Space
+        android:id="@+id/headerAnchor"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_1sdp"
+        android:layout_marginTop="@dimen/_33sdp"
+        app:layout_constraintTop_toBottomOf="@+id/cardHeaderStats" />
+
+    <!-- Sub tabs -->
+    <LinearLayout
+        android:id="@+id/cardSubNav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_43sdp"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_13sdp"
+        android:background="@drawable/bg_subtab_bar"
+        android:elevation="@dimen/_3sdp"
+        android:orientation="horizontal"
+        android:padding="@dimen/_3sdp"
+        app:layout_constraintTop_toBottomOf="@+id/cardHeaderStats">
+
+            <LinearLayout
+                android:id="@+id/subTabMembers"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/_2sdp">
+
+                <ImageView
+                    android:id="@+id/iconTabMembers"
+                    android:layout_width="@dimen/_13sdp"
+                    android:layout_height="@dimen/_13sdp"
+                    android:src="@drawable/ic_people_outline"
+                    app:tint="?attr/appInk"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/textTabMembers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/tab_members"
+                    android:textColor="?attr/appInk"
+                    android:textSize="@dimen/_10ssp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/subTabSchedule"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/_2sdp">
+
+                <ImageView
+                    android:id="@+id/iconTabSchedule"
+                    android:layout_width="@dimen/_13sdp"
+                    android:layout_height="@dimen/_13sdp"
+                    android:src="@drawable/ic_calendar_navy"
+                    app:tint="?attr/appInk"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/textTabSchedule"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/tab_schedule"
+                    android:textColor="?attr/appInk"
+                    android:textSize="@dimen/_10ssp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/subTabHisaab"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/_2sdp">
+
+                <ImageView
+                    android:id="@+id/iconTabHisaab"
+                    android:layout_width="@dimen/_13sdp"
+                    android:layout_height="@dimen/_13sdp"
+                    android:src="@drawable/ic_database"
+                    app:tint="?attr/appInk"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/textTabHisaab"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/tab_hisaab"
+                    android:textColor="?attr/appInk"
+                    android:textSize="@dimen/_10ssp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/subTabQura"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/_2sdp">
+
+                <ImageView
+                    android:id="@+id/iconTabQura"
+                    android:layout_width="@dimen/_13sdp"
+                    android:layout_height="@dimen/_13sdp"
+                    android:src="@drawable/ic_qura"
+                    app:tint="?attr/appInk"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/textTabQura"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_4sdp"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/tab_qura"
+                    android:textColor="?attr/appInk"
+                    android:textSize="@dimen/_10ssp" />
+            </LinearLayout>
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_7sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cardSubNav">
+
+        <!-- Members -->
+        <LinearLayout
+            android:id="@+id/layoutTabMembers"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/_13sdp">
+
+            <LinearLayout
+                android:id="@+id/cardCollectionBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:background="@drawable/bg_banner_soft"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="@dimen/_8sdp"
+                android:paddingStart="@dimen/_12sdp"
+                android:paddingEnd="@dimen/_8sdp">
+
+                <TextView
+                    android:id="@+id/tvCollectionWinner"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="@color/text_dark"
+                    android:textSize="@dimen/_11ssp"
+                    tools:text="Collection open - Draw winner: All" />
+
+                <View
+                    android:layout_width="@dimen/_1sdp"
+                    android:layout_height="@dimen/_17sdp"
+                    android:layout_marginHorizontal="@dimen/_7sdp"
+                    android:background="?attr/appBorder" />
+
+                <TextView
+                    android:id="@+id/tvDaysLeft"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_days_left"
+                    android:fontFamily="sans-serif"
+                    android:paddingHorizontal="@dimen/_8sdp"
+                    android:paddingVertical="@dimen/_3sdp"
+                    android:textColor="@color/text_dark"
+                    android:textSize="@dimen/_10ssp"
+                    android:textStyle="bold"
+                    tools:text="5 days left" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnManageMembers"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_27sdp"
+                android:layout_gravity="end"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:drawableStart="@drawable/ic_checkbox_on"
+                android:drawablePadding="@dimen/_5sdp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="@dimen/_3sdp"
+                android:text="@string/manage_members"
+                android:textColor="?attr/appInkBrand"
+                android:textSize="@dimen/_12ssp" />
+
+            <LinearLayout
+                android:id="@+id/layoutEmptyMembers"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingBottom="@dimen/_50sdp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="@dimen/_158sdp"
+                    android:layout_height="@dimen/_158sdp"
+                    android:src="@drawable/ic_empty_members"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/no_members_yet"
+                    android:textColor="?attr/appInk"
+                    android:textSize="@dimen/_18ssp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_7sdp"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/_20sdp"
+                    android:text="@string/no_members_desc"
+                    android:textColor="@color/text_muted"
+                    android:textSize="@dimen/_12ssp" />
+
+                <LinearLayout
+                    android:id="@+id/btnAddFirstMember"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_43sdp"
+                    android:layout_marginHorizontal="@dimen/_13sdp"
+                    android:layout_marginTop="@dimen/_18sdp"
+                    android:background="@drawable/bg_button_yellow"
+                    android:clickable="true"
+                    android:elevation="@dimen/_3sdp"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/_17sdp"
+                        android:layout_height="@dimen/_17sdp"
+                        android:src="@drawable/ic_plus_bold"
+                        app:tint="?attr/onAccent"
+                        tools:ignore="ContentDescription" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_8sdp"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/add_first_member"
+                        android:textColor="?attr/onAccent"
+                        android:textSize="@dimen/_13ssp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/btnAddManyMembers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_12sdp"
+                    android:background="?attr/selectableItemBackground"
+                    android:fontFamily="sans-serif-medium"
+                    android:padding="@dimen/_5sdp"
+                    android:text="@string/add_many_at_once"
+                    android:textColor="?attr/appInkBrand"
+                    android:textSize="@dimen/_12ssp" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvMembersStatus"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:paddingBottom="@dimen/_7sdp"
+                tools:listitem="@layout/item_member_status" />
+
+            <LinearLayout
+                android:id="@+id/btnAddMember"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_43sdp"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:background="@drawable/bg_button_navy_gradient"
+                android:clickable="true"
+                android:elevation="@dimen/_3sdp"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_17sdp"
+                    android:layout_height="@dimen/_17sdp"
+                    android:src="@drawable/ic_plus_bold"
+                    app:tint="?attr/onBrand"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/btn_add_member"
+                    android:textColor="?attr/onBrand"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Schedule -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvSchedule"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingHorizontal="@dimen/_13sdp"
+            android:paddingTop="@dimen/_5sdp"
+            android:paddingBottom="@dimen/_50sdp"
+            android:visibility="gone"
+            tools:listitem="@layout/item_schedule_timeline" />
+
+        <!-- Hisaab -->
+        <LinearLayout
+            android:id="@+id/layoutTabHisaab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:overScrollMode="never">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="@dimen/_13sdp"
+                    android:paddingBottom="@dimen/_7sdp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_7sdp"
+                        android:background="@drawable/bg_card_white"
+                        android:elevation="@dimen/_1sdp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_13sdp">
+
+                        <FrameLayout
+                            android:layout_width="@dimen/_77sdp"
+                            android:layout_height="@dimen/_77sdp">
+
+                            <com.example.committeemanager.ui.widget.RingProgressView
+                                android:id="@+id/progressHisaab"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent" />
+
+                            <TextView
+                                android:id="@+id/tvPaidPercent"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:fontFamily="sans-serif"
+                                android:textColor="?attr/appInk"
+                                android:textSize="@dimen/_17ssp"
+                                android:textStyle="bold"
+                                tools:text="75%" />
+                        </FrameLayout>
+
+                        <View
+                            android:layout_width="@dimen/_1sdp"
+                            android:layout_height="@dimen/_47sdp"
+                            android:layout_marginHorizontal="@dimen/_13sdp"
+                            android:background="?attr/appBorder" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/this_month"
+                                android:textColor="@color/text_muted"
+                                android:textSize="@dimen/_10ssp" />
+
+                            <TextView
+                                android:id="@+id/tvPaidCount"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:fontFamily="sans-serif"
+                                android:textColor="?attr/appInk"
+                                android:textSize="@dimen/_17ssp"
+                                android:textStyle="bold"
+                                tools:text="9 of 12 paid" />
+
+                            <TextView
+                                android:id="@+id/tvPendingCount"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="@dimen/_2sdp"
+                                android:textColor="@color/text_red"
+                                android:textSize="@dimen/_11ssp"
+                                tools:text="3 still pending" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="@dimen/_minus3sdp"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_tile_blue"
+                            android:orientation="vertical"
+                            android:padding="@dimen/_8sdp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="@dimen/_13sdp"
+                                    android:layout_height="@dimen/_13sdp"
+                                    android:src="@drawable/ic_wallet"
+                                    app:tint="?attr/appInkBrand"
+                                    tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/_4sdp"
+                                    android:maxLines="1"
+                                    android:text="@string/collected_stat_label"
+                                    android:textColor="@color/text_dark"
+                                    android:textSize="@dimen/_9ssp" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tvCollectedAmount"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/_18sdp"
+                                android:layout_marginTop="@dimen/_3sdp"
+                                android:autoSizeMaxTextSize="@dimen/_13ssp"
+                                android:autoSizeMinTextSize="@dimen/_8ssp"
+                                android:autoSizeTextType="uniform"
+                                android:fontFamily="sans-serif"
+                                android:maxLines="1"
+                                android:textColor="?attr/appInk"
+                                android:textStyle="bold"
+                                tools:text="Rs 90,000" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_tile_red"
+                            android:orientation="vertical"
+                            android:padding="@dimen/_8sdp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="@dimen/_13sdp"
+                                    android:layout_height="@dimen/_13sdp"
+                                    android:src="@drawable/ic_hourglass"
+                                    tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/_4sdp"
+                                    android:maxLines="1"
+                                    android:text="@string/pending_stat_label"
+                                    android:textColor="@color/text_dark"
+                                    android:textSize="@dimen/_9ssp" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tvPendingAmount"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/_18sdp"
+                                android:layout_marginTop="@dimen/_3sdp"
+                                android:autoSizeMaxTextSize="@dimen/_13ssp"
+                                android:autoSizeMinTextSize="@dimen/_8ssp"
+                                android:autoSizeTextType="uniform"
+                                android:fontFamily="sans-serif"
+                                android:maxLines="1"
+                                android:textColor="@color/text_red"
+                                android:textStyle="bold"
+                                tools:text="Rs 90,000" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_3sdp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_tile_yellow"
+                            android:orientation="vertical"
+                            android:padding="@dimen/_8sdp">
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center_vertical"
+                                android:orientation="horizontal">
+
+                                <ImageView
+                                    android:layout_width="@dimen/_13sdp"
+                                    android:layout_height="@dimen/_13sdp"
+                                    android:src="@drawable/ic_coins_small"
+                                    tools:ignore="ContentDescription" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/_4sdp"
+                                    android:maxLines="1"
+                                    android:text="@string/payout_stat_label"
+                                    android:textColor="@color/text_dark"
+                                    android:textSize="@dimen/_9ssp" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/tvPayoutAmount"
+                                android:layout_width="match_parent"
+                                android:layout_height="@dimen/_18sdp"
+                                android:layout_marginTop="@dimen/_3sdp"
+                                android:autoSizeMaxTextSize="@dimen/_13ssp"
+                                android:autoSizeMinTextSize="@dimen/_8ssp"
+                                android:autoSizeTextType="uniform"
+                                android:fontFamily="sans-serif"
+                                android:maxLines="1"
+                                android:textColor="?attr/appInk"
+                                android:textStyle="bold"
+                                tools:text="Rs 90,000" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_15sdp"
+                        android:drawableStart="@drawable/ic_people_navy"
+                        android:drawableTint="?attr/appInk"
+                        android:drawablePadding="@dimen/_7sdp"
+                        android:fontFamily="sans-serif"
+                        android:gravity="center_vertical"
+                        android:text="@string/member_wise_hisaab"
+                        android:textColor="?attr/appInk"
+                        android:textSize="@dimen/_13ssp"
+                        android:textStyle="bold" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rvHisaab"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_7sdp"
+                        android:nestedScrollingEnabled="false"
+                        tools:itemCount="3"
+                        tools:listitem="@layout/item_hisaab_member" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+            <LinearLayout
+                android:id="@+id/btnSendPayout"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_43sdp"
+                android:layout_marginHorizontal="@dimen/_13sdp"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:background="@drawable/bg_button_navy_gradient"
+                android:clickable="true"
+                android:elevation="@dimen/_3sdp"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_18sdp"
+                    android:layout_height="@dimen/_18sdp"
+                    android:src="@drawable/ic_send"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/btnSendPayoutText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/send_payout_to_winner"
+                    android:textColor="?attr/accent500"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Qura -->
+        <LinearLayout
+            android:id="@+id/layoutTabQura"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvQuraWinners"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:paddingHorizontal="@dimen/_13sdp"
+                android:paddingTop="@dimen/_5sdp"
+                android:paddingBottom="@dimen/_7sdp"
+                tools:listitem="@layout/item_qura_winner" />
+
+            <TextView
+                android:id="@+id/tvNoQuraWinners"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_27sdp"
+                android:text="@string/no_winners_yet"
+                android:textColor="@color/text_muted"
+                android:textSize="@dimen/_12ssp"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/btnStartQura"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_43sdp"
+                android:layout_marginHorizontal="@dimen/_13sdp"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:background="@drawable/bg_button_yellow"
+                android:clickable="true"
+                android:elevation="@dimen/_3sdp"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_18sdp"
+                    android:layout_height="@dimen/_18sdp"
+                    android:src="@drawable/ic_qura_navy"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/tvStartQura"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/start_qura"
+                    android:textColor="?attr/onAccent"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

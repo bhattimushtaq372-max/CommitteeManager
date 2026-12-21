@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft, plain onboarding background (no corner shapes). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:centerColor="?attr/appSurface"
+        android:endColor="?attr/appBg"
+        android:startColor="?attr/appSurfaceSoft" />
+</shape>

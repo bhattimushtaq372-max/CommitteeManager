@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Outer Arch background curve -->
+    <path
+        android:pathData="M 20 85 C 20 40, 140 40, 140 85"
+        android:strokeColor="?attr/accent500"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"/>
+
+    <path
+        android:pathData="M 26 95 C 26 55, 134 55, 134 95"
+        android:strokeColor="?attr/brand900"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"/>
+
+    <!-- Left Person (Yellow) -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M 45 60 A 10 10 0 1 1 45 40 A 10 10 0 1 1 45 60 Z"/>
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M 32 80 C 32 68, 58 68, 58 80 L 58 88 L 32 88 Z"/>
+
+    <!-- Center Person (Large Navy) -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M 80 50 A 14 14 0 1 1 80 22 A 14 14 0 1 1 80 50 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M 60 82 C 60 65, 100 65, 100 82 L 100 92 L 60 92 Z"/>
+
+    <!-- Right Person (Yellow) -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M 115 60 A 10 10 0 1 1 115 40 A 10 10 0 1 1 115 60 Z"/>
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M 102 80 C 102 68, 128 68, 128 80 L 128 88 L 102 88 Z"/>
+
+</vector>

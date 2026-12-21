@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M 7,37 L 41,37 L 43,18 L 31,27 L 24,11 L 17,27 L 5,18 Z"/>
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M 7,40 L 41,40 C 41,42 41,42 41,42 L 7,42 Z"/>
+    <!-- Circles at top points -->
+    <path
+        android:fillColor="#FFF"
+        android:pathData="M 5,18 A 2.5,2.5 0 1,1 5,13 A 2.5,2.5 0 1,1 5,18 Z"/>
+    <path
+        android:fillColor="#FFF"
+        android:pathData="M 24,11 A 3,3 0 1,1 24,5 A 3,3 0 1,1 24,11 Z"/>
+    <path
+        android:fillColor="#FFF"
+        android:pathData="M 43,18 A 2.5,2.5 0 1,1 43,13 A 2.5,2.5 0 1,1 43,18 Z"/>
+</vector>

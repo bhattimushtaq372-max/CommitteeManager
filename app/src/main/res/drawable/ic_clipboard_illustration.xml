@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+  <!-- Background Soft Blob -->
+  <path
+      android:fillColor="?attr/brand100"
+      android:pathData="M50,40 C90,10 160,30 170,80 C180,130 150,180 100,180 C50,180 20,130 30,80 Z"/>
+
+  <!-- Sparkle Rays top right -->
+  <path android:fillColor="?attr/accent500" android:pathData="M150,40 L156,32 L160,34 L154,42 Z"/>
+  <path android:fillColor="?attr/accent500" android:pathData="M162,48 L172,46 L172,50 L162,52 Z"/>
+  <path android:fillColor="?attr/accent500" android:pathData="M156,58 L166,66 L163,69 L153,61 Z"/>
+
+  <!-- Clipboard Board Base (Blue) -->
+  <path
+      android:fillColor="?attr/brand700"
+      android:pathData="M65,45 C65,40 70,35 76,35 L124,35 C130,35 135,40 135,45 L135,155 C135,160 130,165 124,165 L76,165 C70,165 65,160 65,155 Z"/>
+
+  <!-- White Paper Sheet -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M72,52 C72,49 74,47 77,47 L123,47 C126,47 128,49 128,52 L128,153 C128,156 126,158 123,158 L77,158 C74,158 72,156 72,153 Z"/>
+
+  <!-- Top Clipboard Metallic/Navy Clip -->
+  <path
+      android:fillColor="?attr/brand900"
+      android:pathData="M88,32 C88,29 90,27 93,27 L107,27 C110,27 112,29 112,32 L112,42 C112,44 110,46 107,46 L93,46 C90,46 88,44 88,42 Z"/>
+
+  <!-- Check Item 1 -->
+  <path android:fillColor="?attr/brand500" android:pathData="M80,65 h14 v14 h-14 z"/>
+  <path android:fillColor="#FFFFFF" android:pathData="M83,72 L86,75 L91,68 L92.5,69.5 L86,78 L81.5,73.5 Z"/>
+  <path android:fillColor="#E2E8F0" android:pathData="M100,70 h20 v4 h-20 z"/>
+
+  <!-- Check Item 2 -->
+  <path android:fillColor="?attr/brand500" android:pathData="M80,92 h14 v14 h-14 z"/>
+  <path android:fillColor="#FFFFFF" android:pathData="M83,99 L86,102 L91,95 L92.5,96.5 L86,105 L81.5,100.5 Z"/>
+  <path android:fillColor="#E2E8F0" android:pathData="M100,97 h20 v4 h-20 z"/>
+
+  <!-- Check Item 3 -->
+  <path android:fillColor="?attr/brand500" android:pathData="M80,119 h14 v14 h-14 z"/>
+  <path android:fillColor="#FFFFFF" android:pathData="M83,126 L86,129 L91,122 L92.5,123.5 L86,132 L81.5,127.5 Z"/>
+  <path android:fillColor="#E2E8F0" android:pathData="M100,124 h20 v4 h-20 z"/>
+
+  <!-- Floating Golden Plus Button -->
+  <path android:fillColor="?attr/accent500" android:pathData="M135,115 C146,115 155,124 155,135 C155,146 146,155 135,155 C124,155 115,146 115,135 C115,124 124,115 135,115 Z"/>
+  <path android:fillColor="?attr/brand900" android:pathData="M133,125 H137 V133 H145 V137 H137 V145 H133 V137 H125 V133 H133 Z"/>
+</vector>

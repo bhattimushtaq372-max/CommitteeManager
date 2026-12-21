@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="128dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Side members (yellow) -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M45,62 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z" />
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M129,62 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 Z" />
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M34,108 C34,84 82,84 82,108 Z" />
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M118,108 C118,84 166,84 166,108 Z" />
+
+    <!-- Centre member (white, in front) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,46 a19,19 0 1,0 38,0 a19,19 0 1,0 -38,0 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66,110 C66,74 134,74 134,110 Z" />
+
+    <!-- Arch / swoosh -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14,132 C60,100 140,100 186,132 C140,114 60,114 14,132 Z" />
+</vector>

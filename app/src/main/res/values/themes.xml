@@ -1,0 +1,58 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CommitteeManager" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Default colour theme (blue). Settings can lay another ThemeOverlay.CommitteeManager.* on top. -->
+        <item name="brand950">@color/th_blue_brand950</item>
+        <item name="brand900">@color/th_blue_brand900</item>
+        <item name="brand850">@color/th_blue_brand850</item>
+        <item name="brand800">@color/th_blue_brand800</item>
+        <item name="brand700">@color/th_blue_brand700</item>
+        <item name="brand600">@color/th_blue_brand600</item>
+        <item name="brand500">@color/th_blue_brand500</item>
+        <item name="brand300">@color/th_blue_brand300</item>
+        <item name="brand200">@color/th_blue_brand200</item>
+        <item name="brand100">@color/th_blue_brand100</item>
+        <item name="brand50">@color/th_blue_brand50</item>
+        <item name="accent500">@color/th_blue_accent500</item>
+        <item name="accent300">@color/th_blue_accent300</item>
+        <item name="accent700">@color/th_blue_accent700</item>
+        <item name="onBrand">@color/th_blue_on_brand</item>
+        <item name="onAccent">@color/th_blue_on_accent</item>
+        <item name="heroStart">@color/th_blue_hero_start</item>
+        <item name="heroEnd">@color/th_blue_hero_end</item>
+        <item name="heroTitle">@color/th_blue_hero_title</item>
+        <item name="heroAmount">@color/th_blue_hero_amount</item>
+        <item name="heroText">@color/th_blue_hero_text</item>
+        <item name="heroIcon">@color/th_blue_hero_icon</item>
+        <item name="trophyLight">@color/th_blue_trophy_light</item>
+        <item name="trophyMid">@color/th_blue_trophy_mid</item>
+        <item name="trophyDark">@color/th_blue_trophy_dark</item>
+        <item name="heroDivider">@color/th_blue_hero_divider</item>
+        <item name="heroSwoosh">@color/th_blue_hero_swoosh</item>
+        <item name="appBg">@color/th_blue_app_bg</item>
+        <item name="appSurface">@color/th_blue_app_surface</item>
+        <item name="appSurfaceSoft">@color/th_blue_app_surface_soft</item>
+        <item name="appBorder">@color/th_blue_app_border</item>
+        <item name="appInk">@color/th_blue_app_ink</item>
+        <item name="appInkBrand">@color/th_blue_app_ink_brand</item>
+        <item name="appIconCircle">@color/th_blue_app_icon_circle</item>
+        <item name="ringTrack">@color/th_blue_ring_track</item>
+        <item name="ringArcStart">@color/th_blue_ring_arc_start</item>
+        <item name="ringArcMid">@color/th_blue_ring_arc_mid</item>
+        <item name="colorPrimary">@color/th_blue_brand900</item>
+        <item name="colorSecondary">@color/th_blue_accent500</item>
+        <item name="android:windowBackground">?attr/appBg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.CommitteeManager" parent="Base.Theme.CommitteeManager" />
+
+    <style name="Theme.CommitteeManager.FullScreenDialog" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+    </style>
+</resources>

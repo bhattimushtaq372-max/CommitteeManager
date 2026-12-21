@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/_8sdp"
+    android:background="@drawable/bg_member_card"
+    android:elevation="@dimen/_1sdp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/_10sdp"
+    android:paddingVertical="@dimen/_8sdp">
+
+    <TextView
+        android:id="@+id/tvCode"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:background="@drawable/bg_code_badge"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:textColor="?attr/brand900"
+        android:textSize="@dimen/_12ssp"
+        android:textStyle="bold"
+        tools:text="AHT" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvWinnerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif"
+            android:maxLines="1"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/_13ssp"
+            android:textStyle="bold"
+            tools:text="Ahmed" />
+
+        <TextView
+            android:id="@+id/tvDrawnIn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_muted"
+            android:textSize="@dimen/_10ssp"
+            tools:text="Drawn in May 2027" />
+
+        <TextView
+            android:id="@+id/tvMonthNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_muted"
+            android:textSize="@dimen/_10ssp"
+            tools:text="Month 8" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/btnReplay"
+        android:layout_width="@dimen/_32sdp"
+        android:layout_height="@dimen/_32sdp"
+        android:background="@drawable/bg_circle_navy"
+        android:clickable="true"
+        android:contentDescription="@string/replay_result"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="@dimen/_13sdp"
+            android:layout_height="@dimen/_13sdp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_play_yellow"
+            tools:ignore="ContentDescription" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/btnDownload"
+        android:layout_width="@dimen/_32sdp"
+        android:layout_height="@dimen/_32sdp"
+        android:layout_marginStart="@dimen/_8sdp"
+        android:background="@drawable/bg_circle_soft_blue"
+        android:clickable="true"
+        android:contentDescription="@string/save_to_gallery"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="@dimen/_17sdp"
+            android:layout_height="@dimen/_17sdp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_download_navy"
+            tools:ignore="ContentDescription" />
+    </FrameLayout>
+</LinearLayout>

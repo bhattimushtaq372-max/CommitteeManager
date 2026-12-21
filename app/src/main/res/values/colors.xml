@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Colors -->
+    <color name="navy_dark">#071638</color>
+    <color name="navy_primary">#0E2352</color>
+    <color name="navy_light">#1D356D</color>
+    <color name="navy_card">#0F224D</color>
+
+    <color name="accent_yellow">#FFB703</color>
+    <color name="accent_yellow_dark">#E0A000</color>
+    <color name="accent_yellow_light">#FFF4D9</color>
+
+    <color name="bg_light">#F6F8FC</color>
+
+    <color name="text_dark">#0B1B3D</color>
+    <color name="text_muted">#6C7893</color>
+    <color name="text_light">#9EABBF</color>
+
+    <!-- Status Colors -->
+    <color name="status_paid_text">#1F9D55</color>
+    <color name="status_paid_bg">#D1F2DE</color>
+    <color name="status_unpaid_text">#E53935</color>
+    <color name="status_unpaid_bg">#FCE8E6</color>
+
+    <!-- Card and Border Colors -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="border_yellow">#FFB703</color>
+    <color name="dot_inactive">#D0D7E2</color>
+
+    <!-- Splash / Onboarding brand blues -->
+    <color name="brand_blue">#1F55C4</color>
+    <color name="brand_blue_dark">#0B2A80</color>
+    <color name="brand_title">#0A2470</color>
+    <color name="brand_blue_soft">#E6EEFB</color>
+    <color name="splash_center">#1E50BE</color>
+    <color name="splash_edge">#071D5C</color>
+    <color name="splash_dot">#5E82D6</color>
+    <!-- Theme-aware colors: dark values live in values-night/colors.xml -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#EEF3FB</color>
+    <color name="border">#E2E8F0</color>
+    <color name="ink">#0E2352</color>
+    <color name="ink_blue">#1F55C4</color>
+    <color name="ink_on_dark_soft">#DCE6FA</color>
+    <color name="tint_green">#DDF5EC</color>
+    <color name="tint_red">#FDE5E5</color>
+    <color name="tint_yellow">#FFF1C7</color>
+    <color name="tint_yellow_border">#FFE08A</color>
+    <color name="text_green">#15875A</color>
+    <color name="text_red">#C62828</color>
+    <color name="text_amber">#B57A00</color>
+    <!-- Reports / backup / reminders (dark theme) -->
+    <color name="text_on_accent">#0B1B3D</color>
+    <color name="ring_track">#E3EAF7</color>
+    <color name="ring_arc_start">#0B2A80</color>
+    <color name="ring_arc_mid">#2C66D8</color>
+    <color name="chart_label">#4A5672</color>
+    <color name="icon_circle_fill">#0E2352</color>
+</resources>

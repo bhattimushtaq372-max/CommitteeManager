@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">কমিটি অ্যাপ</string>
+    <string name="app_tagline">পরিকল্পনা • পরিচালনা • উন্নতি</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">স্বাগতম!</string>
+    <string name="choose_your_language">আপনার ভাষা\nনির্বাচন করুন</string>
+    <string name="select_preferred_language">চালিয়ে যেতে আপনার পছন্দের ভাষা নির্বাচন করুন</string>
+    <string name="search_language_hint">ভাষা খুঁজুন…</string>
+    <string name="no_languages_found">কোনো মিল থাকা ভাষা পাওয়া যায়নি</string>
+    <string name="lang_urdu">উর্দু</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">ইংরেজি</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">আরবি</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">চালিয়ে যান</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">এড়িয়ে যান</string>
+    <string name="btn_next">পরবর্তী</string>
+    <string name="btn_get_started">শুরু করুন</string>
+    <string name="badge_manage_members">সদস্য\nপরিচালনা</string>
+    <string name="badge_fair_draw">ন্যায্য\nলটারি</string>
+    <string name="badge_transparent">১০০%\nস্বচ্ছ</string>
+
+    <string name="onboarding_title_1">এক মিনিটে আপনার কমিটি তৈরি করুন</string>
+    <string name="onboarding_desc_1">সদস্য যোগ করুন, লক্ষ্য ঠিক করুন এবং সহজেই আপনার কমিটি পরিচালনা করুন।</string>
+
+    <string name="onboarding_title_2">আপনার কমিটি পরিচালনার আরও স্মার্ট উপায়</string>
+    <string name="onboarding_highlight_2">কমিটি</string>
+    <string name="onboarding_desc_2">সভা নির্ধারণ করুন, কাজ ট্র্যাক করুন এবং সুশৃঙ্খল থাকুন।</string>
+
+    <string name="onboarding_title_3">প্রতিবার একটি ন্যায্য লটারি</string>
+    <string name="onboarding_highlight_3">ন্যায্য</string>
+    <string name="onboarding_desc_3">চিরকুট তুলুন, বিজয়ী দেখুন এবং ফলাফল আপনার গ্রুপের সাথে শেয়ার করুন। কোনো তর্ক নেই।</string>
+
+    <string name="onboarding_title_4">কখনো পেমেন্টের তারিখ মিস করবেন না</string>
+    <string name="onboarding_highlight_4">পেমেন্টের</string>
+    <string name="onboarding_desc_4">রিমাইন্ডার, কার্যক্রম ট্র্যাকিং এবং সময়সূচী যা আপনার কমিটিকে সচল রাখে।</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">কমিটি বুক</string>
+    <string name="premium">প্রিমিয়াম</string>
+    <string name="premium_subtitle">আরও ফিচার আনলক করুন এবং প্রো-এর মতো আপনার কমিটি পরিচালনা করুন।</string>
+    <string name="feature_1">সীমাহীন কমিটি</string>
+    <string name="feature_2">সীমাহীন সদস্য যোগ করুন</string>
+    <string name="feature_3">ক্লাউড ব্যাকআপ ও সিঙ্ক</string>
+    <string name="feature_4">বিজ্ঞাপনমুক্ত এবং অগ্রাধিকার সহায়তা</string>
+    <string name="monthly">মাসিক</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ মাস</string>
+    <string name="yearly">বার্ষিক</string>
+    <string name="price_yearly">Rs 2,499</string>
+    <string name="per_year">/ বছর</string>
+    <string name="best_value">সেরা মূল্য</string>
+    <string name="save_30">৩০% সাশ্রয়</string>
+    <string name="start_premium">প্রিমিয়াম শুরু করুন</string>
+    <string name="maybe_later">হয়তো পরে</string>
+    <string name="premium_footer">ক্রয় পুনরুদ্ধার • শর্তাবলী • গোপনীয়তা</string>
+    <string name="plan_yearly_label">বার্ষিক (Rs 2,499)</string>
+    <string name="plan_monthly_label">মাসিক (Rs 299)</string>
+    <string name="subscribing_plan">%1$s প্ল্যান সাবস্ক্রাইব করা হচ্ছে…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">আবার স্বাগতম!</string>
+    <string name="welcome_home">কমিটি ম্যানেজারে স্বাগতম!</string>
+    <string name="your_committees">আপনার কমিটিসমূহ</string>
+    <string name="home_empty_desc">ন্যায্য লটারি ও পেমেন্ট ট্র্যাকিং সহ আপনার কমিটি তৈরি ও পরিচালনা শুরু করুন।</string>
+    <string name="btn_create_committee">নতুন কমিটি তৈরি করুন</string>
+    <string name="change_language">ভাষা পরিবর্তন করুন</string>
+
+    <string name="collected_this_month">এই মাসে জমা</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">সক্রিয় কমিটি</string>
+    <string name="next_payment_label">পরবর্তী পেমেন্ট</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="active">সক্রিয়</string>
+    <string name="paid_suffix">%1$d%% পরিশোধিত</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">হোম</string>
+    <string name="tab_committees">কমিটি</string>
+    <string name="tab_calendar">ক্যালেন্ডার</string>
+    <string name="tab_profile">প্রোফাইল</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">এখনো কোনো কমিটি নেই</string>
+    <string name="empty_committees_desc">আপনার প্রথম কমিটি শুরু করুন এবং\nসহজেই সদস্যদের পরিচালনা করুন।</string>
+    <string name="btn_create_first_committee">আপনার প্রথম কমিটি তৈরি করুন</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">নতুন কমিটি</string>
+    <string name="committee_name_label">কমিটির নাম</string>
+    <string name="committee_name_hint">পারিবারিক কমিটি</string>
+    <string name="monthly_amount_label">মাসিক পরিমাণ (Rs)</string>
+    <string name="monthly_amount_hint">10,000</string>
+    <string name="duration_months_label">মেয়াদ (মাস)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">শুরুর তারিখ</string>
+    <string name="start_date_hint">৫ জানু ২০২৭</string>
+    <string name="end_of_month_label">পেমেন্টের তারিখ</string>
+    <string name="end_of_month_hint">প্রতি মাসের ৫ তারিখ</string>
+    <string name="committee_type_label">কমিটির ধরন</string>
+    <string name="members_label">সদস্য</string>
+    <string name="btn_add_member">সদস্য যোগ করুন</string>
+    <string name="member_name_hint">সদস্যের নাম</string>
+    <string name="phone_optional_hint">ফোন (ঐচ্ছিক)</string>
+    <string name="add_members_or_purpose">সদস্য বা উদ্দেশ্য যোগ করুন</string>
+    <string name="btn_save_committee">কমিটি সেভ করুন</string>
+    <string name="committee_saved">কমিটি সফলভাবে সেভ হয়েছে!</string>
+    <string name="fill_all_fields">অনুগ্রহ করে কমিটির নাম ও পরিমাণ লিখুন</string>
+    <string name="valid_amount_error">শূন্যের বেশি পরিমাণ লিখুন</string>
+    <string name="valid_duration_error">১ থেকে ৬০ মাসের মেয়াদ লিখুন</string>
+    <string name="add_at_least_one_member">অন্তত একজন সদস্য যোগ করুন</string>
+    <string name="confirm_remove_member">%1$s-কে এই কমিটি থেকে সরাবেন?</string>
+    <string name="mark_as_paid">এই মাস পরিশোধিত হিসেবে চিহ্নিত করবেন?</string>
+    <string name="mark_as_pending">এই মাস বাকি হিসেবে চিহ্নিত করবেন?</string>
+    <string name="all_members_drawn">প্রত্যেক সদস্যের লটারি ইতিমধ্যে উঠে গেছে।</string>
+    <string name="confirm_payout">%2$s-এর জন্য %1$s-কে দেওয়া টাকা রেকর্ড করবেন? এটি শুধু এই অ্যাপে রেকর্ড করে; কোনো টাকা পাঠায় না।</string>
+    <string name="payout_recorded">%1$s-এর জন্য প্রদান রেকর্ড হয়েছে</string>
+    <string name="payout_already_recorded">এই মাসের প্রদান ইতিমধ্যে রেকর্ড করা হয়েছে</string>
+    <string name="whatsapp_unavailable">এই রিমাইন্ডার পাঠানোর মতো কোনো অ্যাপ নেই</string>
+    <string name="collection_open_winner">সংগ্রহ চলছে - লটারি বিজয়ী: %1$s</string>
+    <string name="winner_not_selected">কোনো বিজয়ী নির্বাচিত হয়নি</string>
+    <string name="payout_recorded_button">প্রদান রেকর্ড হয়েছে</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="paid_on_date">পরিশোধিত · %1$s</string>
+    <string name="pending_payment">বাকি</string>
+    <string name="owes_amount">Rs %1$s বাকি</string>
+    <string name="committee_not_found">কমিটি খুঁজে পাওয়া যায়নি</string>
+    <string name="add">যোগ করুন</string>
+    <string name="remove">সরান</string>
+    <string name="record_payout">প্রদান রেকর্ড করুন</string>
+    <string name="draw_winner_before_payout">প্রদান রেকর্ড করার আগে এই মাসের বিজয়ী বের করুন</string>
+    <string name="share_payment_reminder">পেমেন্ট রিমাইন্ডার শেয়ার করুন</string>
+    <string name="qura_winner_title">লটারি বিজয়ী</string>
+    <string name="qura_winner_message">%1$s-এর বিজয়ী হলেন %2$s।</string>
+    <string name="winner_selected_button">বিজয়ী: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / মাস • %2$s</string>
+    <string name="qura_winner_subtitle">এই মাসের লটারি বিজয়ী %1$s।</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">মোট টাকা</string>
+    <string name="total_pot_value">Rs 120,000</string>
+    <string name="members_count_label">সদস্য</string>
+    <string name="months_left_label">বাকি মাস</string>
+    <string name="tab_members">সদস্য</string>
+    <string name="tab_schedule">সময়সূচী</string>
+    <string name="tab_hisaab">হিসাব</string>
+    <string name="tab_qura">লটারি</string>
+
+    <string name="collection_open_banner">সংগ্রহ চলছে - লটারি বিজয়ী: সবাই</string>
+    <string name="days_left_banner">৫ দিন বাকি</string>
+    <string name="pending">বাকি</string>
+    <string name="paid">পরিশোধিত</string>
+    <string name="add_member">+ সদস্য যোগ করুন</string>
+    <string name="next_qura_draw">পরবর্তী লটারি</string>
+    <string name="not_drawn_yet">এখনো লটারি হয়নি</string>
+    <string name="winner_prefix">বিজয়ী: %1$s</string>
+    <string name="this_month">এই মাস</string>
+    <string name="paid_stat_count">%2$d জনের মধ্যে %1$d জন পরিশোধ করেছেন</string>
+    <string name="still_pending_count">%1$d জন এখনো বাকি</string>
+    <string name="collected_stat_label">জমা</string>
+    <string name="pending_stat_label">বাকি</string>
+    <string name="payout_stat_label">প্রদান</string>
+    <string name="member_wise_hisaab">সদস্য অনুযায়ী হিসাব</string>
+    <string name="send_payout_to_winner">বিজয়ীকে টাকা পাঠান</string>
+    <string name="qura_title">লাকি লটারি</string>
+    <string name="qura_subtitle">এই মাসের বিজয়ী জানতে একটি চিরকুট তুলুন!</string>
+    <string name="btn_draw_parchi">চিরকুট / লটারি তুলুন</string>
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+    <string name="back">পিছনে</string>
+    <string name="notifications">বিজ্ঞপ্তি</string>
+    <!-- Reports -->
+    <string name="tab_reports">রিপোর্ট</string>
+    <string name="tab_settings">সেটিংস</string>
+    <string name="monthly_collection">মাসিক সংগ্রহ</string>
+    <string name="legend_paid">পরিশোধিত</string>
+    <string name="legend_pending">বাকি</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">পরিশোধিত বনাম বাকি · %1$s</string>
+    <string name="paid_amount">পরিশোধিত Rs %1$s</string>
+    <string name="pending_amount">বাকি Rs %1$s</string>
+    <string name="export_pdf">PDF হিসেবে এক্সপোর্ট করুন</string>
+    <string name="share_image">ছবি হিসেবে শেয়ার করুন</string>
+    <string name="report_file_title">%1$s · রিপোর্ট</string>
+    <string name="report_generated">%1$s তারিখে তৈরি</string>
+    <string name="export_failed">ফাইল তৈরি করা যায়নি</string>
+    <string name="choose_committee">কমিটি বেছে নিন</string>
+
+    <!-- Settings -->
+    <string name="your_plan">আপনার প্ল্যান</string>
+    <string name="free_plan">ফ্রি প্ল্যান</string>
+    <string name="go_premium">প্রিমিয়াম নিন</string>
+    <string name="section_preferences">পছন্দসমূহ</string>
+    <string name="section_data">ডেটা</string>
+    <string name="section_more">আরও</string>
+    <string name="setting_language">ভাষা</string>
+    <string name="setting_theme">থিম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="dark_theme_soon">ডার্ক থিম শীঘ্রই আসছে</string>
+    <string name="setting_notifications">বিজ্ঞপ্তি</string>
+    <string name="notifications_on">চালু</string>
+    <string name="notifications_off">বন্ধ</string>
+    <string name="setting_backup">ব্যাকআপ ও রিস্টোর</string>
+    <string name="backup_never">কখনো না</string>
+    <string name="backup_today">আজ</string>
+    <string name="rate_app">অ্যাপটি রেট করুন</string>
+    <string name="privacy_policy">গোপনীয়তা নীতি</string>
+    <string name="privacy_soon">গোপনীয়তা নীতি শীঘ্রই পাওয়া যাবে</string>
+    <string name="about">সম্পর্কে</string>
+    <string name="about_message">%1$s\nসংস্করণ %2$s\n\nপরিকল্পনা • পরিচালনা • উন্নতি</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="cancel">বাতিল</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">ব্যাকআপের অবস্থা</string>
+    <string name="backup_safe">আপনার ডেটা নিরাপদ</string>
+    <string name="backup_none">এখনো কোনো ব্যাকআপ নেই</string>
+    <string name="last_backup">শেষ ব্যাকআপ</string>
+    <string name="saved_label">সেভ করা</string>
+    <string name="saved_summary">%1$dটি কমিটি • %2$s</string>
+    <string name="backup_now">এখন ব্যাকআপ নিন</string>
+    <string name="backup_done">ব্যাকআপ সেভ হয়েছে</string>
+    <string name="auto_backup">অটো ব্যাকআপ</string>
+    <string name="auto_backup_desc">প্রতিদিন স্বয়ংক্রিয়ভাবে ব্যাকআপ নিন</string>
+    <string name="premium_badge">প্রিমিয়াম</string>
+    <string name="restore_from_backup">ব্যাকআপ থেকে রিস্টোর করুন</string>
+    <string name="cloud">ক্লাউড</string>
+    <string name="restore">রিস্টোর</string>
+    <string name="backup_item_summary">%1$dটি কমিটি, %2$d জন সদস্য</string>
+    <string name="no_backups">এখনো কোনো ব্যাকআপ নেই। একটি তৈরি করতে এখন ব্যাকআপ নিন-এ ট্যাপ করুন।</string>
+    <string name="restore_from_file">ফাইল থেকে রিস্টোর করুন</string>
+    <string name="restore_confirm_title">এই ব্যাকআপ রিস্টোর করবেন?</string>
+    <string name="restore_confirm_message">আপনার বর্তমান কমিটিগুলোর জায়গায় এই ব্যাকআপের কমিটিগুলো চলে আসবে।</string>
+    <string name="restore_done">ব্যাকআপ রিস্টোর হয়েছে</string>
+    <string name="restore_failed">এই ফাইলটি কমিটি অ্যাপের সঠিক ব্যাকআপ নয়</string>
+    <string name="share_backup">ব্যাকআপ শেয়ার করুন</string>
+    <string name="today_at">আজ, %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$dটি কমিটি</string>
+    <string name="qura_this_month">এই মাস · %1$s</string>
+    <string name="qura_ready">লটারির জন্য প্রস্তুত</string>
+    <string name="qura_in_draw">লটারিতে আছেন</string>
+    <string name="qura_already_won">ইতিমধ্যে জিতেছেন</string>
+    <string name="past_winners">আগের বিজয়ীরা</string>
+    <string name="no_winners_yet">এখনো কোনো বিজয়ী বের হয়নি</string>
+    <string name="open_committee">কমিটি খুলুন</string>
+    <!-- Committee details -->
+    <string name="days_left">%1$d দিন বাকি</string>
+    <string name="due_today">আজ শেষ দিন</string>
+    <string name="overdue">সময় পেরিয়ে গেছে</string>
+    <string name="start_qura">লটারি শুরু করুন</string>
+    <string name="qura_done_for">লটারি হয়েছে · %1$s</string>
+    <string name="drawn_in">%1$s-এ তোলা হয়েছে</string>
+    <string name="month_number">মাস %1$d</string>
+    <string name="month_label">মাস %1$d · %2$s</string>
+    <string name="replay_result">ফলাফল আবার দেখুন</string>
+    <string name="collection_open_all">সংগ্রহ চলছে - লটারি বিজয়ী: সবাই</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">লটারি</string>
+    <string name="qura_draw_subtitle">%1$s · মাস %2$d · %3$s</string>
+    <string name="who_in_draw">লটারিতে কে কে আছেন?</string>
+    <string name="draw_left_won">%1$d জন বাকি · %2$d জন জিতেছেন</string>
+    <string name="drawing">লটারি চলছে…</string>
+    <string name="qura_winner_screen">লটারি বিজয়ী</string>
+    <string name="winner_label">বিজয়ী</string>
+    <string name="receives_amount">পাবেন %1$s</string>
+    <string name="winner_confirm_note">নিশ্চিত করার পর %1$s বিজয়ী হিসেবে চিহ্নিত হবেন এবং সবার জন্য সংগ্রহ শুরু হবে।</string>
+    <string name="winner_confirmed_note">%1$s %2$s-এর লটারি জিতেছেন।</string>
+    <string name="save_as_video">ভিডিও হিসেবে সেভ করুন</string>
+    <string name="share_on_whatsapp">WhatsApp-এ শেয়ার করুন</string>
+    <string name="confirm_winner">বিজয়ী নিশ্চিত করুন</string>
+    <string name="share_result">ফলাফল শেয়ার করুন</string>
+    <string name="saving">সেভ হচ্ছে…</string>
+    <string name="video_saved">ভিডিও Movies-এ সেভ হয়েছে</string>
+    <string name="image_saved">গ্যালারিতে সেভ হয়েছে</string>
+    <string name="save_failed">সেভ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="storage_permission_needed">সেভ করতে স্টোরেজ অনুমতি দরকার</string>
+    <string name="share_qura_result">লটারির ফলাফল শেয়ার করুন</string>
+    <string name="qura_draw_caps">লটারি</string>
+    <string name="message_label">বার্তা</string>
+    <string name="send_to">পাঠান</string>
+    <string name="save_to_gallery">গ্যালারিতে সেভ করুন</string>
+    <string name="more_apps">আরও অ্যাপ</string>
+    <string name="result_message">%1$s, %2$s লটারি: %3$s বিজয়ী এবং %4$s পাবেন।</string>
+    <string name="month_year_index">%1$s · মাস %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">%1$s-কে মনে করিয়ে দিন</string>
+    <string name="pending_due">বাকি · %1$s · শেষ তারিখ %2$s</string>
+    <string name="message_editable">বার্তা (আপনি এটি বদলাতে পারেন)</string>
+    <string name="tone_friendly">বন্ধুসুলভ</string>
+    <string name="tone_polite">ভদ্র</string>
+    <string name="tone_urgent">জরুরি</string>
+    <string name="tone_urdu">উর্দু</string>
+    <string name="send_on_whatsapp">WhatsApp-এ পাঠান</string>
+    <string name="members_still_pending">%1$d জন সদস্যের পেমেন্ট এখনো বাকি</string>
+    <string name="pending_names_more">%1$s এবং আরও %2$d জন</string>
+    <string name="remind_all">সবাইকে মনে করিয়ে দিন</string>
+    <string name="close">বন্ধ করুন</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">রিমাইন্ডার</string>
+    <string name="preview_caps">প্রিভিউ</string>
+    <string name="reminder_word">রিমাইন্ডার</string>
+    <string name="now_label">এখন</string>
+    <string name="reminder_preview_title">কমিটির পেমেন্ট আগামীকাল দিতে হবে</string>
+    <string name="reminder_preview_body">%1$s · %2$s · শেষ তারিখ %3$s</string>
+    <string name="remind_before">শেষ তারিখের আগে মনে করিয়ে দিন</string>
+    <string name="two_days_before">২ দিন আগে</string>
+    <string name="two_days_desc">প্রস্তুত হওয়ার জন্য একটি ভালো রিমাইন্ডার</string>
+    <string name="one_day_before">১ দিন আগে</string>
+    <string name="one_day_desc">তারিখের আগে শেষ রিমাইন্ডার</string>
+    <string name="qura_day">লটারির দিন (অ্যাডমিনের জন্য)</string>
+    <string name="qura_day_desc">শেষ তারিখে সেদিনের অ্যালার্ট</string>
+    <string name="reminder_time">রিমাইন্ডারের সময়</string>
+    <string name="same_time">প্রতিটি রিমাইন্ডারের জন্য একই সময়</string>
+    <string name="save_reminders">রিমাইন্ডার সেভ করুন</string>
+    <string name="reminders_saved">রিমাইন্ডার সেভ হয়েছে</string>
+    <string name="reminders_need_permission">রিমাইন্ডার পেতে বিজ্ঞপ্তির অনুমতি দিন</string>
+    <string name="notif_due_in_days">%1$d দিনের মধ্যে পেমেন্ট দিতে হবে</string>
+    <string name="notif_due_tomorrow">আগামীকাল পেমেন্ট দিতে হবে</string>
+    <string name="notif_due_today">লটারির দিন: আজ পেমেন্ট দিতে হবে</string>
+    <string name="reminder_channel">পেমেন্ট রিমাইন্ডার</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">এখনো কোনো সদস্য নেই</string>
+    <string name="no_members_desc">এই কমিটির লোকদের যোগ করুন। সদস্য সংখ্যার কোনো সীমা নেই।</string>
+    <string name="add_first_member">প্রথম সদস্য যোগ করুন</string>
+    <string name="add_many_at_once">একসাথে অনেক যোগ করুন</string>
+    <string name="add_many_title">অনেক সদস্য যোগ করুন</string>
+    <string name="add_many_message">প্রতি লাইনে একটি নাম লিখুন।</string>
+    <string name="add_many_hint">আহমেদ\nসানা\nবিলাল</string>
+    <string name="members_added">%1$d জন সদস্য যোগ হয়েছে</string>
+    <string name="remove_member_title">%1$s-কে সরাবেন?</string>
+    <string name="remove_member_message">%1$s-কে %2$s থেকে সরানো হবে এবং তার পেমেন্টের রেকর্ড মুছে যাবে।</string>
+    <string name="mark_paid_title">%1$s-কে পরিশোধিত হিসেবে চিহ্নিত করবেন?</string>
+    <string name="mark_pending_title">%1$s-কে বাকি হিসেবে চিহ্নিত করবেন?</string>
+    <string name="mark_paid_message">এই মাসের %1$s পেমেন্ট আজকের তারিখে রেকর্ড হবে।</string>
+    <string name="mark_pending_message">এই মাসের রেকর্ড করা পেমেন্ট মুছে ফেলা হবে।</string>
+    <string name="mark_paid_action">পরিশোধিত</string>
+    <string name="mark_pending_action">বাকি করুন</string>
+    <string name="record_payout_title">প্রদান রেকর্ড করবেন?</string>
+    <string name="no_internet_title">ইন্টারনেট সংযোগ নেই</string>
+    <string name="no_internet_message">ব্যাকআপ ও রিস্টোরের জন্য ইন্টারনেট দরকার। আপনার কমিটি ও রিমাইন্ডার অফলাইনেও কাজ করবে।</string>
+    <string name="try_again">আবার চেষ্টা করুন</string>
+    <string name="continue_offline">অফলাইনে চালিয়ে যান</string>
+    <string name="still_offline">এখনো অফলাইন</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">বিরত</string>
+    <string name="manage_members">পরিচালনা</string>
+    <string name="members_title">সদস্য</string>
+    <string name="mark_selected_active">নির্বাচিতদের সক্রিয় করুন</string>
+    <string name="pause_selected">নির্বাচিতদের বিরত রাখুন (%1$d)</string>
+    <string name="delete_selected">নির্বাচিতদের মুছুন (%1$d)</string>
+    <string name="select_members_first">আগে সদস্য নির্বাচন করুন</string>
+    <string name="members_marked_active">%1$d জন সদস্য সক্রিয় করা হয়েছে</string>
+    <string name="members_paused">%1$d জন সদস্য বিরত রাখা হয়েছে</string>
+    <string name="delete_members_title">%1$d জন সদস্য মুছবেন?</string>
+    <string name="delete_members_message">তাদের %1$s থেকে সরানো হবে এবং তাদের পেমেন্টের রেকর্ড মুছে যাবে।</string>
+    <string name="delete">মুছুন</string>
+    <string name="start_qura_title">%1$s-এর জন্য লটারি শুরু করবেন?</string>
+    <string name="start_qura_message">সব সক্রিয় সদস্যের মধ্য থেকে এলোমেলোভাবে একজন বিজয়ী বাছাই হবে। ফলাফল কমিটিতে সেভ হবে।</string>
+    <string name="start_draw">লটারি শুরু করুন</string>
+    <string name="payout_to_winner">বিজয়ীকে প্রদান</string>
+    <string name="winner_month_line">বিজয়ী · মাস %1$d · %2$s</string>
+    <string name="full_settlement">এই মাসের পুরো টাকা</string>
+    <string name="receives">পাবেন</string>
+    <string name="collected_label">জমা</string>
+    <string name="pending_label">বাকি</string>
+    <string name="key_information">গুরুত্বপূর্ণ তথ্য</string>
+    <string name="key_information_text">কমিটির নিয়ম অনুযায়ী %1$s পুরো টাকা %2$s (জমা + বাকি) পাবেন।</string>
+    <string name="payout_history_note">এই প্রদান সব সদস্যের জন্য কমিটির ইতিহাসে রেকর্ড হবে।</string>
+    <string name="pay_now">এখন দিন (%1$s)</string>
+    <string name="add_to_pending_members">বাকি সদস্যদের তালিকায় যোগ করুন</string>
+    <string name="payout_kept_pending">প্রদান বাকি রাখা হয়েছে। আপনি পরে হিসাব থেকে %1$s-কে টাকা দিতে পারবেন।</string>
+    <string name="payout_recorded_title">প্রদান রেকর্ড হয়েছে</string>
+    <string name="amount_paid_to">%1$s দেওয়া হয়েছে %2$s-কে</string>
+    <string name="payout_recorded_message">%1$s-এর টাকা কমিটির ইতিহাসে রেকর্ড হয়েছে। এখন সব সদস্য এই আপডেট দেখতে পারবেন।</string>
+    <string name="share_receipt_whatsapp">WhatsApp-এ রসিদ শেয়ার করুন</string>
+    <string name="back_to_qura">লটারিতে ফিরে যান</string>
+    <string name="payout_receipt">প্রদানের রসিদ\n%1$s · মাস %2$d (%3$s)\nযাকে দেওয়া হয়েছে: %4$s\nপরিমাণ: %5$s\nতারিখ: %6$s</string>
+    <string name="draw_winner_first_title">এখনো কোনো বিজয়ী নেই</string>
+    <string name="no_committees_desc">শুরু করতে আপনার প্রথম কমিটি তৈরি করুন এবং তার সদস্য যোগ করুন।</string>
+    <string name="create_first_committee">প্রথম কমিটি তৈরি করুন</string>
+    <string name="committee_name_required">কমিটির নাম লিখুন</string>
+    <string name="next_payment_short">পরবর্তী: %1$s</string>
+    <string-array name="committee_types">
+        <item>পারিবারিক কল্যাণ</item>
+        <item>সঞ্চয়</item>
+        <item>অফিস</item>
+        <item>কমিউনিটি</item>
+        <item>অন্যান্য</item>
+    </string-array>
+    <string name="parchi_says">চিরকুটে নাম</string>
+    <string name="qura_complete">লটারি সম্পন্ন</string>
+    <string name="save">সেভ করুন</string>
+    <string name="set_winner_title">মাস %1$d (%2$s) কে পেয়েছে?</string>
+    <string name="winner_recorded">মাস %2$d-এর জন্য %1$s সেভ হয়েছে</string>
+    <string name="due_day_each_month">প্রতি মাসের %1$s তারিখ</string>
+    <string name="setting_color_theme">রঙের থিম</string>
+    <string name="theme_navy_gold">রয়্যাল নেভি ও গোল্ড</string>
+    <string name="theme_purple_rose">পার্পল ও রোজ গোল্ড</string>
+    <string name="theme_emerald">এমারেল্ড গ্রিন</string>
+    <string name="theme_royal_silver">রয়্যাল ব্লু ও সিলভার</string>
+    <string name="theme_sunset_red">সানসেট রেড ও গোল্ড</string>
+    <string name="theme_cream_champagne">ক্রিম ও শ্যাম্পেন গোল্ড</string>
+</resources>

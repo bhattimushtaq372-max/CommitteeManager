@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home "Collected this month" card: gradient in the colour theme with a soft sheen at the bottom right. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:endColor="?attr/heroEnd"
+                android:startColor="?attr/heroStart" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <!-- Thin sheen lines at the bottom right (stays right in Urdu/Arabic too) -->
+    <item
+        android:width="150dp"
+        android:height="26dp"
+        android:gravity="bottom|right">
+        <vector
+            android:width="150dp"
+            android:height="26dp"
+            android:viewportWidth="150"
+            android:viewportHeight="26">
+            <path
+                android:fillColor="#00000000"
+                android:strokeAlpha="0.55"
+                android:strokeColor="?attr/heroAmount"
+                android:strokeWidth="1.2"
+                android:pathData="M150,2 C118,16 80,24 20,26" />
+            <path
+                android:fillColor="#00000000"
+                android:strokeAlpha="0.3"
+                android:strokeColor="?attr/heroAmount"
+                android:strokeWidth="1"
+                android:pathData="M150,12 C126,20 100,25 70,26" />
+        </vector>
+    </item>
+</layer-list>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plan row, selected: gold border with a soft gold glow around it. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/_17sdp" />
+            <stroke
+                android:width="@dimen/_3sdp"
+                android:color="@color/premium_gold_glow" />
+        </shape>
+    </item>
+    <item android:inset="@dimen/_3sdp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:endColor="?attr/brand900"
+                android:startColor="?attr/brand800" />
+            <corners android:radius="@dimen/_13sdp" />
+            <stroke
+                android:width="@dimen/_2sdp"
+                android:color="?attr/accent500" />
+        </shape>
+    </item>
+</layer-list>

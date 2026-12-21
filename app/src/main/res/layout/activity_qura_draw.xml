@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_qura_screen">
+
+
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/statusBarSpace"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_20sdp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_53sdp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/_13sdp">
+
+            <FrameLayout
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/_33sdp"
+                android:layout_height="@dimen/_33sdp"
+                android:background="@drawable/bg_circle_white"
+                android:clickable="true"
+                android:contentDescription="@string/back"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="@dimen/_17sdp"
+                    android:layout_height="@dimen/_17sdp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_chevron_left"
+                    tools:ignore="ContentDescription" />
+            </FrameLayout>
+
+            <ImageView
+                android:layout_width="@dimen/_33sdp"
+                android:layout_height="@dimen/_27sdp"
+                android:layout_marginStart="@dimen/_12sdp"
+                android:src="@drawable/ic_header_people_light"
+                tools:ignore="ContentDescription" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_8sdp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif"
+                    android:maxLines="1"
+                    android:text="@string/qura_draw_title"
+                    android:textColor="?attr/onBrand"
+                    android:textSize="@dimen/_18ssp"
+                    android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:textColor="?attr/brand100"
+                android:textSize="@dimen/_10ssp"
+                tools:text="Family Committee · Month 8 · Aug" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/stage"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_208sdp"
+            android:layout_marginHorizontal="@dimen/_13sdp"
+            android:layout_marginTop="@dimen/_7sdp"
+            android:background="@drawable/bg_qura_stage"
+            android:clipChildren="false">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/bg_confetti"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/ivSlips"
+                android:layout_width="@dimen/_192sdp"
+                android:layout_height="@dimen/_192sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_qura_slips"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/ivBowl"
+                android:layout_width="@dimen/_192sdp"
+                android:layout_height="@dimen/_192sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_qura_bowl"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/ivFlyingSlip"
+                android:layout_width="@dimen/_37sdp"
+                android:layout_height="@dimen/_37sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_qura_slip"
+                android:visibility="invisible"
+                tools:ignore="ContentDescription" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_13sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif"
+                android:text="@string/who_in_draw"
+                android:textColor="?attr/onBrand"
+                android:textSize="@dimen/_14ssp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDrawCounts"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_dark"
+                android:fontFamily="sans-serif-medium"
+                android:paddingHorizontal="@dimen/_8sdp"
+                android:paddingVertical="@dimen/_3sdp"
+                android:textColor="?attr/accent500"
+                android:textSize="@dimen/_10ssp"
+                tools:text="6 left · 7 already won" />
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_weight="1"
+            android:overScrollMode="never">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipsDraw"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/_13sdp"
+                app:chipSpacingHorizontal="@dimen/_7sdp"
+                app:chipSpacingVertical="@dimen/_7sdp" />
+        </androidx.core.widget.NestedScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/_13sdp"
+            android:paddingTop="@dimen/_10sdp"
+            android:paddingBottom="@dimen/_18sdp">
+
+            <LinearLayout
+                android:id="@+id/btnStart"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_43sdp"
+                android:background="@drawable/bg_button_yellow"
+                android:clickable="true"
+                android:elevation="@dimen/_3sdp"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="@dimen/_18sdp"
+                    android:layout_height="@dimen/_18sdp"
+                    android:src="@drawable/ic_qura_navy"
+                    tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/tvStart"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:fontFamily="sans-serif"
+                    android:maxLines="1"
+                    android:text="@string/start_qura"
+                    android:textColor="?attr/onAccent"
+                    android:textSize="@dimen/_13ssp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

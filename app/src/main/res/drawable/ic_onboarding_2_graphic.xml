@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Background soft glow -->
+    <path
+        android:fillColor="?attr/brand50"
+        android:pathData="M120,120 A85,85 0 1,1 120,119.9 Z"/>
+
+    <!-- Clipboard shadow & body -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M70,45 H155 V180 C155,185 150,190 145,190 H80 C75,190 70,185 70,180 Z"/>
+
+    <!-- Clipboard inner paper -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,55 H149 V182 H76 Z"/>
+
+    <!-- Clipboard clip header -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M95,35 H130 V50 H95 Z"/>
+
+    <!-- Checklist items (Checkmarks & lines) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="?attr/brand900"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M86,75 L91,80 L100,70 M108,76 H138 M86,105 L91,110 L100,100 M108,106 H138 M86,135 L91,140 L100,130 M108,136 H138"/>
+
+    <!-- Prominent Clock on Right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M175,135 A38,38 0 1,1 175,134.9 Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="?attr/brand900"
+        android:strokeWidth="5"
+        android:pathData="M175,135 A35,35 0 1,1 175,134.9 Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="?attr/brand900"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M175,135 L175,115 M175,135 L190,135"/>
+
+    <!-- Accent burst rays -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="?attr/accent500"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M175,55 L165,45 M190,60 L205,50 M200,80 L215,80"/>
+
+</vector>

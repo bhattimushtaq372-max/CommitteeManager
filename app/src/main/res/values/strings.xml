@@ -1,0 +1,420 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">Committee App</string>
+    <string name="app_tagline">Plan • Manage • Grow</string>
+    <string name="splash_title_committee" translatable="false">Committee</string>
+    <string name="splash_title_app" translatable="false">App</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">Welcome!</string>
+    <string name="choose_your_language">Choose your\nlanguage</string>
+    <string name="select_preferred_language">Select your preferred language to continue</string>
+    <string name="search_language_hint">Search language…</string>
+    <string name="no_languages_found">No matching languages found</string>
+    <string name="lang_urdu">Urdu</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">English</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">Arabic</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">Continue</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="badge_manage_members">Manage\nMembers</string>
+    <string name="badge_fair_draw">Fair\nDraw</string>
+    <string name="badge_transparent">100%\nTransparent</string>
+
+    <string name="onboarding_title_1">Create your committee in a minute</string>
+    <string name="onboarding_desc_1">Add members, set goals and manage your committee easily.</string>
+
+    <string name="onboarding_title_2">A smarter way to manage your committee</string>
+    <string name="onboarding_highlight_2">committee</string>
+    <string name="onboarding_desc_2">Schedule meetings, track tasks and stay organized.</string>
+
+    <string name="onboarding_title_3">A fair draw, every single time</string>
+    <string name="onboarding_highlight_3">single</string>
+    <string name="onboarding_desc_3">Start the draw, reveal the winner and share the result with your group. No arguments.</string>
+
+    <string name="onboarding_title_4">Never miss a payment date</string>
+    <string name="onboarding_highlight_4">payment</string>
+    <string name="onboarding_desc_4">Reminders, activity tracking and schedules that keep your committee running smoothly.</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">Committee Book</string>
+    <string name="premium">Premium</string>
+    <string name="premium_subtitle">Unlock more features and manage your committee like a pro.</string>
+    <string name="feature_1">Unlimited Committees</string>
+    <string name="feature_2">Add Unlimited Members</string>
+    <string name="feature_3">Cloud Backup &amp; Sync</string>
+    <string name="feature_4">No Ads and Priority Support</string>
+    <string name="monthly">Monthly</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ month</string>
+    <string name="yearly">Yearly</string>
+    <string name="price_yearly">Rs 2,499</string>
+    <string name="per_year">/ year</string>
+    <string name="best_value">BEST VALUE</string>
+    <string name="save_30">Save 30%</string>
+    <string name="start_premium">Start Premium</string>
+    <string name="maybe_later">Maybe later</string>
+    <string name="premium_footer">Restore Purchase • Terms • Privacy</string>
+    <string name="plan_yearly_label">Yearly (Rs 2,499)</string>
+    <string name="plan_monthly_label">Monthly (Rs 299)</string>
+    <string name="subscribing_plan">Subscribing to %1$s plan…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="welcome_home">Welcome to Committee Manager!</string>
+    <string name="your_committees">Your Committees</string>
+    <string name="home_empty_desc">Start creating and managing your committees with fair draws and payment tracking.</string>
+    <string name="btn_create_committee">Create New Committee</string>
+    <string name="change_language">Change Language</string>
+
+    <string name="collected_this_month">Collected This Month</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">Active Committees</string>
+    <string name="next_payment_label">Next Payment</string>
+    <string name="see_all">See all</string>
+    <string name="active">Active</string>
+    <string name="paid_suffix">%1$d%% Paid</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_committees">Committees</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">No committees yet</string>
+    <string name="empty_committees_desc">Start your first committee and\nmanage your members easily.</string>
+    <string name="btn_create_first_committee">Create your first committee</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">New Committee</string>
+    <string name="committee_name_label">Committee Name</string>
+    <string name="committee_name_hint">Family Committee</string>
+    <string name="monthly_amount_label">Monthly Amount (Rs)</string>
+    <string name="monthly_amount_hint">10,000</string>
+    <string name="duration_months_label">Duration (Months)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">Start Date</string>
+    <string name="start_date_hint">5 Jan 2027</string>
+    <string name="end_of_month_label">End of Month</string>
+    <string name="end_of_month_hint">5th of each month</string>
+    <string name="committee_type_label">Committee Type</string>
+    <string name="members_label">Members</string>
+    <string name="btn_add_member">Add Member</string>
+    <string name="member_name_hint">Member Name</string>
+    <string name="phone_optional_hint">Phone (Optional)</string>
+    <string name="add_members_or_purpose">Add Members or Add Purpose</string>
+    <string name="btn_save_committee">Save Committee</string>
+    <string name="committee_saved">Committee saved successfully!</string>
+    <string name="fill_all_fields">Please enter a committee name and amount</string>
+    <string name="valid_amount_error">Enter an amount greater than zero</string>
+    <string name="valid_duration_error">Enter a duration from 1 to 60 months</string>
+    <string name="add_at_least_one_member">Add at least one member</string>
+    <string name="confirm_remove_member">Remove %1$s from this committee?</string>
+    <string name="mark_as_paid">Mark this month as paid?</string>
+    <string name="mark_as_pending">Mark this month as pending?</string>
+    <string name="all_members_drawn">Every member has already won a draw.</string>
+    <string name="confirm_payout">Record the payout to %1$s for %2$s? This only records the payout in this app; it does not transfer money.</string>
+    <string name="payout_recorded">Payout recorded for %1$s</string>
+    <string name="payout_already_recorded">Payout already recorded for this month</string>
+    <string name="whatsapp_unavailable">No app is available to send this reminder</string>
+    <string name="collection_open_winner">Collection open - Draw winner: %1$s</string>
+    <string name="winner_not_selected">No winner selected</string>
+    <string name="payout_recorded_button">Payout recorded</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="paid_on_date">Paid · %1$s</string>
+    <string name="pending_payment">Pending</string>
+    <string name="owes_amount">Owes Rs %1$s</string>
+    <string name="committee_not_found">Committee could not be found</string>
+    <string name="add">Add</string>
+    <string name="remove">Remove</string>
+    <string name="record_payout">Record payout</string>
+    <string name="draw_winner_before_payout">Draw this month’s winner before recording the payout</string>
+    <string name="share_payment_reminder">Share payment reminder</string>
+    <string name="qura_winner_title">Draw winner</string>
+    <string name="qura_winner_message">The winner for %1$s is %2$s.</string>
+    <string name="winner_selected_button">Winner: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / month • %2$s</string>
+    <string name="qura_winner_subtitle">This month’s draw winner is %1$s.</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">Total pot</string>
+    <string name="total_pot_value">Rs 120,000</string>
+    <string name="members_count_label">Members</string>
+    <string name="months_left_label">Months left</string>
+    <string name="tab_members">Members</string>
+    <string name="tab_schedule">Schedule</string>
+    <string name="tab_hisaab">Accounts</string>
+    <string name="tab_qura">Draw</string>
+
+    <string name="collection_open_banner">Collection open - Draw winner: All</string>
+    <string name="days_left_banner">5 days left</string>
+    <string name="pending">Pending</string>
+    <string name="paid">Paid</string>
+    <string name="add_member">+ Add member</string>
+    <string name="next_qura_draw">Next draw</string>
+    <string name="not_drawn_yet">Not drawn yet</string>
+    <string name="winner_prefix">Winner: %1$s</string>
+    <string name="this_month">This month</string>
+    <string name="paid_stat_count">%1$d of %2$d paid</string>
+    <string name="still_pending_count">%1$d still pending</string>
+    <string name="collected_stat_label">Collected</string>
+    <string name="pending_stat_label">Pending</string>
+    <string name="payout_stat_label">Payout</string>
+    <string name="member_wise_hisaab">Member-wise accounts</string>
+    <string name="send_payout_to_winner">Send payout to winner</string>
+    <string name="qura_title">Lucky Draw</string>
+    <string name="qura_subtitle">Start the draw to reveal the winner for this month!</string>
+    <string name="btn_draw_parchi">Start Draw</string>
+    <string name="select_language">Select Language</string>
+    <string name="back">Back</string>
+    <string name="notifications">Notifications</string>
+    <!-- Reports -->
+    <string name="tab_reports">Reports</string>
+    <string name="tab_settings">Settings</string>
+    <string name="monthly_collection">Monthly collection</string>
+    <string name="legend_paid">Paid</string>
+    <string name="legend_pending">Pending</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">Paid vs pending · %1$s</string>
+    <string name="paid_amount">Paid Rs %1$s</string>
+    <string name="pending_amount">Pending Rs %1$s</string>
+    <string name="export_pdf">Export as PDF</string>
+    <string name="share_image">Share as image</string>
+    <string name="report_file_title">%1$s · Report</string>
+    <string name="report_generated">Generated on %1$s</string>
+    <string name="export_failed">Could not create the file</string>
+    <string name="choose_committee">Choose committee</string>
+
+    <!-- Settings -->
+    <string name="your_plan">Your plan</string>
+    <string name="free_plan">Free plan</string>
+    <string name="go_premium">Go Premium</string>
+    <string name="section_preferences">PREFERENCES</string>
+    <string name="section_data">DATA</string>
+    <string name="section_more">MORE</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="dark_theme_soon">Dark theme is coming soon</string>
+    <string name="setting_notifications">Notifications</string>
+    <string name="notifications_on">On</string>
+    <string name="notifications_off">Off</string>
+    <string name="setting_backup">Backup &amp; Restore</string>
+    <string name="backup_never">Never</string>
+    <string name="backup_today">Today</string>
+    <string name="rate_app">Rate the app</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="privacy_soon">The privacy policy will be available soon</string>
+    <string name="about">About</string>
+    <string name="about_message">%1$s\nVersion %2$s\n\nPlan • Manage • Grow</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">Backup status</string>
+    <string name="backup_safe">Your data is safe</string>
+    <string name="backup_none">No backup yet</string>
+    <string name="last_backup">Last backup</string>
+    <string name="saved_label">Saved</string>
+    <string name="saved_summary">%1$d committees • %2$s</string>
+    <string name="backup_now">Backup now</string>
+    <string name="backup_done">Backup saved</string>
+    <string name="auto_backup">Auto backup</string>
+    <string name="auto_backup_desc">Backup automatically every day</string>
+    <string name="premium_badge">PREMIUM</string>
+    <string name="restore_from_backup">Restore from backup</string>
+    <string name="cloud">Cloud</string>
+    <string name="restore">Restore</string>
+    <string name="backup_item_summary">%1$d committees, %2$d members</string>
+    <string name="no_backups">No backups yet. Tap Backup now to create one.</string>
+    <string name="restore_from_file">Restore from file</string>
+    <string name="restore_confirm_title">Restore this backup?</string>
+    <string name="restore_confirm_message">Your current committees will be replaced with the ones in this backup.</string>
+    <string name="restore_done">Backup restored</string>
+    <string name="restore_failed">This file is not a valid Committee App backup</string>
+    <string name="share_backup">Share backup</string>
+    <string name="today_at">Today, %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$d committees</string>
+    <string name="qura_this_month">This month · %1$s</string>
+    <string name="qura_ready">Ready to draw</string>
+    <string name="qura_in_draw">In the draw</string>
+    <string name="qura_already_won">Already won</string>
+    <string name="past_winners">Past winners</string>
+    <string name="no_winners_yet">No winners drawn yet</string>
+    <string name="open_committee">Open committee</string>
+    <!-- Committee details -->
+    <string name="days_left">%1$d days left</string>
+    <string name="due_today">Due today</string>
+    <string name="overdue">Overdue</string>
+    <string name="start_qura">Start Draw</string>
+    <string name="qura_done_for">Draw done · %1$s</string>
+    <string name="drawn_in">Drawn in %1$s</string>
+    <string name="month_number">Month %1$d</string>
+    <string name="month_label">Month %1$d · %2$s</string>
+    <string name="replay_result">Replay result</string>
+    <string name="collection_open_all">Collection open - Draw winner: All</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">Draw</string>
+    <string name="qura_draw_subtitle">%1$s · Month %2$d · %3$s</string>
+    <string name="who_in_draw">Who is in the draw?</string>
+    <string name="draw_left_won">%1$d left · %2$d already won</string>
+    <string name="drawing">Drawing…</string>
+    <string name="qura_winner_screen">Draw Winner</string>
+    <string name="winner_label">WINNER</string>
+    <string name="receives_amount">Receives %1$s</string>
+    <string name="winner_confirm_note">After you confirm, %1$s will be marked as the winner and collection opens for everyone.</string>
+    <string name="winner_confirmed_note">%1$s won the draw for %2$s.</string>
+    <string name="save_as_video">Save as Video</string>
+    <string name="share_on_whatsapp">Share on WhatsApp</string>
+    <string name="confirm_winner">Confirm Winner</string>
+    <string name="share_result">Share result</string>
+    <string name="saving">Saving…</string>
+    <string name="video_saved">Video saved to Movies</string>
+    <string name="image_saved">Saved to gallery</string>
+    <string name="save_failed">Could not save. Please try again.</string>
+    <string name="storage_permission_needed">Storage permission is needed to save</string>
+    <string name="share_qura_result">Share Draw Result</string>
+    <string name="qura_draw_caps">LUCKY DRAW</string>
+    <string name="message_label">MESSAGE</string>
+    <string name="send_to">Send to</string>
+    <string name="save_to_gallery">Save to gallery</string>
+    <string name="more_apps">More apps</string>
+    <string name="result_message">%1$s, %2$s draw: %3$s is the winner and will receive %4$s.</string>
+    <string name="month_year_index">%1$s · Month %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">Remind %1$s</string>
+    <string name="pending_due">Pending · %1$s · due %2$s</string>
+    <string name="message_editable">Message (you can edit it)</string>
+    <string name="tone_friendly">Friendly</string>
+    <string name="tone_polite">Polite</string>
+    <string name="tone_urgent">Urgent</string>
+    <string name="tone_urdu">Urdu</string>
+    <string name="send_on_whatsapp">Send on WhatsApp</string>
+    <string name="members_still_pending">%1$d members are still pending</string>
+    <string name="pending_names_more">%1$s and %2$d others</string>
+    <string name="remind_all">Remind all</string>
+    <string name="close">Close</string>
+    <string name="reminder_friendly" translatable="false">Hi %1$s! Please send your %2$s payment of %3$s by %4$s. Thank you 😊</string>
+    <string name="reminder_polite" translatable="false">Dear %1$s, I hope you are doing well. Kindly pay your %2$s installment of %3$s by %4$s. Thank you.</string>
+    <string name="reminder_urgent" translatable="false">%1$s, your %2$s payment of %3$s is still pending. Please send it today; the last date is %4$s.</string>
+    <string name="reminder_urdu" translatable="false">السلام علیکم %1$s! %2$s کی %3$s کی قسط %4$s تک بھیج دیں۔ شکریہ</string>
+    <string name="reminder_all_message" translatable="false">Hi everyone! Please send your %1$s payment of %2$s by %3$s. Members still pending: %4$s. Thank you 😊</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">Reminders</string>
+    <string name="preview_caps">PREVIEW</string>
+    <string name="reminder_word">Reminder</string>
+    <string name="now_label">now</string>
+    <string name="reminder_preview_title">Committee payment is due tomorrow</string>
+    <string name="reminder_preview_body">%1$s · %2$s · due %3$s</string>
+    <string name="remind_before">REMIND ME BEFORE THE FINAL DATE</string>
+    <string name="two_days_before">2 days before</string>
+    <string name="two_days_desc">A nice reminder to get ready</string>
+    <string name="one_day_before">1 day before</string>
+    <string name="one_day_desc">Last reminder before the date</string>
+    <string name="qura_day">Draw day (for admin)</string>
+    <string name="qura_day_desc">A day 0 alert on the final date</string>
+    <string name="reminder_time">REMINDER TIME</string>
+    <string name="same_time">Same time for every reminder</string>
+    <string name="save_reminders">Save reminders</string>
+    <string name="reminders_saved">Reminders saved</string>
+    <string name="reminders_need_permission">Allow notifications to get reminders</string>
+    <string name="notif_due_in_days">Payment due in %1$d days</string>
+    <string name="notif_due_tomorrow">Payment due tomorrow</string>
+    <string name="notif_due_today">Draw day: payment due today</string>
+    <string name="reminder_channel">Payment reminders</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">No members yet</string>
+    <string name="no_members_desc">Add the people in this committee. There is no limit on members.</string>
+    <string name="add_first_member">Add first member</string>
+    <string name="add_many_at_once">Add many at once</string>
+    <string name="add_many_title">Add many members</string>
+    <string name="add_many_message">Type one name on each line.</string>
+    <string name="add_many_hint">Ahmed\nSana\nBilal</string>
+    <string name="members_added">%1$d members added</string>
+    <string name="remove_member_title">Remove %1$s?</string>
+    <string name="remove_member_message">%1$s will be removed from %2$s and their payment records will be deleted.</string>
+    <string name="mark_paid_title">Mark %1$s as paid?</string>
+    <string name="mark_pending_title">Mark %1$s as pending?</string>
+    <string name="mark_paid_message">This month\'s payment of %1$s will be recorded for today.</string>
+    <string name="mark_pending_message">This month\'s recorded payment will be removed.</string>
+    <string name="mark_paid_action">Mark paid</string>
+    <string name="mark_pending_action">Mark pending</string>
+    <string name="record_payout_title">Record payout?</string>
+    <string name="no_internet_title">No internet connection</string>
+    <string name="no_internet_message">Backup and restore need internet. Your committees and reminders still work offline.</string>
+    <string name="try_again">Try again</string>
+    <string name="continue_offline">Continue offline</string>
+    <string name="still_offline">Still offline</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">Paused</string>
+    <string name="manage_members">Manage</string>
+    <string name="members_title">Members</string>
+    <string name="mark_selected_active">Mark selected as active</string>
+    <string name="pause_selected">Pause selected (%1$d)</string>
+    <string name="delete_selected">Delete selected (%1$d)</string>
+    <string name="select_members_first">Select members first</string>
+    <string name="members_marked_active">%1$d members marked active</string>
+    <string name="members_paused">%1$d members paused</string>
+    <string name="delete_members_title">Delete %1$d members?</string>
+    <string name="delete_members_message">They will be removed from %1$s and their payment records will be deleted.</string>
+    <string name="delete">Delete</string>
+    <string name="start_qura_title">Start the draw for %1$s?</string>
+    <string name="start_qura_message">A random winner will be selected from all active members. The result will be saved in the committee.</string>
+    <string name="start_draw">Start Draw</string>
+    <string name="payout_to_winner">Payout to Winner</string>
+    <string name="winner_month_line">Winner · Month %1$d · %2$s</string>
+    <string name="full_settlement">Full settlement amount for this month</string>
+    <string name="receives">Receives</string>
+    <string name="collected_label">Collected</string>
+    <string name="pending_label">Pending</string>
+    <string name="key_information">Key Information</string>
+    <string name="key_information_text">%1$s will receive the full settlement amount of %2$s (collected + pending) as per the committee rules.</string>
+    <string name="payout_history_note">The payout will be recorded in the committee history for all members.</string>
+    <string name="pay_now">Pay now (%1$s)</string>
+    <string name="add_to_pending_members">Add to pending members</string>
+    <string name="payout_kept_pending">Payout kept pending. You can pay %1$s later from Accounts.</string>
+    <string name="payout_recorded_title">Payout Recorded</string>
+    <string name="amount_paid_to">%1$s paid to %2$s</string>
+    <string name="payout_recorded_message">%1$s\'s settlement has been recorded in the committee history. All members can now view this update.</string>
+    <string name="share_receipt_whatsapp">Share receipt on WhatsApp</string>
+    <string name="back_to_qura">Back to Draw</string>
+    <string name="payout_receipt">Payout receipt\n%1$s · Month %2$d (%3$s)\nPaid to: %4$s\nAmount: %5$s\nDate: %6$s</string>
+    <string name="draw_winner_first_title">No winner yet</string>
+    <string name="no_committees_desc">Create your first committee and add its members to get started.</string>
+    <string name="create_first_committee">Create first committee</string>
+    <string name="committee_name_required">Enter a committee name</string>
+    <string name="next_payment_short">Next: %1$s</string>
+    <string-array name="committee_types">
+        <item>Family Welfare</item>
+        <item>Savings</item>
+        <item>Office</item>
+        <item>Community</item>
+        <item>Other</item>
+    </string-array>
+    <string name="parchi_says">The winner is</string>
+    <string name="qura_complete">Draw complete</string>
+    <string name="save">Save</string>
+    <string name="set_winner_title">Who received Month %1$d (%2$s)?</string>
+    <string name="winner_recorded">%1$s recorded for Month %2$d</string>
+    <string name="due_day_each_month">%1$s of each month</string>
+    <string name="setting_color_theme">Color theme</string>
+    <string name="theme_navy_gold">Royal Navy &amp; Gold</string>
+    <string name="theme_purple_rose">Purple &amp; Rose Gold</string>
+    <string name="theme_emerald">Emerald Green</string>
+    <string name="theme_royal_silver">Royal Blue &amp; Silver</string>
+    <string name="theme_sunset_red">Sunset Red &amp; Gold</string>
+    <string name="theme_cream_champagne">Cream &amp; Champagne Gold</string>
+</resources>

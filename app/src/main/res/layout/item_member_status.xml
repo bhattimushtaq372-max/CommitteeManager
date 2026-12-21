@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_50sdp"
+    android:layout_marginBottom="@dimen/_8sdp"
+    android:background="@drawable/bg_member_card"
+    android:elevation="@dimen/_1sdp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/_10sdp"
+    android:paddingEnd="@dimen/_7sdp">
+
+    <FrameLayout
+        android:id="@+id/layoutAvatar"
+        android:layout_width="@dimen/_32sdp"
+        android:layout_height="@dimen/_32sdp"
+        android:background="@drawable/bg_avatar_soft_yellow">
+
+        <TextView
+            android:id="@+id/tvAvatarInitial"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="sans-serif"
+            android:textSize="@dimen/_13ssp"
+            android:textStyle="bold"
+            tools:text="A" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvMemberName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:textColor="@color/text_dark"
+        android:textSize="@dimen/_13ssp"
+        tools:text="Ahmed" />
+
+    <TextView
+        android:id="@+id/tvStatusBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_22sdp"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:textSize="@dimen/_10ssp"
+        tools:background="@drawable/bg_badge_active"
+        tools:text="Paid" />
+
+    <FrameLayout
+        android:id="@+id/btnWhatsappShare"
+        android:layout_width="@dimen/_28sdp"
+        android:layout_height="@dimen/_28sdp"
+        android:layout_marginStart="@dimen/_7sdp"
+        android:background="@drawable/bg_whatsapp_square"
+        android:clickable="true"
+        android:contentDescription="@string/send_on_whatsapp"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="@dimen/_17sdp"
+            android:layout_height="@dimen/_17sdp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_whatsapp"
+            tools:ignore="ContentDescription" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/btnRemoveMember"
+        android:layout_width="@dimen/_25sdp"
+        android:layout_height="@dimen/_25sdp"
+        android:layout_marginStart="@dimen/_7sdp"
+        android:background="@drawable/bg_circle_soft_grey"
+        android:clickable="true"
+        android:contentDescription="@string/remove"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="@dimen/_12sdp"
+            android:layout_height="@dimen/_12sdp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_close_navy"
+            app:tint="?attr/appInk"
+            tools:ignore="ContentDescription" />
+    </FrameLayout>
+</LinearLayout>

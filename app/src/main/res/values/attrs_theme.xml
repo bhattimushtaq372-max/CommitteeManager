@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="brand950" format="color" />
+    <attr name="brand900" format="color" />
+    <attr name="brand600" format="color" />
+    <attr name="brand850" format="color" />
+    <attr name="brand800" format="color" />
+    <attr name="brand700" format="color" />
+    <attr name="brand500" format="color" />
+    <attr name="brand300" format="color" />
+    <attr name="brand200" format="color" />
+    <attr name="brand100" format="color" />
+    <attr name="brand50" format="color" />
+    <attr name="accent500" format="color" />
+    <attr name="accent300" format="color" />
+    <attr name="accent700" format="color" />
+    <attr name="onBrand" format="color" />
+    <attr name="onAccent" format="color" />
+    <attr name="heroStart" format="color" />
+    <attr name="heroEnd" format="color" />
+    <attr name="heroTitle" format="color" />
+    <attr name="heroAmount" format="color" />
+    <attr name="heroText" format="color" />
+    <attr name="heroIcon" format="color" />
+    <attr name="trophyLight" format="color" />
+    <attr name="trophyMid" format="color" />
+    <attr name="trophyDark" format="color" />
+    <attr name="heroDivider" format="color" />
+    <attr name="heroSwoosh" format="color" />
+    <attr name="appBg" format="color" />
+    <attr name="appSurface" format="color" />
+    <attr name="appSurfaceSoft" format="color" />
+    <attr name="appBorder" format="color" />
+    <attr name="appInk" format="color" />
+    <attr name="appInkBrand" format="color" />
+    <attr name="appIconCircle" format="color" />
+    <attr name="ringTrack" format="color" />
+    <attr name="ringArcStart" format="color" />
+    <attr name="ringArcMid" format="color" />
+</resources>

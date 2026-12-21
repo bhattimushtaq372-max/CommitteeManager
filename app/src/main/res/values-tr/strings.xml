@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Komite Uygulaması</string>
+    <string name="app_tagline">Planla • Yönet • Büyüt</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">Hoş Geldiniz!</string>
+    <string name="choose_your_language">Dilinizi\nseçin</string>
+    <string name="select_preferred_language">Devam etmek için tercih ettiğiniz dili seçin</string>
+    <string name="search_language_hint">Dil ara…</string>
+    <string name="no_languages_found">Eşleşen dil bulunamadı</string>
+    <string name="lang_urdu">Urduca</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">İngilizce</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">Arapça</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">Devam Et</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">Atla</string>
+    <string name="btn_next">İleri</string>
+    <string name="btn_get_started">Başla</string>
+    <string name="badge_manage_members">Üyeleri\nYönet</string>
+    <string name="badge_fair_draw">Adil\nÇekiliş</string>
+    <string name="badge_transparent">%100\nŞeffaf</string>
+
+    <string name="onboarding_title_1">Bir dakikada komitenizi oluşturun</string>
+    <string name="onboarding_desc_1">Üye ekleyin, hedefler belirleyin ve komitenizi kolayca yönetin.</string>
+
+    <string name="onboarding_title_2">Komitenizi yönetmenin daha akıllı yolu</string>
+    <string name="onboarding_highlight_2">Komitenizi</string>
+    <string name="onboarding_desc_2">Toplantılar planlayın, görevleri takip edin ve düzenli kalın.</string>
+
+    <string name="onboarding_title_3">Her seferinde adil bir kura</string>
+    <string name="onboarding_highlight_3">adil</string>
+    <string name="onboarding_desc_3">Bir kura kağıdı çekin, kazananı açıklayın ve sonucu grubunuzla paylaşın. Tartışma yok.</string>
+
+    <string name="onboarding_title_4">Ödeme tarihini asla kaçırmayın</string>
+    <string name="onboarding_highlight_4">Ödeme</string>
+    <string name="onboarding_desc_4">Komitenizin sorunsuz yürümesini sağlayan hatırlatıcılar, etkinlik takibi ve planlar.</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">Komite Defteri</string>
+    <string name="premium">Premium</string>
+    <string name="premium_subtitle">Daha fazla özelliğin kilidini açın ve komitenizi profesyonel gibi yönetin.</string>
+    <string name="feature_1">Sınırsız Komite</string>
+    <string name="feature_2">Sınırsız Üye Ekleme</string>
+    <string name="feature_3">Bulut Yedekleme ve Eşitleme</string>
+    <string name="feature_4">Reklamsız ve Öncelikli Destek</string>
+    <string name="monthly">Aylık</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ ay</string>
+    <string name="yearly">Yıllık</string>
+    <string name="price_yearly">Rs 2.499</string>
+    <string name="per_year">/ yıl</string>
+    <string name="best_value">EN İYİ DEĞER</string>
+    <string name="save_30">%30 Tasarruf</string>
+    <string name="start_premium">Premium Başlat</string>
+    <string name="maybe_later">Belki sonra</string>
+    <string name="premium_footer">Satın Alımı Geri Yükle • Koşullar • Gizlilik</string>
+    <string name="plan_yearly_label">Yıllık (Rs 2.499)</string>
+    <string name="plan_monthly_label">Aylık (Rs 299)</string>
+    <string name="subscribing_plan">%1$s planına abone olunuyor…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">Tekrar Hoş Geldiniz!</string>
+    <string name="welcome_home">Komite Yöneticisine Hoş Geldiniz!</string>
+    <string name="your_committees">Komiteleriniz</string>
+    <string name="home_empty_desc">Adil kura ve ödeme takibiyle komitelerinizi oluşturmaya ve yönetmeye başlayın.</string>
+    <string name="btn_create_committee">Yeni Komite Oluştur</string>
+    <string name="change_language">Dili Değiştir</string>
+
+    <string name="collected_this_month">Bu Ay Toplanan</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">Aktif Komiteler</string>
+    <string name="next_payment_label">Sonraki Ödeme</string>
+    <string name="see_all">Tümünü gör</string>
+    <string name="active">Aktif</string>
+    <string name="paid_suffix">%%%1$d Ödendi</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_committees">Komiteler</string>
+    <string name="tab_calendar">Takvim</string>
+    <string name="tab_profile">Profil</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">Henüz komite yok</string>
+    <string name="empty_committees_desc">İlk komitenizi başlatın ve\nüyelerinizi kolayca yönetin.</string>
+    <string name="btn_create_first_committee">İlk komitenizi oluşturun</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">Yeni Komite</string>
+    <string name="committee_name_label">Komite Adı</string>
+    <string name="committee_name_hint">Aile Komitesi</string>
+    <string name="monthly_amount_label">Aylık Tutar (Rs)</string>
+    <string name="monthly_amount_hint">10.000</string>
+    <string name="duration_months_label">Süre (Ay)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">Başlangıç Tarihi</string>
+    <string name="start_date_hint">5 Oca 2027</string>
+    <string name="end_of_month_label">Ay Sonu</string>
+    <string name="end_of_month_hint">Her ayın 5. günü</string>
+    <string name="committee_type_label">Komite Türü</string>
+    <string name="members_label">Üyeler</string>
+    <string name="btn_add_member">Üye Ekle</string>
+    <string name="member_name_hint">Üye Adı</string>
+    <string name="phone_optional_hint">Telefon (İsteğe bağlı)</string>
+    <string name="add_members_or_purpose">Üye veya Amaç Ekle</string>
+    <string name="btn_save_committee">Komiteyi Kaydet</string>
+    <string name="committee_saved">Komite başarıyla kaydedildi!</string>
+    <string name="fill_all_fields">Lütfen bir komite adı ve tutar girin</string>
+    <string name="valid_amount_error">Sıfırdan büyük bir tutar girin</string>
+    <string name="valid_duration_error">1 ile 60 ay arasında bir süre girin</string>
+    <string name="add_at_least_one_member">En az bir üye ekleyin</string>
+    <string name="confirm_remove_member">%1$s bu komiteden çıkarılsın mı?</string>
+    <string name="mark_as_paid">Bu ay ödendi olarak işaretlensin mi?</string>
+    <string name="mark_as_pending">Bu ay bekliyor olarak işaretlensin mi?</string>
+    <string name="all_members_drawn">Tüm üyeler zaten kurada çıktı.</string>
+    <string name="confirm_payout">%1$s için %2$s ödemesi kaydedilsin mi? Bu işlem ödemeyi yalnızca uygulamaya kaydeder; para transferi yapmaz.</string>
+    <string name="payout_recorded">Ödeme kaydedildi: %1$s</string>
+    <string name="payout_already_recorded">Bu ayın ödemesi zaten kaydedildi</string>
+    <string name="whatsapp_unavailable">Bu hatırlatmayı gönderecek uygulama yok</string>
+    <string name="collection_open_winner">Toplama açık - Kura kazananı: %1$s</string>
+    <string name="winner_not_selected">Kazanan seçilmedi</string>
+    <string name="payout_recorded_button">Ödeme kaydedildi</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%%%1$d</string>
+    <string name="paid_on_date">Ödendi · %1$s</string>
+    <string name="pending_payment">Bekliyor</string>
+    <string name="owes_amount">Borç: Rs %1$s</string>
+    <string name="committee_not_found">Komite bulunamadı</string>
+    <string name="add">Ekle</string>
+    <string name="remove">Çıkar</string>
+    <string name="record_payout">Ödemeyi kaydet</string>
+    <string name="draw_winner_before_payout">Ödemeyi kaydetmeden önce bu ayın kazananını çekin</string>
+    <string name="share_payment_reminder">Ödeme hatırlatması paylaş</string>
+    <string name="qura_winner_title">Kura kazananı</string>
+    <string name="qura_winner_message">%1$s kazananı: %2$s.</string>
+    <string name="winner_selected_button">Kazanan: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / ay • %2$s</string>
+    <string name="qura_winner_subtitle">Bu ayın kura kazananı: %1$s.</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">Toplam tutar</string>
+    <string name="total_pot_value">Rs 120.000</string>
+    <string name="members_count_label">Üyeler</string>
+    <string name="months_left_label">Kalan ay</string>
+    <string name="tab_members">Üyeler</string>
+    <string name="tab_schedule">Takvim</string>
+    <string name="tab_hisaab">Hesap</string>
+    <string name="tab_qura">Kura</string>
+
+    <string name="collection_open_banner">Toplama açık - Kura kazananı: Herkes</string>
+    <string name="days_left_banner">5 gün kaldı</string>
+    <string name="pending">Bekliyor</string>
+    <string name="paid">Ödendi</string>
+    <string name="add_member">+ Üye ekle</string>
+    <string name="next_qura_draw">Sonraki kura</string>
+    <string name="not_drawn_yet">Henüz çekilmedi</string>
+    <string name="winner_prefix">Kazanan: %1$s</string>
+    <string name="this_month">Bu ay</string>
+    <string name="paid_stat_count">%1$d / %2$d ödedi</string>
+    <string name="still_pending_count">%1$d kişi hâlâ bekliyor</string>
+    <string name="collected_stat_label">Toplanan</string>
+    <string name="pending_stat_label">Bekleyen</string>
+    <string name="payout_stat_label">Ödeme</string>
+    <string name="member_wise_hisaab">Üye bazında hesap</string>
+    <string name="send_payout_to_winner">Kazanana ödeme gönder</string>
+    <string name="qura_title">Şanslı Kura Çekilişi</string>
+    <string name="qura_subtitle">Bu ayın kazananını görmek için bir kura kağıdı çekin!</string>
+    <string name="btn_draw_parchi">Kura Çek</string>
+    <string name="select_language">Dil Seçin</string>
+    <string name="back">Geri</string>
+    <string name="notifications">Bildirimler</string>
+    <!-- Reports -->
+    <string name="tab_reports">Raporlar</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="monthly_collection">Aylık toplama</string>
+    <string name="legend_paid">Ödendi</string>
+    <string name="legend_pending">Bekliyor</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">Ödenen ve bekleyen · %1$s</string>
+    <string name="paid_amount">Ödenen Rs %1$s</string>
+    <string name="pending_amount">Bekleyen Rs %1$s</string>
+    <string name="export_pdf">PDF olarak dışa aktar</string>
+    <string name="share_image">Resim olarak paylaş</string>
+    <string name="report_file_title">%1$s · Rapor</string>
+    <string name="report_generated">Oluşturulma: %1$s</string>
+    <string name="export_failed">Dosya oluşturulamadı</string>
+    <string name="choose_committee">Komite seçin</string>
+
+    <!-- Settings -->
+    <string name="your_plan">Planınız</string>
+    <string name="free_plan">Ücretsiz plan</string>
+    <string name="go_premium">Premium\'a Geç</string>
+    <string name="section_preferences">TERCİHLER</string>
+    <string name="section_data">VERİLER</string>
+    <string name="section_more">DAHA FAZLA</string>
+    <string name="setting_language">Dil</string>
+    <string name="setting_theme">Tema</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="dark_theme_soon">Koyu tema yakında geliyor</string>
+    <string name="setting_notifications">Bildirimler</string>
+    <string name="notifications_on">Açık</string>
+    <string name="notifications_off">Kapalı</string>
+    <string name="setting_backup">Yedekle ve Geri Yükle</string>
+    <string name="backup_never">Hiç</string>
+    <string name="backup_today">Bugün</string>
+    <string name="rate_app">Uygulamayı puanla</string>
+    <string name="privacy_policy">Gizlilik politikası</string>
+    <string name="privacy_soon">Gizlilik politikası yakında hazır olacak</string>
+    <string name="about">Hakkında</string>
+    <string name="about_message">%1$s\nSürüm %2$s\n\nPlanla • Yönet • Büyüt</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">Tamam</string>
+    <string name="cancel">İptal</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">Yedekleme durumu</string>
+    <string name="backup_safe">Verileriniz güvende</string>
+    <string name="backup_none">Henüz yedek yok</string>
+    <string name="last_backup">Son yedek</string>
+    <string name="saved_label">Kaydedildi</string>
+    <string name="saved_summary">%1$d komite • %2$s</string>
+    <string name="backup_now">Şimdi yedekle</string>
+    <string name="backup_done">Yedek kaydedildi</string>
+    <string name="auto_backup">Otomatik yedekleme</string>
+    <string name="auto_backup_desc">Her gün otomatik yedekle</string>
+    <string name="premium_badge">PREMIUM</string>
+    <string name="restore_from_backup">Yedekten geri yükle</string>
+    <string name="cloud">Bulut</string>
+    <string name="restore">Geri yükle</string>
+    <string name="backup_item_summary">%1$d komite, %2$d üye</string>
+    <string name="no_backups">Henüz yedek yok. Oluşturmak için Şimdi yedekle seçeneğine dokunun.</string>
+    <string name="restore_from_file">Dosyadan geri yükle</string>
+    <string name="restore_confirm_title">Bu yedek geri yüklensin mi?</string>
+    <string name="restore_confirm_message">Mevcut komiteleriniz bu yedekteki komitelerle değiştirilecek.</string>
+    <string name="restore_done">Yedek geri yüklendi</string>
+    <string name="restore_failed">Bu dosya geçerli bir Komite Uygulaması yedeği değil</string>
+    <string name="share_backup">Yedeği paylaş</string>
+    <string name="today_at">Bugün, %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$d komite</string>
+    <string name="qura_this_month">Bu ay · %1$s</string>
+    <string name="qura_ready">Çekilişe hazır</string>
+    <string name="qura_in_draw">Kurada</string>
+    <string name="qura_already_won">Zaten kazandı</string>
+    <string name="past_winners">Önceki kazananlar</string>
+    <string name="no_winners_yet">Henüz kazanan çekilmedi</string>
+    <string name="open_committee">Komiteyi aç</string>
+    <!-- Committee details -->
+    <string name="days_left">%1$d gün kaldı</string>
+    <string name="due_today">Son gün bugün</string>
+    <string name="overdue">Gecikmiş</string>
+    <string name="start_qura">Kurayı Başlat</string>
+    <string name="qura_done_for">Kura çekildi · %1$s</string>
+    <string name="drawn_in">Çekiliş: %1$s</string>
+    <string name="month_number">Ay %1$d</string>
+    <string name="month_label">Ay %1$d · %2$s</string>
+    <string name="replay_result">Sonucu tekrar göster</string>
+    <string name="collection_open_all">Toplama açık - Kura kazananı: Herkes</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">Kura Çekilişi</string>
+    <string name="qura_draw_subtitle">%1$s · Ay %2$d · %3$s</string>
+    <string name="who_in_draw">Kurada kimler var?</string>
+    <string name="draw_left_won">%1$d kaldı · %2$d zaten kazandı</string>
+    <string name="drawing">Çekiliyor…</string>
+    <string name="qura_winner_screen">Kura Kazananı</string>
+    <string name="winner_label">KAZANAN</string>
+    <string name="receives_amount">Alacağı tutar: %1$s</string>
+    <string name="winner_confirm_note">Onayladığınızda %1$s kazanan olarak işaretlenecek ve herkes için toplama başlayacak.</string>
+    <string name="winner_confirmed_note">%2$s kurasını %1$s kazandı.</string>
+    <string name="save_as_video">Video olarak kaydet</string>
+    <string name="share_on_whatsapp">WhatsApp\'ta paylaş</string>
+    <string name="confirm_winner">Kazananı Onayla</string>
+    <string name="share_result">Sonucu paylaş</string>
+    <string name="saving">Kaydediliyor…</string>
+    <string name="video_saved">Video, Filmler klasörüne kaydedildi</string>
+    <string name="image_saved">Galeriye kaydedildi</string>
+    <string name="save_failed">Kaydedilemedi. Lütfen tekrar deneyin.</string>
+    <string name="storage_permission_needed">Kaydetmek için depolama izni gerekiyor</string>
+    <string name="share_qura_result">Kura Sonucunu Paylaş</string>
+    <string name="qura_draw_caps">KURA ÇEKİLİŞİ</string>
+    <string name="message_label">MESAJ</string>
+    <string name="send_to">Gönder</string>
+    <string name="save_to_gallery">Galeriye kaydet</string>
+    <string name="more_apps">Diğer uygulamalar</string>
+    <string name="result_message">%1$s, %2$s kurası: Kazanan %3$s, alacağı tutar %4$s.</string>
+    <string name="month_year_index">%1$s · Ay %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">Hatırlat: %1$s</string>
+    <string name="pending_due">Bekliyor · %1$s · son tarih %2$s</string>
+    <string name="message_editable">Mesaj (düzenleyebilirsiniz)</string>
+    <string name="tone_friendly">Samimi</string>
+    <string name="tone_polite">Kibar</string>
+    <string name="tone_urgent">Acil</string>
+    <string name="tone_urdu">Urduca</string>
+    <string name="send_on_whatsapp">WhatsApp ile gönder</string>
+    <string name="members_still_pending">%1$d üye hâlâ bekliyor</string>
+    <string name="pending_names_more">%1$s ve %2$d kişi daha</string>
+    <string name="remind_all">Herkese hatırlat</string>
+    <string name="close">Kapat</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">Hatırlatıcılar</string>
+    <string name="preview_caps">ÖNİZLEME</string>
+    <string name="reminder_word">Hatırlatıcı</string>
+    <string name="now_label">şimdi</string>
+    <string name="reminder_preview_title">Komite ödemesi yarın</string>
+    <string name="reminder_preview_body">%1$s · %2$s · son tarih %3$s</string>
+    <string name="remind_before">SON TARİHTEN ÖNCE HATIRLAT</string>
+    <string name="two_days_before">2 gün önce</string>
+    <string name="two_days_desc">Hazırlanmak için güzel bir hatırlatma</string>
+    <string name="one_day_before">1 gün önce</string>
+    <string name="one_day_desc">Tarihten önceki son hatırlatma</string>
+    <string name="qura_day">Kura günü (yönetici için)</string>
+    <string name="qura_day_desc">Son tarihte aynı gün uyarısı</string>
+    <string name="reminder_time">HATIRLATMA SAATİ</string>
+    <string name="same_time">Tüm hatırlatmalar için aynı saat</string>
+    <string name="save_reminders">Hatırlatıcıları kaydet</string>
+    <string name="reminders_saved">Hatırlatıcılar kaydedildi</string>
+    <string name="reminders_need_permission">Hatırlatma almak için bildirimlere izin verin</string>
+    <string name="notif_due_in_days">Ödemeye %1$d gün kaldı</string>
+    <string name="notif_due_tomorrow">Ödeme yarın</string>
+    <string name="notif_due_today">Kura günü: ödeme bugün</string>
+    <string name="reminder_channel">Ödeme hatırlatıcıları</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">Henüz üye yok</string>
+    <string name="no_members_desc">Bu komitedeki kişileri ekleyin. Üye sınırı yoktur.</string>
+    <string name="add_first_member">İlk üyeyi ekle</string>
+    <string name="add_many_at_once">Toplu ekle</string>
+    <string name="add_many_title">Birden fazla üye ekle</string>
+    <string name="add_many_message">Her satıra bir isim yazın.</string>
+    <string name="add_many_hint">Ahmed\nSana\nBilal</string>
+    <string name="members_added">%1$d üye eklendi</string>
+    <string name="remove_member_title">%1$s çıkarılsın mı?</string>
+    <string name="remove_member_message">%1$s, %2$s komitesinden çıkarılacak ve ödeme kayıtları silinecek.</string>
+    <string name="mark_paid_title">%1$s ödedi olarak işaretlensin mi?</string>
+    <string name="mark_pending_title">%1$s bekliyor olarak işaretlensin mi?</string>
+    <string name="mark_paid_message">Bu ayın %1$s tutarındaki ödemesi bugünün tarihiyle kaydedilecek.</string>
+    <string name="mark_pending_message">Bu ayın kayıtlı ödemesi kaldırılacak.</string>
+    <string name="mark_paid_action">Ödendi işaretle</string>
+    <string name="mark_pending_action">Bekliyor işaretle</string>
+    <string name="record_payout_title">Ödeme kaydedilsin mi?</string>
+    <string name="no_internet_title">İnternet bağlantısı yok</string>
+    <string name="no_internet_message">Yedekleme ve geri yükleme için internet gerekir. Komiteleriniz ve hatırlatıcılarınız çevrimdışı da çalışır.</string>
+    <string name="try_again">Tekrar dene</string>
+    <string name="continue_offline">Çevrimdışı devam et</string>
+    <string name="still_offline">Hâlâ çevrimdışı</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">Duraklatıldı</string>
+    <string name="manage_members">Yönet</string>
+    <string name="members_title">Üyeler</string>
+    <string name="mark_selected_active">Seçilenleri aktif yap</string>
+    <string name="pause_selected">Seçilenleri duraklat (%1$d)</string>
+    <string name="delete_selected">Seçilenleri sil (%1$d)</string>
+    <string name="select_members_first">Önce üye seçin</string>
+    <string name="members_marked_active">%1$d üye aktif yapıldı</string>
+    <string name="members_paused">%1$d üye duraklatıldı</string>
+    <string name="delete_members_title">%1$d üye silinsin mi?</string>
+    <string name="delete_members_message">Bu üyeler %1$s komitesinden çıkarılacak ve ödeme kayıtları silinecek.</string>
+    <string name="delete">Sil</string>
+    <string name="start_qura_title">%1$s için kura başlatılsın mı?</string>
+    <string name="start_qura_message">Tüm aktif üyeler arasından rastgele bir kazanan seçilecek. Sonuç komiteye kaydedilecek.</string>
+    <string name="start_draw">Çekilişi Başlat</string>
+    <string name="payout_to_winner">Kazanana Ödeme</string>
+    <string name="winner_month_line">Kazanan · Ay %1$d · %2$s</string>
+    <string name="full_settlement">Bu ayın toplam ödeme tutarı</string>
+    <string name="receives">Alacağı</string>
+    <string name="collected_label">Toplanan</string>
+    <string name="pending_label">Bekleyen</string>
+    <string name="key_information">Önemli Bilgi</string>
+    <string name="key_information_text">Komite kurallarına göre %1$s, %2$s tutarındaki toplam ödemeyi (toplanan + bekleyen) alacak.</string>
+    <string name="payout_history_note">Ödeme, tüm üyeler için komite geçmişine kaydedilecek.</string>
+    <string name="pay_now">Şimdi öde (%1$s)</string>
+    <string name="add_to_pending_members">Bekleyen üyelere ekle</string>
+    <string name="payout_kept_pending">Ödeme beklemede bırakıldı. %1$s tutarını daha sonra Hesap bölümünden ödeyebilirsiniz.</string>
+    <string name="payout_recorded_title">Ödeme Kaydedildi</string>
+    <string name="amount_paid_to">%1$s ödendi: %2$s</string>
+    <string name="payout_recorded_message">%1$s adlı üyenin ödemesi komite geçmişine kaydedildi. Tüm üyeler artık bu güncellemeyi görebilir.</string>
+    <string name="share_receipt_whatsapp">Makbuzu WhatsApp ile paylaş</string>
+    <string name="back_to_qura">Kuraya dön</string>
+    <string name="payout_receipt">Ödeme makbuzu\n%1$s · Ay %2$d (%3$s)\nÖdenen: %4$s\nTutar: %5$s\nTarih: %6$s</string>
+    <string name="draw_winner_first_title">Henüz kazanan yok</string>
+    <string name="no_committees_desc">Başlamak için ilk komitenizi oluşturun ve üyelerini ekleyin.</string>
+    <string name="create_first_committee">İlk komiteyi oluştur</string>
+    <string name="committee_name_required">Bir komite adı girin</string>
+    <string name="next_payment_short">Sonraki: %1$s</string>
+    <string-array name="committee_types">
+        <item>Aile Yardımı</item>
+        <item>Birikim</item>
+        <item>Ofis</item>
+        <item>Topluluk</item>
+        <item>Diğer</item>
+    </string-array>
+    <string name="parchi_says">Kâğıtta yazan</string>
+    <string name="qura_complete">Kura tamamlandı</string>
+    <string name="save">Kaydet</string>
+    <string name="set_winner_title">%1$d. ay (%2$s) kime çıktı?</string>
+    <string name="winner_recorded">%2$d. ay için kaydedildi: %1$s</string>
+    <string name="due_day_each_month">Her ayın %1$s. günü</string>
+    <string name="setting_color_theme">Renk teması</string>
+    <string name="theme_navy_gold">Kraliyet laciverti ve altın</string>
+    <string name="theme_purple_rose">Mor ve roze altın</string>
+    <string name="theme_emerald">Zümrüt yeşili</string>
+    <string name="theme_royal_silver">Kraliyet mavisi ve gümüş</string>
+    <string name="theme_sunset_red">Gün batımı kırmızısı ve altın</string>
+    <string name="theme_cream_champagne">Krem ve şampanya altını</string>
+</resources>

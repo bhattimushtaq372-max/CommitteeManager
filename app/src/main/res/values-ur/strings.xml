@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کمیٹی ایپ</string>
+    <string name="app_tagline">منصوبہ • انتظام • ترقی</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">خوش آمدید!</string>
+    <string name="choose_your_language">اپنی زبان\nمنتخب کریں</string>
+    <string name="select_preferred_language">آگے بڑھنے کے لیے اپنی پسندیدہ زبان منتخب کریں</string>
+    <string name="search_language_hint">زبان تلاش کریں…</string>
+    <string name="no_languages_found">کوئی مماثل زبان نہیں ملی</string>
+    <string name="lang_urdu">اردو</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">انگریزی</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">عربی</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">جاری رکھیں</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">چھوڑیں</string>
+    <string name="btn_next">اگلا</string>
+    <string name="btn_get_started">شروع کریں</string>
+    <string name="badge_manage_members">ممبران کا\nانتظام</string>
+    <string name="badge_fair_draw">منصفانہ\nقرعہ اندازی</string>
+    <string name="badge_transparent">100%\nشفاف</string>
+
+    <string name="onboarding_title_1">ایک منٹ میں اپنی کمیٹی بنائیں</string>
+    <string name="onboarding_desc_1">ممبران شامل کریں، اہداف مقرر کریں اور آسانی سے اپنی کمیٹی چلائیں۔</string>
+
+    <string name="onboarding_title_2">اپنی کمیٹی سنبھالنے کا ایک بہتر طریقہ</string>
+    <string name="onboarding_highlight_2">کمیٹی</string>
+    <string name="onboarding_desc_2">میٹنگز شیڈول کریں، کاموں کا حساب رکھیں اور منظم رہیں۔</string>
+
+    <string name="onboarding_title_3">ہر بار ایک منصفانہ قرعہ اندازی</string>
+    <string name="onboarding_highlight_3">منصفانہ</string>
+    <string name="onboarding_desc_3">پرچی نکالیں، فاتح کا اعلان کریں اور نتیجہ اپنے گروپ کے ساتھ شیئر کریں۔ کوئی جھگڑا نہیں۔</string>
+
+    <string name="onboarding_title_4">ادائیگی کی تاریخ کبھی نہ بھولیں</string>
+    <string name="onboarding_highlight_4">ادائیگی</string>
+    <string name="onboarding_desc_4">یاد دہانیاں، سرگرمی کی نگرانی اور شیڈول جو کمیٹی کو رواں رکھیں۔</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">کمیٹی بک</string>
+    <string name="premium">پریمیم</string>
+    <string name="premium_subtitle">مزید فیچرز ان لاک کریں اور اپنی کمیٹی پروفیشنل انداز میں چلائیں۔</string>
+    <string name="feature_1">لامحدود کمیٹیاں</string>
+    <string name="feature_2">لامحدود ممبران شامل کریں</string>
+    <string name="feature_3">کلاؤڈ بیک اپ اور سنک</string>
+    <string name="feature_4">کوئی اشتہار نہیں اور ترجیحی سپورٹ</string>
+    <string name="monthly">ماہانہ</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ ماہ</string>
+    <string name="yearly">سالانہ</string>
+    <string name="price_yearly">Rs 2,499</string>
+    <string name="per_year">/ سال</string>
+    <string name="best_value">بہترین قیمت</string>
+    <string name="save_30">30% بچت</string>
+    <string name="start_premium">پریمیم شروع کریں</string>
+    <string name="maybe_later">شاید بعد میں</string>
+    <string name="premium_footer">خریداری بحال کریں • شرائط • رازداری</string>
+    <string name="plan_yearly_label">سالانہ (Rs 2,499)</string>
+    <string name="plan_monthly_label">ماہانہ (Rs 299)</string>
+    <string name="subscribing_plan">%1$s پلان سبسکرائب کیا جا رہا ہے…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">دوبارہ خوش آمدید!</string>
+    <string name="welcome_home">کمیٹی مینیجر میں خوش آمدید!</string>
+    <string name="your_committees">آپ کی کمیٹیاں</string>
+    <string name="home_empty_desc">منصفانہ قرعہ اندازی اور ادائیگیوں کی نگرانی کے ساتھ اپنی کمیٹیاں بنانا اور چلانا شروع کریں۔</string>
+    <string name="btn_create_committee">نئی کمیٹی بنائیں</string>
+    <string name="change_language">زبان تبدیل کریں</string>
+
+    <string name="collected_this_month">اس مہینے جمع ہوا</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">فعال کمیٹیاں</string>
+    <string name="next_payment_label">اگلی ادائیگی</string>
+    <string name="see_all">سب دیکھیں</string>
+    <string name="active">فعال</string>
+    <string name="paid_suffix">%1$d%% ادا شدہ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">ہوم</string>
+    <string name="tab_committees">کمیٹیاں</string>
+    <string name="tab_calendar">کیلنڈر</string>
+    <string name="tab_profile">پروفائل</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">ابھی کوئی کمیٹی نہیں</string>
+    <string name="empty_committees_desc">اپنی پہلی کمیٹی شروع کریں اور\nآسانی سے اپنے ممبران سنبھالیں۔</string>
+    <string name="btn_create_first_committee">اپنی پہلی کمیٹی بنائیں</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">نئی کمیٹی</string>
+    <string name="committee_name_label">کمیٹی کا نام</string>
+    <string name="committee_name_hint">فیملی کمیٹی</string>
+    <string name="monthly_amount_label">ماہانہ رقم (Rs)</string>
+    <string name="monthly_amount_hint">10,000</string>
+    <string name="duration_months_label">مدت (مہینے)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">شروع کی تاریخ</string>
+    <string name="start_date_hint">5 جنوری 2027</string>
+    <string name="end_of_month_label">مہینے کی آخری تاریخ</string>
+    <string name="end_of_month_hint">ہر مہینے کی 5 تاریخ</string>
+    <string name="committee_type_label">کمیٹی کی قسم</string>
+    <string name="members_label">ممبران</string>
+    <string name="btn_add_member">ممبر شامل کریں</string>
+    <string name="member_name_hint">ممبر کا نام</string>
+    <string name="phone_optional_hint">فون (اختیاری)</string>
+    <string name="add_members_or_purpose">ممبران یا مقصد شامل کریں</string>
+    <string name="btn_save_committee">کمیٹی محفوظ کریں</string>
+    <string name="committee_saved">کمیٹی کامیابی سے محفوظ ہو گئی!</string>
+    <string name="fill_all_fields">براہ کرم کمیٹی کا نام اور رقم درج کریں</string>
+    <string name="valid_amount_error">صفر سے زیادہ رقم درج کریں</string>
+    <string name="valid_duration_error">1 سے 60 مہینے تک کی مدت درج کریں</string>
+    <string name="add_at_least_one_member">کم از کم ایک ممبر شامل کریں</string>
+    <string name="confirm_remove_member">%1$s کو اس کمیٹی سے ہٹا دیں؟</string>
+    <string name="mark_as_paid">اس مہینے کو ادا شدہ کر دیں؟</string>
+    <string name="mark_as_pending">اس مہینے کو باقی کر دیں؟</string>
+    <string name="all_members_drawn">ہر ممبر کا قرعہ پہلے ہی نکل چکا ہے۔</string>
+    <string name="confirm_payout">%2$s کے لیے %1$s کو ادائیگی درج کریں؟ یہ صرف اس ایپ میں ادائیگی کا ریکارڈ رکھتا ہے، پیسے منتقل نہیں کرتا۔</string>
+    <string name="payout_recorded">%1$s کی ادائیگی درج ہو گئی</string>
+    <string name="payout_already_recorded">اس مہینے کی ادائیگی پہلے ہی درج ہے</string>
+    <string name="whatsapp_unavailable">یہ یاد دہانی بھیجنے کے لیے کوئی ایپ دستیاب نہیں</string>
+    <string name="collection_open_winner">وصولی جاری - قرعہ کا فاتح: %1$s</string>
+    <string name="winner_not_selected">کوئی فاتح منتخب نہیں ہوا</string>
+    <string name="payout_recorded_button">ادائیگی درج ہو گئی</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="paid_on_date">ادا شدہ · %1$s</string>
+    <string name="pending_payment">باقی</string>
+    <string name="owes_amount">Rs %1$s باقی ہیں</string>
+    <string name="committee_not_found">کمیٹی نہیں ملی</string>
+    <string name="add">شامل کریں</string>
+    <string name="remove">ہٹائیں</string>
+    <string name="record_payout">ادائیگی درج کریں</string>
+    <string name="draw_winner_before_payout">ادائیگی درج کرنے سے پہلے اس مہینے کا قرعہ نکالیں</string>
+    <string name="share_payment_reminder">ادائیگی کی یاد دہانی شیئر کریں</string>
+    <string name="qura_winner_title">قرعہ کا فاتح</string>
+    <string name="qura_winner_message">%1$s کا فاتح %2$s ہے۔</string>
+    <string name="winner_selected_button">فاتح: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / ماہ • %2$s</string>
+    <string name="qura_winner_subtitle">اس مہینے کے قرعہ کا فاتح %1$s ہے۔</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">کل رقم</string>
+    <string name="total_pot_value">Rs 120,000</string>
+    <string name="members_count_label">ممبران</string>
+    <string name="months_left_label">باقی مہینے</string>
+    <string name="tab_members">ممبران</string>
+    <string name="tab_schedule">شیڈول</string>
+    <string name="tab_hisaab">حساب</string>
+    <string name="tab_qura">قرعہ</string>
+
+    <string name="collection_open_banner">وصولی جاری - قرعہ کا فاتح: سب</string>
+    <string name="days_left_banner">5 دن باقی</string>
+    <string name="pending">باقی</string>
+    <string name="paid">ادا شدہ</string>
+    <string name="add_member">+ ممبر شامل کریں</string>
+    <string name="next_qura_draw">اگلا قرعہ</string>
+    <string name="not_drawn_yet">ابھی نہیں نکلا</string>
+    <string name="winner_prefix">فاتح: %1$s</string>
+    <string name="this_month">اس مہینے</string>
+    <string name="paid_stat_count">%2$d میں سے %1$d نے ادا کیا</string>
+    <string name="still_pending_count">%1$d ابھی باقی ہیں</string>
+    <string name="collected_stat_label">جمع شدہ</string>
+    <string name="pending_stat_label">باقی</string>
+    <string name="payout_stat_label">ادائیگی</string>
+    <string name="member_wise_hisaab">ممبر وار حساب</string>
+    <string name="send_payout_to_winner">فاتح کو رقم بھیجیں</string>
+    <string name="qura_title">لکی قرعہ اندازی</string>
+    <string name="qura_subtitle">اس مہینے کا فاتح جاننے کے لیے پرچی نکالیں!</string>
+    <string name="btn_draw_parchi">پرچی / قرعہ نکالیں</string>
+    <string name="select_language">زبان منتخب کریں</string>
+    <string name="back">واپس</string>
+    <string name="notifications">اطلاعات</string>
+    <!-- Reports -->
+    <string name="tab_reports">رپورٹس</string>
+    <string name="tab_settings">ترتیبات</string>
+    <string name="monthly_collection">ماہانہ وصولی</string>
+    <string name="legend_paid">ادا شدہ</string>
+    <string name="legend_pending">باقی</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">ادا شدہ بمقابلہ باقی · %1$s</string>
+    <string name="paid_amount">ادا شدہ Rs %1$s</string>
+    <string name="pending_amount">باقی Rs %1$s</string>
+    <string name="export_pdf">PDF بنائیں</string>
+    <string name="share_image">تصویر کے طور پر شیئر کریں</string>
+    <string name="report_file_title">%1$s · رپورٹ</string>
+    <string name="report_generated">%1$s کو تیار کی گئی</string>
+    <string name="export_failed">فائل نہیں بن سکی</string>
+    <string name="choose_committee">کمیٹی منتخب کریں</string>
+
+    <!-- Settings -->
+    <string name="your_plan">آپ کا پلان</string>
+    <string name="free_plan">مفت پلان</string>
+    <string name="go_premium">پریمیم لیں</string>
+    <string name="section_preferences">ترجیحات</string>
+    <string name="section_data">ڈیٹا</string>
+    <string name="section_more">مزید</string>
+    <string name="setting_language">زبان</string>
+    <string name="setting_theme">تھیم</string>
+    <string name="theme_light">لائٹ</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="dark_theme_soon">ڈارک تھیم جلد آ رہی ہے</string>
+    <string name="setting_notifications">اطلاعات</string>
+    <string name="notifications_on">آن</string>
+    <string name="notifications_off">آف</string>
+    <string name="setting_backup">بیک اپ اور بحالی</string>
+    <string name="backup_never">کبھی نہیں</string>
+    <string name="backup_today">آج</string>
+    <string name="rate_app">ایپ کو ریٹ کریں</string>
+    <string name="privacy_policy">رازداری کی پالیسی</string>
+    <string name="privacy_soon">رازداری کی پالیسی جلد دستیاب ہوگی</string>
+    <string name="about">ایپ کے بارے میں</string>
+    <string name="about_message">%1$s\nورژن %2$s\n\nمنصوبہ • انتظام • ترقی</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">ٹھیک ہے</string>
+    <string name="cancel">منسوخ</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">بیک اپ کی صورتحال</string>
+    <string name="backup_safe">آپ کا ڈیٹا محفوظ ہے</string>
+    <string name="backup_none">ابھی کوئی بیک اپ نہیں</string>
+    <string name="last_backup">آخری بیک اپ</string>
+    <string name="saved_label">محفوظ شدہ</string>
+    <string name="saved_summary">%1$d کمیٹیاں • %2$s</string>
+    <string name="backup_now">ابھی بیک اپ لیں</string>
+    <string name="backup_done">بیک اپ محفوظ ہو گیا</string>
+    <string name="auto_backup">خودکار بیک اپ</string>
+    <string name="auto_backup_desc">روزانہ خود بخود بیک اپ</string>
+    <string name="premium_badge">پریمیم</string>
+    <string name="restore_from_backup">بیک اپ سے بحال کریں</string>
+    <string name="cloud">کلاؤڈ</string>
+    <string name="restore">بحال کریں</string>
+    <string name="backup_item_summary">%1$d کمیٹیاں، %2$d ممبران</string>
+    <string name="no_backups">ابھی کوئی بیک اپ نہیں۔ بنانے کے لیے ابھی بیک اپ لیں پر ٹیپ کریں۔</string>
+    <string name="restore_from_file">فائل سے بحال کریں</string>
+    <string name="restore_confirm_title">یہ بیک اپ بحال کریں؟</string>
+    <string name="restore_confirm_message">آپ کی موجودہ کمیٹیوں کی جگہ اس بیک اپ والی کمیٹیاں آ جائیں گی۔</string>
+    <string name="restore_done">بیک اپ بحال ہو گیا</string>
+    <string name="restore_failed">یہ فائل کمیٹی ایپ کا درست بیک اپ نہیں ہے</string>
+    <string name="share_backup">بیک اپ شیئر کریں</string>
+    <string name="today_at">آج، %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$d کمیٹیاں</string>
+    <string name="qura_this_month">اس مہینے · %1$s</string>
+    <string name="qura_ready">قرعہ کے لیے تیار</string>
+    <string name="qura_in_draw">قرعہ میں شامل</string>
+    <string name="qura_already_won">پہلے جیت چکے</string>
+    <string name="past_winners">پچھلے فاتحین</string>
+    <string name="no_winners_yet">ابھی کوئی قرعہ نہیں نکلا</string>
+    <string name="open_committee">کمیٹی کھولیں</string>
+    <!-- Committee details -->
+    <string name="days_left">%1$d دن باقی</string>
+    <string name="due_today">آج واجب الادا</string>
+    <string name="overdue">تاریخ گزر گئی</string>
+    <string name="start_qura">قرعہ شروع کریں</string>
+    <string name="qura_done_for">قرعہ ہو گیا · %1$s</string>
+    <string name="drawn_in">%1$s میں نکلا</string>
+    <string name="month_number">مہینہ %1$d</string>
+    <string name="month_label">مہینہ %1$d · %2$s</string>
+    <string name="replay_result">نتیجہ دوبارہ دیکھیں</string>
+    <string name="collection_open_all">وصولی جاری - قرعہ کا فاتح: سب</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">قرعہ اندازی</string>
+    <string name="qura_draw_subtitle">%1$s · مہینہ %2$d · %3$s</string>
+    <string name="who_in_draw">قرعہ میں کون شامل ہے؟</string>
+    <string name="draw_left_won">%1$d باقی · %2$d جیت چکے</string>
+    <string name="drawing">قرعہ نکل رہا ہے…</string>
+    <string name="qura_winner_screen">قرعہ کا فاتح</string>
+    <string name="winner_label">فاتح</string>
+    <string name="receives_amount">%1$s وصول کرے گا</string>
+    <string name="winner_confirm_note">تصدیق کے بعد %1$s کو فاتح قرار دیا جائے گا اور سب کے لیے وصولی شروع ہو جائے گی۔</string>
+    <string name="winner_confirmed_note">%1$s نے %2$s کا قرعہ جیت لیا۔</string>
+    <string name="save_as_video">ویڈیو محفوظ کریں</string>
+    <string name="share_on_whatsapp">WhatsApp پر شیئر کریں</string>
+    <string name="confirm_winner">فاتح کی تصدیق کریں</string>
+    <string name="share_result">نتیجہ شیئر کریں</string>
+    <string name="saving">محفوظ ہو رہا ہے…</string>
+    <string name="video_saved">ویڈیو Movies میں محفوظ ہو گئی</string>
+    <string name="image_saved">گیلری میں محفوظ ہو گئی</string>
+    <string name="save_failed">محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="storage_permission_needed">محفوظ کرنے کے لیے اسٹوریج کی اجازت درکار ہے</string>
+    <string name="share_qura_result">قرعہ کا نتیجہ شیئر کریں</string>
+    <string name="qura_draw_caps">قرعہ اندازی</string>
+    <string name="message_label">پیغام</string>
+    <string name="send_to">بھیجیں</string>
+    <string name="save_to_gallery">گیلری میں محفوظ کریں</string>
+    <string name="more_apps">مزید ایپس</string>
+    <string name="result_message">%1$s، %2$s کا قرعہ: %3$s فاتح ہے اور %4$s وصول کرے گا۔</string>
+    <string name="month_year_index">%1$s · مہینہ %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">%1$s کو یاد دلائیں</string>
+    <string name="pending_due">باقی · %1$s · آخری تاریخ %2$s</string>
+    <string name="message_editable">پیغام (آپ اس میں تبدیلی کر سکتے ہیں)</string>
+    <string name="tone_friendly">دوستانہ</string>
+    <string name="tone_polite">مؤدبانہ</string>
+    <string name="tone_urgent">فوری</string>
+    <string name="tone_urdu">اردو</string>
+    <string name="send_on_whatsapp">WhatsApp پر بھیجیں</string>
+    <string name="members_still_pending">%1$d ممبران کی ادائیگی ابھی باقی ہے</string>
+    <string name="pending_names_more">%1$s اور %2$d دیگر</string>
+    <string name="remind_all">سب کو یاد دلائیں</string>
+    <string name="close">بند کریں</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">یاد دہانیاں</string>
+    <string name="preview_caps">پیش منظر</string>
+    <string name="reminder_word">یاد دہانی</string>
+    <string name="now_label">ابھی</string>
+    <string name="reminder_preview_title">کمیٹی کی قسط کل واجب الادا ہے</string>
+    <string name="reminder_preview_body">%1$s · %2$s · آخری تاریخ %3$s</string>
+    <string name="remind_before">آخری تاریخ سے پہلے یاد دلائیں</string>
+    <string name="two_days_before">2 دن پہلے</string>
+    <string name="two_days_desc">تیاری کے لیے ایک اچھی یاد دہانی</string>
+    <string name="one_day_before">1 دن پہلے</string>
+    <string name="one_day_desc">تاریخ سے پہلے آخری یاد دہانی</string>
+    <string name="qura_day">قرعہ کا دن (ایڈمن کے لیے)</string>
+    <string name="qura_day_desc">آخری تاریخ والے دن الرٹ</string>
+    <string name="reminder_time">یاد دہانی کا وقت</string>
+    <string name="same_time">ہر یاد دہانی کے لیے ایک ہی وقت</string>
+    <string name="save_reminders">یاد دہانیاں محفوظ کریں</string>
+    <string name="reminders_saved">یاد دہانیاں محفوظ ہو گئیں</string>
+    <string name="reminders_need_permission">یاد دہانیاں پانے کے لیے اطلاعات کی اجازت دیں</string>
+    <string name="notif_due_in_days">ادائیگی %1$d دن میں واجب الادا ہے</string>
+    <string name="notif_due_tomorrow">ادائیگی کل واجب الادا ہے</string>
+    <string name="notif_due_today">قرعہ کا دن: ادائیگی آج واجب الادا ہے</string>
+    <string name="reminder_channel">ادائیگی کی یاد دہانیاں</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">ابھی کوئی ممبر نہیں</string>
+    <string name="no_members_desc">اس کمیٹی کے لوگ شامل کریں۔ ممبران کی کوئی حد نہیں۔</string>
+    <string name="add_first_member">پہلا ممبر شامل کریں</string>
+    <string name="add_many_at_once">ایک ساتھ کئی شامل کریں</string>
+    <string name="add_many_title">کئی ممبران شامل کریں</string>
+    <string name="add_many_message">ہر لائن میں ایک نام لکھیں۔</string>
+    <string name="add_many_hint">احمد\nثنا\nبلال</string>
+    <string name="members_added">%1$d ممبران شامل ہو گئے</string>
+    <string name="remove_member_title">%1$s کو ہٹائیں؟</string>
+    <string name="remove_member_message">%1$s کو %2$s سے ہٹا دیا جائے گا اور ان کی ادائیگیوں کا ریکارڈ حذف ہو جائے گا۔</string>
+    <string name="mark_paid_title">%1$s کو ادا شدہ کریں؟</string>
+    <string name="mark_pending_title">%1$s کو باقی کریں؟</string>
+    <string name="mark_paid_message">اس مہینے کی %1$s کی ادائیگی آج کی تاریخ میں درج ہو جائے گی۔</string>
+    <string name="mark_pending_message">اس مہینے کی درج شدہ ادائیگی ہٹا دی جائے گی۔</string>
+    <string name="mark_paid_action">ادا شدہ کریں</string>
+    <string name="mark_pending_action">باقی کریں</string>
+    <string name="record_payout_title">ادائیگی درج کریں؟</string>
+    <string name="no_internet_title">انٹرنیٹ کنکشن نہیں</string>
+    <string name="no_internet_message">بیک اپ اور بحالی کے لیے انٹرنیٹ چاہیے۔ آپ کی کمیٹیاں اور یاد دہانیاں آف لائن بھی کام کرتی ہیں۔</string>
+    <string name="try_again">دوبارہ کوشش کریں</string>
+    <string name="continue_offline">آف لائن جاری رکھیں</string>
+    <string name="still_offline">ابھی بھی آف لائن</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">روکا گیا</string>
+    <string name="manage_members">انتظام</string>
+    <string name="members_title">ممبران</string>
+    <string name="mark_selected_active">منتخب کو فعال کریں</string>
+    <string name="pause_selected">منتخب کو روکیں (%1$d)</string>
+    <string name="delete_selected">منتخب کو حذف کریں (%1$d)</string>
+    <string name="select_members_first">پہلے ممبران منتخب کریں</string>
+    <string name="members_marked_active">%1$d ممبران فعال کر دیے گئے</string>
+    <string name="members_paused">%1$d ممبران روک دیے گئے</string>
+    <string name="delete_members_title">%1$d ممبران حذف کریں؟</string>
+    <string name="delete_members_message">انہیں %1$s سے ہٹا دیا جائے گا اور ان کی ادائیگیوں کا ریکارڈ حذف ہو جائے گا۔</string>
+    <string name="delete">حذف کریں</string>
+    <string name="start_qura_title">%1$s کا قرعہ شروع کریں؟</string>
+    <string name="start_qura_message">تمام فعال ممبران میں سے ایک فاتح بے ترتیب منتخب ہوگا۔ نتیجہ کمیٹی میں محفوظ ہو جائے گا۔</string>
+    <string name="start_draw">قرعہ شروع کریں</string>
+    <string name="payout_to_winner">فاتح کو ادائیگی</string>
+    <string name="winner_month_line">فاتح · مہینہ %1$d · %2$s</string>
+    <string name="full_settlement">اس مہینے کی پوری رقم</string>
+    <string name="receives">وصول کرے گا</string>
+    <string name="collected_label">جمع شدہ</string>
+    <string name="pending_label">باقی</string>
+    <string name="key_information">اہم معلومات</string>
+    <string name="key_information_text">کمیٹی کے اصولوں کے مطابق %1$s کو پوری رقم %2$s (جمع شدہ + باقی) ملے گی۔</string>
+    <string name="payout_history_note">یہ ادائیگی تمام ممبران کے لیے کمیٹی کی ہسٹری میں درج ہو جائے گی۔</string>
+    <string name="pay_now">ابھی ادا کریں (%1$s)</string>
+    <string name="add_to_pending_members">باقی ممبران میں شامل کریں</string>
+    <string name="payout_kept_pending">ادائیگی باقی رکھی گئی۔ آپ %1$s بعد میں حساب سے ادا کر سکتے ہیں۔</string>
+    <string name="payout_recorded_title">ادائیگی درج ہو گئی</string>
+    <string name="amount_paid_to">%1$s، %2$s کو ادا کر دیے گئے</string>
+    <string name="payout_recorded_message">%1$s کی ادائیگی کمیٹی کی ہسٹری میں درج ہو گئی ہے۔ اب تمام ممبران یہ اپ ڈیٹ دیکھ سکتے ہیں۔</string>
+    <string name="share_receipt_whatsapp">رسید WhatsApp پر شیئر کریں</string>
+    <string name="back_to_qura">قرعہ پر واپس</string>
+    <string name="payout_receipt">ادائیگی کی رسید\n%1$s · مہینہ %2$d (%3$s)\nوصول کنندہ: %4$s\nرقم: %5$s\nتاریخ: %6$s</string>
+    <string name="draw_winner_first_title">ابھی کوئی فاتح نہیں</string>
+    <string name="no_committees_desc">شروع کرنے کے لیے اپنی پہلی کمیٹی بنائیں اور اس کے ممبران شامل کریں۔</string>
+    <string name="create_first_committee">پہلی کمیٹی بنائیں</string>
+    <string name="committee_name_required">کمیٹی کا نام درج کریں</string>
+    <string name="next_payment_short">اگلی: %1$s</string>
+    <string-array name="committee_types">
+        <item>فیملی ویلفیئر</item>
+        <item>بچت</item>
+        <item>دفتر</item>
+        <item>کمیونٹی</item>
+        <item>دیگر</item>
+    </string-array>
+    <string name="parchi_says">پرچی پر نام ہے</string>
+    <string name="qura_complete">قرعہ مکمل</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="set_winner_title">مہینہ %1$d (%2$s) کس کو ملا؟</string>
+    <string name="winner_recorded">مہینہ %2$d کے لیے %1$s محفوظ ہو گیا</string>
+    <string name="due_day_each_month">ہر مہینے کی %1$s تاریخ</string>
+    <string name="setting_color_theme">رنگ کی تھیم</string>
+    <string name="theme_navy_gold">رائل نیوی اور گولڈ</string>
+    <string name="theme_purple_rose">جامنی اور روز گولڈ</string>
+    <string name="theme_emerald">زمردی سبز</string>
+    <string name="theme_royal_silver">رائل بلیو اور سلور</string>
+    <string name="theme_sunset_red">سن سیٹ ریڈ اور گولڈ</string>
+    <string name="theme_cream_champagne">کریم اور شیمپین گولڈ</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plan row, not selected. Same 4dp inset as the selected one so rows do not jump. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:inset="@dimen/_3sdp">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/premium_glass_fill" />
+        <corners android:radius="@dimen/_13sdp" />
+        <stroke
+            android:width="@dimen/_1sdp"
+            android:color="@color/premium_glass_line" />
+    </shape>
+</inset>

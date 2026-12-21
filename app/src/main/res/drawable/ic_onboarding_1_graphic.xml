@@ -1,0 +1,85 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="260"
+    android:viewportHeight="240">
+
+    <!-- Background soft glow circles -->
+    <path
+        android:fillColor="?attr/brand50"
+        android:pathData="M130,120 A85,85 0 1,1 130,119.9 Z"/>
+
+    <!-- Orbital line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="?attr/brand300"
+        android:strokeWidth="2"
+        android:pathData="M130,120 A70,70 0 1,1 130,119.9 Z"/>
+
+    <!-- Center Member Node (Large dark blue) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,120 A38,38 0 1,1 130,119.9 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M130,106 A10,10 0 1,1 130,86 A10,10 0 1,1 130,106 Z"/>
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M110,114 A7,7 0 1,1 110,100 A7,7 0 1,1 110,114 Z"/>
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M150,114 A7,7 0 1,1 150,100 A7,7 0 1,1 150,114 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M112,138 C112,126 148,126 148,138 L148,142 L112,142 Z"/>
+
+    <!-- Top Left Node: People icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,70 A20,20 0 1,1 65,69.9 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M65,60 A5,5 0 1,1 65,50 A5,5 0 1,1 65,60 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M56,76 C56,70 74,70 74,76 Z"/>
+
+    <!-- Top Right Node: Calendar icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M195,70 A20,20 0 1,1 195,69.9 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M187,60 H203 V75 H187 Z"/>
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M187,60 H203 V64 H187 Z"/>
+
+    <!-- Middle Right Node: Checkmark icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M220,120 A18,18 0 1,1 220,119.9 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M220,106 A14,14 0 1,1 220,134 A14,14 0 1,1 220,106 Z"/>
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M214,120 L218,124 L226,116"/>
+
+    <!-- Bottom Left Node: Chart icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,175 A18,18 0 1,1 70,174.9 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M63,180 V172 H66 V180 Z M68,180 V167 H71 V180 Z M73,180 V164 H76 V180 Z"/>
+
+    <!-- Yellow dot accent -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M198,185 A5,5 0 1,1 198,184.9 Z"/>
+</vector>

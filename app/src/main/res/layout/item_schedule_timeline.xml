@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_45sdp"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="match_parent">
+
+        <View
+            android:id="@+id/lineTop"
+            android:layout_width="@dimen/_2sdp"
+            android:layout_height="@dimen/_23sdp"
+            android:layout_gravity="center_horizontal|top"
+            android:background="#BFC9D9" />
+
+        <View
+            android:id="@+id/lineBottom"
+            android:layout_width="@dimen/_2sdp"
+            android:layout_height="@dimen/_23sdp"
+            android:layout_gravity="center_horizontal|bottom"
+            android:background="#BFC9D9" />
+
+        <View
+            android:id="@+id/nodeCircle"
+            android:layout_width="@dimen/_10sdp"
+            android:layout_height="@dimen/_10sdp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_timeline_dot" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutCardContent"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_37sdp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="@dimen/_7sdp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_timeline_card"
+        android:elevation="@dimen/_1sdp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_12sdp">
+
+        <TextView
+            android:id="@+id/tvMonthName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif"
+            android:maxLines="1"
+            android:textColor="@color/text_dark"
+            android:textSize="@dimen/_12ssp"
+            android:textStyle="bold"
+            tools:text="Month 5 · May" />
+
+        <TextView
+            android:id="@+id/tvWinnerStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="@color/text_muted"
+            android:textSize="@dimen/_11ssp"
+            tools:text="Winner: Ahmed" />
+
+        <ImageView
+            android:id="@+id/ivEdit"
+            android:layout_width="@dimen/_15sdp"
+            android:layout_height="@dimen/_15sdp"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:src="@drawable/ic_edit_small"
+            app:tint="?attr/appInkBrand"
+            android:visibility="gone"
+            tools:ignore="ContentDescription"
+            tools:visibility="visible" />
+    </LinearLayout>
+</LinearLayout>

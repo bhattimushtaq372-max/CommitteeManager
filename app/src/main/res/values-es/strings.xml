@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App de Comités</string>
+    <string name="app_tagline">Planifica • Gestiona • Crece</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">¡Bienvenido!</string>
+    <string name="choose_your_language">Elige tu\nidioma</string>
+    <string name="select_preferred_language">Selecciona tu idioma preferido para continuar</string>
+    <string name="search_language_hint">Buscar idioma…</string>
+    <string name="no_languages_found">No se encontraron idiomas coincidentes</string>
+    <string name="lang_urdu">Urdu</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">Inglés</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">Árabe</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">Continuar</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">Omitir</string>
+    <string name="btn_next">Siguiente</string>
+    <string name="btn_get_started">Comenzar</string>
+    <string name="badge_manage_members">Gestionar\nmiembros</string>
+    <string name="badge_fair_draw">Sorteo\njusto</string>
+    <string name="badge_transparent">100%\nTransparente</string>
+
+    <string name="onboarding_title_1">Crea tu comité en un minuto</string>
+    <string name="onboarding_desc_1">Agrega miembros, define metas y gestiona tu comité fácilmente.</string>
+
+    <string name="onboarding_title_2">Una forma más inteligente de gestionar tu comité</string>
+    <string name="onboarding_highlight_2">comité</string>
+    <string name="onboarding_desc_2">Programa reuniones, haz seguimiento de tareas y mantente organizado.</string>
+
+    <string name="onboarding_title_3">Un sorteo justo en cada ocasión</string>
+    <string name="onboarding_highlight_3">justo</string>
+    <string name="onboarding_desc_3">Saca un papelito, revela al ganador y comparte el resultado con tu grupo. Sin discusiones.</string>
+
+    <string name="onboarding_title_4">Nunca olvides una fecha de pago</string>
+    <string name="onboarding_highlight_4">pago</string>
+    <string name="onboarding_desc_4">Recordatorios, seguimiento de actividad y calendarios para que tu comité funcione sin problemas.</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">Libro del comité</string>
+    <string name="premium">Premium</string>
+    <string name="premium_subtitle">Desbloquea más funciones y gestiona tu comité como un profesional.</string>
+    <string name="feature_1">Comités ilimitados</string>
+    <string name="feature_2">Agregar miembros ilimitados</string>
+    <string name="feature_3">Copia y sincronización en la nube</string>
+    <string name="feature_4">Sin anuncios y soporte prioritario</string>
+    <string name="monthly">Mensual</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ mes</string>
+    <string name="yearly">Anual</string>
+    <string name="price_yearly">Rs 2,499</string>
+    <string name="per_year">/ año</string>
+    <string name="best_value">MEJOR VALOR</string>
+    <string name="save_30">Ahorra 30%</string>
+    <string name="start_premium">Iniciar Premium</string>
+    <string name="maybe_later">Quizás más tarde</string>
+    <string name="premium_footer">Restaurar compra • Términos • Privacidad</string>
+    <string name="plan_yearly_label">Anual (Rs 2,499)</string>
+    <string name="plan_monthly_label">Mensual (Rs 299)</string>
+    <string name="subscribing_plan">Suscribiendo al plan %1$s…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">¡Bienvenido de nuevo!</string>
+    <string name="welcome_home">¡Bienvenido al Gestor de Comités!</string>
+    <string name="your_committees">Tus comités</string>
+    <string name="home_empty_desc">Empieza a crear y gestionar tus comités con sorteos justos y control de pagos.</string>
+    <string name="btn_create_committee">Crear nuevo comité</string>
+    <string name="change_language">Cambiar idioma</string>
+
+    <string name="collected_this_month">Recaudado este mes</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">Comités activos</string>
+    <string name="next_payment_label">Próximo pago</string>
+    <string name="see_all">Ver todo</string>
+    <string name="active">Activo</string>
+    <string name="paid_suffix">%1$d%% pagado</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">Inicio</string>
+    <string name="tab_committees">Comités</string>
+    <string name="tab_calendar">Calendario</string>
+    <string name="tab_profile">Perfil</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">Aún no hay comités</string>
+    <string name="empty_committees_desc">Inicia tu primer comité y\ngestiona a tus miembros fácilmente.</string>
+    <string name="btn_create_first_committee">Crea tu primer comité</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">Nuevo comité</string>
+    <string name="committee_name_label">Nombre del comité</string>
+    <string name="committee_name_hint">Comité familiar</string>
+    <string name="monthly_amount_label">Cuota mensual (Rs)</string>
+    <string name="monthly_amount_hint">10,000</string>
+    <string name="duration_months_label">Duración (meses)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">Fecha de inicio</string>
+    <string name="start_date_hint">5 ene 2027</string>
+    <string name="end_of_month_label">Fin de mes</string>
+    <string name="end_of_month_hint">El día 5 de cada mes</string>
+    <string name="committee_type_label">Tipo de comité</string>
+    <string name="members_label">Miembros</string>
+    <string name="btn_add_member">Agregar miembro</string>
+    <string name="member_name_hint">Nombre del miembro</string>
+    <string name="phone_optional_hint">Teléfono (opcional)</string>
+    <string name="add_members_or_purpose">Agregar miembros o propósito</string>
+    <string name="btn_save_committee">Guardar comité</string>
+    <string name="committee_saved">¡Comité guardado correctamente!</string>
+    <string name="fill_all_fields">Introduce un nombre de comité y una cantidad</string>
+    <string name="valid_amount_error">Introduce una cantidad mayor que cero</string>
+    <string name="valid_duration_error">Introduce una duración de 1 a 60 meses</string>
+    <string name="add_at_least_one_member">Agrega al menos un miembro</string>
+    <string name="confirm_remove_member">¿Quitar a %1$s de este comité?</string>
+    <string name="mark_as_paid">¿Marcar este mes como pagado?</string>
+    <string name="mark_as_pending">¿Marcar este mes como pendiente?</string>
+    <string name="all_members_drawn">Todos los miembros ya han salido en el sorteo.</string>
+    <string name="confirm_payout">¿Registrar el pago a %1$s por %2$s? Solo se registra el pago en esta app; no se transfiere dinero.</string>
+    <string name="payout_recorded">Pago registrado para %1$s</string>
+    <string name="payout_already_recorded">El pago de este mes ya está registrado</string>
+    <string name="whatsapp_unavailable">No hay ninguna app para enviar este recordatorio</string>
+    <string name="collection_open_winner">Cobro abierto - Ganador del sorteo: %1$s</string>
+    <string name="winner_not_selected">Ningún ganador elegido</string>
+    <string name="payout_recorded_button">Pago registrado</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="paid_on_date">Pagado · %1$s</string>
+    <string name="pending_payment">Pendiente</string>
+    <string name="owes_amount">Debe Rs %1$s</string>
+    <string name="committee_not_found">No se encontró el comité</string>
+    <string name="add">Agregar</string>
+    <string name="remove">Quitar</string>
+    <string name="record_payout">Registrar pago</string>
+    <string name="draw_winner_before_payout">Sortea al ganador del mes antes de registrar el pago</string>
+    <string name="share_payment_reminder">Compartir recordatorio de pago</string>
+    <string name="qura_winner_title">Ganador del sorteo</string>
+    <string name="qura_winner_message">El ganador de %1$s es %2$s.</string>
+    <string name="winner_selected_button">Ganador: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / mes • %2$s</string>
+    <string name="qura_winner_subtitle">El ganador del sorteo de este mes es %1$s.</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">Bote total</string>
+    <string name="total_pot_value">Rs 120,000</string>
+    <string name="members_count_label">Miembros</string>
+    <string name="months_left_label">Meses restantes</string>
+    <string name="tab_members">Miembros</string>
+    <string name="tab_schedule">Calendario</string>
+    <string name="tab_hisaab">Cuentas</string>
+    <string name="tab_qura">Sorteo</string>
+
+    <string name="collection_open_banner">Cobro abierto - Ganador del sorteo: Todos</string>
+    <string name="days_left_banner">Quedan 5 días</string>
+    <string name="pending">Pendiente</string>
+    <string name="paid">Pagado</string>
+    <string name="add_member">+ Agregar miembro</string>
+    <string name="next_qura_draw">Próximo sorteo</string>
+    <string name="not_drawn_yet">Aún sin sortear</string>
+    <string name="winner_prefix">Ganador: %1$s</string>
+    <string name="this_month">Este mes</string>
+    <string name="paid_stat_count">%1$d de %2$d pagados</string>
+    <string name="still_pending_count">%1$d aún pendientes</string>
+    <string name="collected_stat_label">Recaudado</string>
+    <string name="pending_stat_label">Pendiente</string>
+    <string name="payout_stat_label">Pago</string>
+    <string name="member_wise_hisaab">Cuentas por miembro</string>
+    <string name="send_payout_to_winner">Enviar pago al ganador</string>
+    <string name="qura_title">Sorteo de la suerte</string>
+    <string name="qura_subtitle">¡Saca un papelito para revelar al ganador del mes!</string>
+    <string name="btn_draw_parchi">Sacar papelito / Sortear</string>
+    <string name="select_language">Seleccionar idioma</string>
+    <string name="back">Atrás</string>
+    <string name="notifications">Notificaciones</string>
+    <!-- Reports -->
+    <string name="tab_reports">Informes</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="monthly_collection">Recaudación mensual</string>
+    <string name="legend_paid">Pagado</string>
+    <string name="legend_pending">Pendiente</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">Pagado vs pendiente · %1$s</string>
+    <string name="paid_amount">Pagado Rs %1$s</string>
+    <string name="pending_amount">Pendiente Rs %1$s</string>
+    <string name="export_pdf">Exportar como PDF</string>
+    <string name="share_image">Compartir como imagen</string>
+    <string name="report_file_title">%1$s · Informe</string>
+    <string name="report_generated">Generado el %1$s</string>
+    <string name="export_failed">No se pudo crear el archivo</string>
+    <string name="choose_committee">Elegir comité</string>
+
+    <!-- Settings -->
+    <string name="your_plan">Tu plan</string>
+    <string name="free_plan">Plan gratuito</string>
+    <string name="go_premium">Hazte Premium</string>
+    <string name="section_preferences">PREFERENCIAS</string>
+    <string name="section_data">DATOS</string>
+    <string name="section_more">MÁS</string>
+    <string name="setting_language">Idioma</string>
+    <string name="setting_theme">Tema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="dark_theme_soon">El tema oscuro llegará pronto</string>
+    <string name="setting_notifications">Notificaciones</string>
+    <string name="notifications_on">Activadas</string>
+    <string name="notifications_off">Desactivadas</string>
+    <string name="setting_backup">Copia y restauración</string>
+    <string name="backup_never">Nunca</string>
+    <string name="backup_today">Hoy</string>
+    <string name="rate_app">Valorar la app</string>
+    <string name="privacy_policy">Política de privacidad</string>
+    <string name="privacy_soon">La política de privacidad estará disponible pronto</string>
+    <string name="about">Acerca de</string>
+    <string name="about_message">%1$s\nVersión %2$s\n\nPlanifica • Gestiona • Crece</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">Estado de la copia</string>
+    <string name="backup_safe">Tus datos están seguros</string>
+    <string name="backup_none">Aún no hay copias</string>
+    <string name="last_backup">Última copia</string>
+    <string name="saved_label">Guardado</string>
+    <string name="saved_summary">%1$d comités • %2$s</string>
+    <string name="backup_now">Hacer copia ahora</string>
+    <string name="backup_done">Copia guardada</string>
+    <string name="auto_backup">Copia automática</string>
+    <string name="auto_backup_desc">Copia automática cada día</string>
+    <string name="premium_badge">PREMIUM</string>
+    <string name="restore_from_backup">Restaurar desde copia</string>
+    <string name="cloud">Nube</string>
+    <string name="restore">Restaurar</string>
+    <string name="backup_item_summary">%1$d comités, %2$d miembros</string>
+    <string name="no_backups">Aún no hay copias. Toca Hacer copia ahora para crear una.</string>
+    <string name="restore_from_file">Restaurar desde archivo</string>
+    <string name="restore_confirm_title">¿Restaurar esta copia?</string>
+    <string name="restore_confirm_message">Tus comités actuales se reemplazarán por los de esta copia.</string>
+    <string name="restore_done">Copia restaurada</string>
+    <string name="restore_failed">Este archivo no es una copia válida de App de Comités</string>
+    <string name="share_backup">Compartir copia</string>
+    <string name="today_at">Hoy, %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$d comités</string>
+    <string name="qura_this_month">Este mes · %1$s</string>
+    <string name="qura_ready">Listo para sortear</string>
+    <string name="qura_in_draw">En el sorteo</string>
+    <string name="qura_already_won">Ya ganó</string>
+    <string name="past_winners">Ganadores anteriores</string>
+    <string name="no_winners_yet">Aún no hay ganadores</string>
+    <string name="open_committee">Abrir comité</string>
+    <!-- Committee details -->
+    <string name="days_left">Quedan %1$d días</string>
+    <string name="due_today">Vence hoy</string>
+    <string name="overdue">Vencido</string>
+    <string name="start_qura">Iniciar sorteo</string>
+    <string name="qura_done_for">Sorteo hecho · %1$s</string>
+    <string name="drawn_in">Sorteado en %1$s</string>
+    <string name="month_number">Mes %1$d</string>
+    <string name="month_label">Mes %1$d · %2$s</string>
+    <string name="replay_result">Ver resultado otra vez</string>
+    <string name="collection_open_all">Cobro abierto - Ganador del sorteo: Todos</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">Sorteo</string>
+    <string name="qura_draw_subtitle">%1$s · Mes %2$d · %3$s</string>
+    <string name="who_in_draw">¿Quién participa en el sorteo?</string>
+    <string name="draw_left_won">Quedan %1$d · %2$d ya ganaron</string>
+    <string name="drawing">Sorteando…</string>
+    <string name="qura_winner_screen">Ganador del sorteo</string>
+    <string name="winner_label">GANADOR</string>
+    <string name="receives_amount">Recibe %1$s</string>
+    <string name="winner_confirm_note">Al confirmar, %1$s quedará marcado como ganador y se abrirá el cobro para todos.</string>
+    <string name="winner_confirmed_note">%1$s ganó el sorteo de %2$s.</string>
+    <string name="save_as_video">Guardar como video</string>
+    <string name="share_on_whatsapp">Compartir en WhatsApp</string>
+    <string name="confirm_winner">Confirmar ganador</string>
+    <string name="share_result">Compartir resultado</string>
+    <string name="saving">Guardando…</string>
+    <string name="video_saved">Video guardado en Películas</string>
+    <string name="image_saved">Guardado en la galería</string>
+    <string name="save_failed">No se pudo guardar. Inténtalo de nuevo.</string>
+    <string name="storage_permission_needed">Se necesita permiso de almacenamiento para guardar</string>
+    <string name="share_qura_result">Compartir resultado del sorteo</string>
+    <string name="qura_draw_caps">SORTEO</string>
+    <string name="message_label">MENSAJE</string>
+    <string name="send_to">Enviar a</string>
+    <string name="save_to_gallery">Guardar en la galería</string>
+    <string name="more_apps">Más apps</string>
+    <string name="result_message">%1$s, sorteo de %2$s: %3$s es el ganador y recibirá %4$s.</string>
+    <string name="month_year_index">%1$s · Mes %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">Recordar a %1$s</string>
+    <string name="pending_due">Pendiente · %1$s · vence %2$s</string>
+    <string name="message_editable">Mensaje (puedes editarlo)</string>
+    <string name="tone_friendly">Amistoso</string>
+    <string name="tone_polite">Cortés</string>
+    <string name="tone_urgent">Urgente</string>
+    <string name="tone_urdu">Urdu</string>
+    <string name="send_on_whatsapp">Enviar por WhatsApp</string>
+    <string name="members_still_pending">%1$d miembros aún están pendientes</string>
+    <string name="pending_names_more">%1$s y %2$d más</string>
+    <string name="remind_all">Recordar a todos</string>
+    <string name="close">Cerrar</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">Recordatorios</string>
+    <string name="preview_caps">VISTA PREVIA</string>
+    <string name="reminder_word">Recordatorio</string>
+    <string name="now_label">ahora</string>
+    <string name="reminder_preview_title">El pago del comité vence mañana</string>
+    <string name="reminder_preview_body">%1$s · %2$s · vence %3$s</string>
+    <string name="remind_before">RECORDARME ANTES DE LA FECHA LÍMITE</string>
+    <string name="two_days_before">2 días antes</string>
+    <string name="two_days_desc">Un aviso para prepararse</string>
+    <string name="one_day_before">1 día antes</string>
+    <string name="one_day_desc">Último aviso antes de la fecha</string>
+    <string name="qura_day">Día del sorteo (para el admin)</string>
+    <string name="qura_day_desc">Un aviso el mismo día de la fecha límite</string>
+    <string name="reminder_time">HORA DEL RECORDATORIO</string>
+    <string name="same_time">Misma hora para todos los recordatorios</string>
+    <string name="save_reminders">Guardar recordatorios</string>
+    <string name="reminders_saved">Recordatorios guardados</string>
+    <string name="reminders_need_permission">Permite las notificaciones para recibir recordatorios</string>
+    <string name="notif_due_in_days">El pago vence en %1$d días</string>
+    <string name="notif_due_tomorrow">El pago vence mañana</string>
+    <string name="notif_due_today">Día del sorteo: el pago vence hoy</string>
+    <string name="reminder_channel">Recordatorios de pago</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">Aún no hay miembros</string>
+    <string name="no_members_desc">Agrega a las personas de este comité. No hay límite de miembros.</string>
+    <string name="add_first_member">Agregar primer miembro</string>
+    <string name="add_many_at_once">Agregar varios a la vez</string>
+    <string name="add_many_title">Agregar varios miembros</string>
+    <string name="add_many_message">Escribe un nombre por línea.</string>
+    <string name="add_many_hint">Ahmed\nSana\nBilal</string>
+    <string name="members_added">%1$d miembros agregados</string>
+    <string name="remove_member_title">¿Quitar a %1$s?</string>
+    <string name="remove_member_message">%1$s se quitará de %2$s y se borrarán sus registros de pago.</string>
+    <string name="mark_paid_title">¿Marcar a %1$s como pagado?</string>
+    <string name="mark_pending_title">¿Marcar a %1$s como pendiente?</string>
+    <string name="mark_paid_message">El pago de %1$s de este mes se registrará con fecha de hoy.</string>
+    <string name="mark_pending_message">Se eliminará el pago registrado de este mes.</string>
+    <string name="mark_paid_action">Marcar pagado</string>
+    <string name="mark_pending_action">Marcar pendiente</string>
+    <string name="record_payout_title">¿Registrar pago?</string>
+    <string name="no_internet_title">Sin conexión a Internet</string>
+    <string name="no_internet_message">La copia y la restauración necesitan Internet. Tus comités y recordatorios funcionan sin conexión.</string>
+    <string name="try_again">Reintentar</string>
+    <string name="continue_offline">Seguir sin conexión</string>
+    <string name="still_offline">Aún sin conexión</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">En pausa</string>
+    <string name="manage_members">Gestionar</string>
+    <string name="members_title">Miembros</string>
+    <string name="mark_selected_active">Marcar seleccionados como activos</string>
+    <string name="pause_selected">Pausar seleccionados (%1$d)</string>
+    <string name="delete_selected">Eliminar seleccionados (%1$d)</string>
+    <string name="select_members_first">Primero selecciona miembros</string>
+    <string name="members_marked_active">%1$d miembros marcados como activos</string>
+    <string name="members_paused">%1$d miembros en pausa</string>
+    <string name="delete_members_title">¿Eliminar %1$d miembros?</string>
+    <string name="delete_members_message">Se quitarán de %1$s y se borrarán sus registros de pago.</string>
+    <string name="delete">Eliminar</string>
+    <string name="start_qura_title">¿Iniciar el sorteo de %1$s?</string>
+    <string name="start_qura_message">Se elegirá un ganador al azar entre todos los miembros activos. El resultado se guardará en el comité.</string>
+    <string name="start_draw">Iniciar sorteo</string>
+    <string name="payout_to_winner">Pago al ganador</string>
+    <string name="winner_month_line">Ganador · Mes %1$d · %2$s</string>
+    <string name="full_settlement">Monto total a pagar este mes</string>
+    <string name="receives">Recibe</string>
+    <string name="collected_label">Recaudado</string>
+    <string name="pending_label">Pendiente</string>
+    <string name="key_information">Información clave</string>
+    <string name="key_information_text">%1$s recibirá el monto total de %2$s (recaudado + pendiente) según las reglas del comité.</string>
+    <string name="payout_history_note">El pago quedará registrado en el historial del comité para todos los miembros.</string>
+    <string name="pay_now">Pagar ahora (%1$s)</string>
+    <string name="add_to_pending_members">Agregar a miembros pendientes</string>
+    <string name="payout_kept_pending">El pago queda pendiente. Puedes pagar %1$s más tarde desde Cuentas.</string>
+    <string name="payout_recorded_title">Pago registrado</string>
+    <string name="amount_paid_to">%1$s pagados a %2$s</string>
+    <string name="payout_recorded_message">El pago de %1$s se registró en el historial del comité. Todos los miembros ya pueden verlo.</string>
+    <string name="share_receipt_whatsapp">Compartir recibo por WhatsApp</string>
+    <string name="back_to_qura">Volver al sorteo</string>
+    <string name="payout_receipt">Recibo de pago\n%1$s · Mes %2$d (%3$s)\nPagado a: %4$s\nMonto: %5$s\nFecha: %6$s</string>
+    <string name="draw_winner_first_title">Aún no hay ganador</string>
+    <string name="no_committees_desc">Crea tu primer comité y agrega a sus miembros para empezar.</string>
+    <string name="create_first_committee">Crear primer comité</string>
+    <string name="committee_name_required">Introduce un nombre de comité</string>
+    <string name="next_payment_short">Próximo: %1$s</string>
+    <string-array name="committee_types">
+        <item>Bienestar familiar</item>
+        <item>Ahorro</item>
+        <item>Oficina</item>
+        <item>Comunidad</item>
+        <item>Otro</item>
+    </string-array>
+    <string name="parchi_says">El papelito dice</string>
+    <string name="qura_complete">Sorteo completo</string>
+    <string name="save">Guardar</string>
+    <string name="set_winner_title">¿Quién recibió el mes %1$d (%2$s)?</string>
+    <string name="winner_recorded">%1$s registrado para el mes %2$d</string>
+    <string name="due_day_each_month">El día %1$s de cada mes</string>
+    <string name="setting_color_theme">Color del tema</string>
+    <string name="theme_navy_gold">Azul marino y oro</string>
+    <string name="theme_purple_rose">Morado y oro rosa</string>
+    <string name="theme_emerald">Verde esmeralda</string>
+    <string name="theme_royal_silver">Azul real y plata</string>
+    <string name="theme_sunset_red">Rojo atardecer y oro</string>
+    <string name="theme_cream_champagne">Crema y oro champán</string>
+</resources>

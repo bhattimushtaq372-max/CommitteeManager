@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="220dp"
+    android:viewportWidth="240"
+    android:viewportHeight="220">
+
+    <!-- Soft blob -->
+    <path
+        android:fillColor="?attr/appSurfaceSoft"
+        android:pathData="M60,40 C100,6 180,14 200,70 C222,130 190,196 120,200 C56,204 18,160 24,108 C27,80 40,56 60,40 Z" />
+
+    <!-- Dot pattern -->
+    <path
+        android:fillColor="?attr/brand200"
+        android:pathData="M28.4,120 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M28.4,129 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M28.4,138 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M37.4,120 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M37.4,129 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M37.4,138 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M46.4,120 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M46.4,129 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M46.4,138 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M188.4,170 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M188.4,179 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M197.4,170 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M197.4,179 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M206.4,170 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z M206.4,179 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 Z" />
+
+    <!-- Clipboard (tilted) -->
+    <group android:pivotX="115" android:pivotY="110" android:rotation="-12">
+        <path
+            android:fillColor="?attr/brand700"
+            android:pathData="M78,40 L152,40 C159,40 164,45 164,52 L164,176 C164,183 159,188 152,188 L78,188 C71,188 66,183 66,176 L66,52 C66,45 71,40 78,40 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M80,54 L150,54 C152,54 154,56 154,58 L154,172 C154,174 152,176 150,176 L80,176 C78,176 76,174 76,172 L76,58 C76,56 78,54 80,54 Z" />
+        <path
+            android:fillColor="?attr/brand850"
+            android:pathData="M98,30 L132,30 C136,30 138,32 138,36 L138,52 C138,54 136,56 134,56 L96,56 C94,56 92,54 92,52 L92,36 C92,32 94,30 98,30 Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M110,38 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" />
+        <!-- check boxes -->
+        <path
+            android:fillColor="?attr/brand850"
+            android:pathData="M84,76 h14 v14 h-14 Z M84,106 h14 v14 h-14 Z M84,136 h14 v14 h-14 Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M87,83 L90,86 L95,80 M87,113 L90,116 L95,110 M87,143 L90,146 L95,140"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M106,83 L144,83 M106,113 L144,113 M106,143 L132,143"
+            android:strokeColor="?attr/brand300"
+            android:strokeWidth="5"
+            android:strokeLineCap="round" />
+    </group>
+
+    <!-- Plus badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M138,150 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z" />
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M143,150 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M156,150 L180,150 M168,138 L168,162"
+        android:strokeColor="?attr/appInk"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M170,30 L178,16 M180,44 L196,38 M162,24 L162,10"
+        android:strokeColor="?attr/accent500"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+</vector>

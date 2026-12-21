@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">کمیٹی ایپ</string>
+    <string name="app_tagline">منصوبہ • انتظام • ترقی</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">جی آیاں نوں!</string>
+    <string name="choose_your_language">اپنی زبان\nچنو</string>
+    <string name="select_preferred_language">اگے ودھن لئی اپنی پسند دی زبان چنو</string>
+    <string name="search_language_hint">زبان لبھو…</string>
+    <string name="no_languages_found">کوئی ملدی زبان نہیں ملی</string>
+    <string name="lang_urdu">اردو</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">انگریزی</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">عربی</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">جاری رکھو</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">چھڈو</string>
+    <string name="btn_next">اگلا</string>
+    <string name="btn_get_started">شروع کرو</string>
+    <string name="badge_manage_members">ممبراں دا\nانتظام</string>
+    <string name="badge_fair_draw">انصاف نال\nقرعہ</string>
+    <string name="badge_transparent">100%\nصاف</string>
+
+    <string name="onboarding_title_1">اک منٹ وچ اپنی کمیٹی بناؤ</string>
+    <string name="onboarding_desc_1">ممبر شامل کرو، ہدف طے کرو تے آسانی نال کمیٹی چلاؤ۔</string>
+
+    <string name="onboarding_title_2">اپنی کمیٹی سنبھالن دا سمجھدار طریقہ</string>
+    <string name="onboarding_highlight_2">کمیٹی</string>
+    <string name="onboarding_desc_2">میٹنگاں طے کرو، کماں دا حساب رکھو تے منظم رہو۔</string>
+
+    <string name="onboarding_title_3">ہر واری صاف ستھرا قرعہ</string>
+    <string name="onboarding_highlight_3">صاف</string>
+    <string name="onboarding_desc_3">پرچی کڈھو، جیتن والا ویکھو تے نتیجہ اپنے گروپ نال شیئر کرو۔ کوئی جھگڑا نہیں۔</string>
+
+    <string name="onboarding_title_4">ادائیگی دی تاریخ کدی نہ بھلو</string>
+    <string name="onboarding_highlight_4">ادائیگی</string>
+    <string name="onboarding_desc_4">یاد دہانیاں، سرگرمی دا ریکارڈ تے شیڈول نال کمیٹی ودھیا چلے گی۔</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">کمیٹی بک</string>
+    <string name="premium">پریمیم</string>
+    <string name="premium_subtitle">ہور فیچر کھولو تے اپنی کمیٹی پروفیشنل طریقے نال چلاؤ۔</string>
+    <string name="feature_1">ان گنت کمیٹیاں</string>
+    <string name="feature_2">ان گنت ممبر شامل کرو</string>
+    <string name="feature_3">کلاؤڈ بیک اپ تے سنک</string>
+    <string name="feature_4">بغیر اشتہار تے ترجیحی مدد</string>
+    <string name="monthly">ماہانہ</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ مہینہ</string>
+    <string name="yearly">سالانہ</string>
+    <string name="price_yearly">Rs 2,499</string>
+    <string name="per_year">/ سال</string>
+    <string name="best_value">ودھیا قیمت</string>
+    <string name="save_30">30% بچت</string>
+    <string name="start_premium">پریمیم شروع کرو</string>
+    <string name="maybe_later">شاید بعد وچ</string>
+    <string name="premium_footer">خریداری بحال کرو • شرائط • رازداری</string>
+    <string name="plan_yearly_label">سالانہ (Rs 2,499)</string>
+    <string name="plan_monthly_label">ماہانہ (Rs 299)</string>
+    <string name="subscribing_plan">%1$s پلان سبسکرائب ہو رہیا اے…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">فیر جی آیاں نوں!</string>
+    <string name="welcome_home">کمیٹی مینیجر وچ جی آیاں نوں!</string>
+    <string name="your_committees">تہاڈیاں کمیٹیاں</string>
+    <string name="home_empty_desc">صاف قرعے تے ادائیگیاں دے حساب نال اپنیاں کمیٹیاں بنانا تے چلانا شروع کرو۔</string>
+    <string name="btn_create_committee">نویں کمیٹی بناؤ</string>
+    <string name="change_language">زبان بدلو</string>
+
+    <string name="collected_this_month">ایس مہینے جمع ہویا</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">چالو کمیٹیاں</string>
+    <string name="next_payment_label">اگلی ادائیگی</string>
+    <string name="see_all">ساریاں ویکھو</string>
+    <string name="active">چالو</string>
+    <string name="paid_suffix">%1$d%% ادا ہو گیا</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">ہوم</string>
+    <string name="tab_committees">کمیٹیاں</string>
+    <string name="tab_calendar">کیلنڈر</string>
+    <string name="tab_profile">پروفائل</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">حالے کوئی کمیٹی نہیں</string>
+    <string name="empty_committees_desc">اپنی پہلی کمیٹی شروع کرو تے\nآسانی نال اپنے ممبر سنبھالو۔</string>
+    <string name="btn_create_first_committee">اپنی پہلی کمیٹی بناؤ</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">نویں کمیٹی</string>
+    <string name="committee_name_label">کمیٹی دا ناں</string>
+    <string name="committee_name_hint">فیملی کمیٹی</string>
+    <string name="monthly_amount_label">مہینے دی رقم (Rs)</string>
+    <string name="monthly_amount_hint">10,000</string>
+    <string name="duration_months_label">مدت (مہینے)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">شروع دی تاریخ</string>
+    <string name="start_date_hint">5 جنوری 2027</string>
+    <string name="end_of_month_label">مہینے دی آخری تاریخ</string>
+    <string name="end_of_month_hint">ہر مہینے دی 5 تاریخ</string>
+    <string name="committee_type_label">کمیٹی دی قسم</string>
+    <string name="members_label">ممبر</string>
+    <string name="btn_add_member">ممبر شامل کرو</string>
+    <string name="member_name_hint">ممبر دا ناں</string>
+    <string name="phone_optional_hint">فون (مرضی نال)</string>
+    <string name="add_members_or_purpose">ممبر یا مقصد شامل کرو</string>
+    <string name="btn_save_committee">کمیٹی محفوظ کرو</string>
+    <string name="committee_saved">کمیٹی محفوظ ہو گئی!</string>
+    <string name="fill_all_fields">مہربانی کر کے کمیٹی دا ناں تے رقم لکھو</string>
+    <string name="valid_amount_error">صفر توں ودھ رقم لکھو</string>
+    <string name="valid_duration_error">1 توں 60 مہینیاں تک دی مدت لکھو</string>
+    <string name="add_at_least_one_member">گھٹ توں گھٹ اک ممبر شامل کرو</string>
+    <string name="confirm_remove_member">%1$s نوں ایس کمیٹی وچوں کڈھ دیئے؟</string>
+    <string name="mark_as_paid">ایس مہینے نوں ادا شدہ کر دیئے؟</string>
+    <string name="mark_as_pending">ایس مہینے نوں باقی کر دیئے؟</string>
+    <string name="all_members_drawn">ہر ممبر دا قرعہ پہلاں ای نکل چکیا اے۔</string>
+    <string name="confirm_payout">%2$s لئی %1$s نوں ادائیگی درج کریئے؟ ایہہ صرف ایس ایپ وچ ریکارڈ رکھدا اے، پیسے نہیں بھیجدا۔</string>
+    <string name="payout_recorded">%1$s دی ادائیگی درج ہو گئی</string>
+    <string name="payout_already_recorded">ایس مہینے دی ادائیگی پہلاں ای درج اے</string>
+    <string name="whatsapp_unavailable">ایہہ یاد دہانی بھیجن لئی کوئی ایپ نہیں ملی</string>
+    <string name="collection_open_winner">وصولی جاری - قرعے دا جیتو: %1$s</string>
+    <string name="winner_not_selected">کوئی جیتو نہیں چنیا گیا</string>
+    <string name="payout_recorded_button">ادائیگی درج ہو گئی</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="paid_on_date">ادا ہو گیا · %1$s</string>
+    <string name="pending_payment">باقی</string>
+    <string name="owes_amount">Rs %1$s دینے نیں</string>
+    <string name="committee_not_found">کمیٹی نہیں لبھی</string>
+    <string name="add">شامل کرو</string>
+    <string name="remove">ہٹاؤ</string>
+    <string name="record_payout">ادائیگی درج کرو</string>
+    <string name="draw_winner_before_payout">ادائیگی درج کرن توں پہلاں ایس مہینے دا قرعہ کڈھو</string>
+    <string name="share_payment_reminder">ادائیگی دی یاد دہانی شیئر کرو</string>
+    <string name="qura_winner_title">قرعے دا جیتو</string>
+    <string name="qura_winner_message">%1$s دا جیتو %2$s اے۔</string>
+    <string name="winner_selected_button">جیتو: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / مہینہ • %2$s</string>
+    <string name="qura_winner_subtitle">ایس مہینے دے قرعے دا جیتو %1$s اے۔</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">کل رقم</string>
+    <string name="total_pot_value">Rs 120,000</string>
+    <string name="members_count_label">ممبر</string>
+    <string name="months_left_label">باقی مہینے</string>
+    <string name="tab_members">ممبر</string>
+    <string name="tab_schedule">شیڈول</string>
+    <string name="tab_hisaab">حساب</string>
+    <string name="tab_qura">قرعہ</string>
+
+    <string name="collection_open_banner">وصولی جاری - قرعے دا جیتو: سارے</string>
+    <string name="days_left_banner">5 دن باقی</string>
+    <string name="pending">باقی</string>
+    <string name="paid">ادا شدہ</string>
+    <string name="add_member">+ ممبر شامل کرو</string>
+    <string name="next_qura_draw">اگلا قرعہ</string>
+    <string name="not_drawn_yet">حالے نہیں نکلیا</string>
+    <string name="winner_prefix">جیتو: %1$s</string>
+    <string name="this_month">ایس مہینے</string>
+    <string name="paid_stat_count">%2$d وچوں %1$d نے ادا کیتا</string>
+    <string name="still_pending_count">%1$d حالے باقی نیں</string>
+    <string name="collected_stat_label">جمع</string>
+    <string name="pending_stat_label">باقی</string>
+    <string name="payout_stat_label">ادائیگی</string>
+    <string name="member_wise_hisaab">ممبر وار حساب</string>
+    <string name="send_payout_to_winner">جیتو نوں رقم بھیجو</string>
+    <string name="qura_title">لکی قرعہ</string>
+    <string name="qura_subtitle">ایس مہینے دا جیتو ویکھن لئی پرچی کڈھو!</string>
+    <string name="btn_draw_parchi">پرچی / قرعہ کڈھو</string>
+    <string name="select_language">زبان چنو</string>
+    <string name="back">پچھے</string>
+    <string name="notifications">اطلاعات</string>
+    <!-- Reports -->
+    <string name="tab_reports">رپورٹاں</string>
+    <string name="tab_settings">سیٹنگز</string>
+    <string name="monthly_collection">مہینے دی وصولی</string>
+    <string name="legend_paid">ادا شدہ</string>
+    <string name="legend_pending">باقی</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">ادا شدہ تے باقی · %1$s</string>
+    <string name="paid_amount">ادا شدہ Rs %1$s</string>
+    <string name="pending_amount">باقی Rs %1$s</string>
+    <string name="export_pdf">PDF بناؤ</string>
+    <string name="share_image">تصویر بنا کے شیئر کرو</string>
+    <string name="report_file_title">%1$s · رپورٹ</string>
+    <string name="report_generated">%1$s نوں بنائی گئی</string>
+    <string name="export_failed">فائل نہیں بن سکی</string>
+    <string name="choose_committee">کمیٹی چنو</string>
+
+    <!-- Settings -->
+    <string name="your_plan">تہاڈا پلان</string>
+    <string name="free_plan">مفت پلان</string>
+    <string name="go_premium">پریمیم لوو</string>
+    <string name="section_preferences">پسنداں</string>
+    <string name="section_data">ڈیٹا</string>
+    <string name="section_more">ہور</string>
+    <string name="setting_language">زبان</string>
+    <string name="setting_theme">تھیم</string>
+    <string name="theme_light">لائٹ</string>
+    <string name="theme_dark">ڈارک</string>
+    <string name="dark_theme_soon">ڈارک تھیم چھیتی آ رہی اے</string>
+    <string name="setting_notifications">اطلاعات</string>
+    <string name="notifications_on">آن</string>
+    <string name="notifications_off">آف</string>
+    <string name="setting_backup">بیک اپ تے بحالی</string>
+    <string name="backup_never">کدی نہیں</string>
+    <string name="backup_today">اج</string>
+    <string name="rate_app">ایپ نوں ریٹ کرو</string>
+    <string name="privacy_policy">رازداری پالیسی</string>
+    <string name="privacy_soon">رازداری پالیسی چھیتی آ جاوے گی</string>
+    <string name="about">ایپ بارے</string>
+    <string name="about_message">%1$s\nورژن %2$s\n\nمنصوبہ • انتظام • ترقی</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">ٹھیک اے</string>
+    <string name="cancel">منسوخ</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">بیک اپ دا حال</string>
+    <string name="backup_safe">تہاڈا ڈیٹا محفوظ اے</string>
+    <string name="backup_none">حالے کوئی بیک اپ نہیں</string>
+    <string name="last_backup">پچھلا بیک اپ</string>
+    <string name="saved_label">محفوظ</string>
+    <string name="saved_summary">%1$d کمیٹیاں • %2$s</string>
+    <string name="backup_now">ہنے بیک اپ لوو</string>
+    <string name="backup_done">بیک اپ محفوظ ہو گیا</string>
+    <string name="auto_backup">آٹو بیک اپ</string>
+    <string name="auto_backup_desc">ہر روز آپے بیک اپ</string>
+    <string name="premium_badge">پریمیم</string>
+    <string name="restore_from_backup">بیک اپ توں بحال کرو</string>
+    <string name="cloud">کلاؤڈ</string>
+    <string name="restore">بحال کرو</string>
+    <string name="backup_item_summary">%1$d کمیٹیاں، %2$d ممبر</string>
+    <string name="no_backups">حالے کوئی بیک اپ نہیں۔ بنان لئی ہنے بیک اپ لوو تے دباؤ۔</string>
+    <string name="restore_from_file">فائل توں بحال کرو</string>
+    <string name="restore_confirm_title">ایہہ بیک اپ بحال کریئے؟</string>
+    <string name="restore_confirm_message">تہاڈیاں ہن والیاں کمیٹیاں دی تھاں ایس بیک اپ والیاں کمیٹیاں آ جان گیاں۔</string>
+    <string name="restore_done">بیک اپ بحال ہو گیا</string>
+    <string name="restore_failed">ایہہ فائل کمیٹی ایپ دا ٹھیک بیک اپ نہیں</string>
+    <string name="share_backup">بیک اپ شیئر کرو</string>
+    <string name="today_at">اج، %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$d کمیٹیاں</string>
+    <string name="qura_this_month">ایس مہینے · %1$s</string>
+    <string name="qura_ready">قرعے لئی تیار</string>
+    <string name="qura_in_draw">قرعے وچ شامل</string>
+    <string name="qura_already_won">پہلاں جت چکے</string>
+    <string name="past_winners">پچھلے جیتو</string>
+    <string name="no_winners_yet">حالے کوئی قرعہ نہیں نکلیا</string>
+    <string name="open_committee">کمیٹی کھولو</string>
+    <!-- Committee details -->
+    <string name="days_left">%1$d دن باقی</string>
+    <string name="due_today">اج دینی اے</string>
+    <string name="overdue">تاریخ لنگھ گئی</string>
+    <string name="start_qura">قرعہ شروع کرو</string>
+    <string name="qura_done_for">قرعہ ہو گیا · %1$s</string>
+    <string name="drawn_in">%1$s وچ نکلیا</string>
+    <string name="month_number">مہینہ %1$d</string>
+    <string name="month_label">مہینہ %1$d · %2$s</string>
+    <string name="replay_result">نتیجہ فیر ویکھو</string>
+    <string name="collection_open_all">وصولی جاری - قرعے دا جیتو: سارے</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">قرعہ</string>
+    <string name="qura_draw_subtitle">%1$s · مہینہ %2$d · %3$s</string>
+    <string name="who_in_draw">قرعے وچ کون کون اے؟</string>
+    <string name="draw_left_won">%1$d باقی · %2$d جت چکے</string>
+    <string name="drawing">قرعہ نکل رہیا اے…</string>
+    <string name="qura_winner_screen">قرعے دا جیتو</string>
+    <string name="winner_label">جیتو</string>
+    <string name="receives_amount">%1$s ملن گے</string>
+    <string name="winner_confirm_note">پکا کرن توں بعد %1$s نوں جیتو منیا جاوے گا تے ساریاں لئی وصولی شروع ہو جاوے گی۔</string>
+    <string name="winner_confirmed_note">%1$s نے %2$s دا قرعہ جت لیا۔</string>
+    <string name="save_as_video">ویڈیو محفوظ کرو</string>
+    <string name="share_on_whatsapp">WhatsApp تے شیئر کرو</string>
+    <string name="confirm_winner">جیتو پکا کرو</string>
+    <string name="share_result">نتیجہ شیئر کرو</string>
+    <string name="saving">محفوظ ہو رہیا اے…</string>
+    <string name="video_saved">ویڈیو Movies وچ محفوظ ہو گئی</string>
+    <string name="image_saved">گیلری وچ محفوظ ہو گئی</string>
+    <string name="save_failed">محفوظ نہیں ہو سکیا۔ فیر کوشش کرو۔</string>
+    <string name="storage_permission_needed">محفوظ کرن لئی اسٹوریج دی اجازت چاہیدی اے</string>
+    <string name="share_qura_result">قرعے دا نتیجہ شیئر کرو</string>
+    <string name="qura_draw_caps">قرعہ</string>
+    <string name="message_label">سنیہا</string>
+    <string name="send_to">بھیجو</string>
+    <string name="save_to_gallery">گیلری وچ محفوظ کرو</string>
+    <string name="more_apps">ہور ایپاں</string>
+    <string name="result_message">%1$s، %2$s دا قرعہ: %3$s جیتو اے تے اوہنوں %4$s ملن گے۔</string>
+    <string name="month_year_index">%1$s · مہینہ %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">%1$s نوں یاد کراؤ</string>
+    <string name="pending_due">باقی · %1$s · آخری تاریخ %2$s</string>
+    <string name="message_editable">سنیہا (تسی بدل سکدے او)</string>
+    <string name="tone_friendly">یاراں والا</string>
+    <string name="tone_polite">ادب والا</string>
+    <string name="tone_urgent">فوری</string>
+    <string name="tone_urdu">اردو</string>
+    <string name="send_on_whatsapp">WhatsApp تے بھیجو</string>
+    <string name="members_still_pending">%1$d ممبراں دی ادائیگی حالے باقی اے</string>
+    <string name="pending_names_more">%1$s تے %2$d ہور</string>
+    <string name="remind_all">ساریاں نوں یاد کراؤ</string>
+    <string name="close">بند کرو</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">یاد دہانیاں</string>
+    <string name="preview_caps">جھلک</string>
+    <string name="reminder_word">یاد دہانی</string>
+    <string name="now_label">ہنے</string>
+    <string name="reminder_preview_title">کمیٹی دی قسط کل دینی اے</string>
+    <string name="reminder_preview_body">%1$s · %2$s · آخری تاریخ %3$s</string>
+    <string name="remind_before">آخری تاریخ توں پہلاں یاد کراؤ</string>
+    <string name="two_days_before">2 دن پہلاں</string>
+    <string name="two_days_desc">تیاری لئی سوہنی یاد دہانی</string>
+    <string name="one_day_before">1 دن پہلاں</string>
+    <string name="one_day_desc">تاریخ توں پہلاں آخری یاد دہانی</string>
+    <string name="qura_day">قرعے دا دن (ایڈمن لئی)</string>
+    <string name="qura_day_desc">آخری تاریخ والے دن الرٹ</string>
+    <string name="reminder_time">یاد دہانی دا ویلا</string>
+    <string name="same_time">ہر یاد دہانی لئی اکو ویلا</string>
+    <string name="save_reminders">یاد دہانیاں محفوظ کرو</string>
+    <string name="reminders_saved">یاد دہانیاں محفوظ ہو گئیاں</string>
+    <string name="reminders_need_permission">یاد دہانیاں لین لئی اطلاعات دی اجازت دیو</string>
+    <string name="notif_due_in_days">ادائیگی %1$d دناں وچ دینی اے</string>
+    <string name="notif_due_tomorrow">ادائیگی کل دینی اے</string>
+    <string name="notif_due_today">قرعے دا دن: ادائیگی اج دینی اے</string>
+    <string name="reminder_channel">ادائیگی دیاں یاد دہانیاں</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">حالے کوئی ممبر نہیں</string>
+    <string name="no_members_desc">ایس کمیٹی دے بندے شامل کرو۔ ممبراں دی کوئی حد نہیں۔</string>
+    <string name="add_first_member">پہلا ممبر شامل کرو</string>
+    <string name="add_many_at_once">اکٹھے کئی شامل کرو</string>
+    <string name="add_many_title">کئی ممبر شامل کرو</string>
+    <string name="add_many_message">ہر لائن وچ اک ناں لکھو۔</string>
+    <string name="add_many_hint">احمد\nثنا\nبلال</string>
+    <string name="members_added">%1$d ممبر شامل ہو گئے</string>
+    <string name="remove_member_title">%1$s نوں ہٹاؤ؟</string>
+    <string name="remove_member_message">%1$s نوں %2$s وچوں ہٹا دتا جاوے گا تے اوہناں دیاں ادائیگیاں دا ریکارڈ مٹ جاوے گا۔</string>
+    <string name="mark_paid_title">%1$s نوں ادا شدہ کریئے؟</string>
+    <string name="mark_pending_title">%1$s نوں باقی کریئے؟</string>
+    <string name="mark_paid_message">ایس مہینے دی %1$s دی ادائیگی اج دی تاریخ وچ درج ہو جاوے گی۔</string>
+    <string name="mark_pending_message">ایس مہینے دی درج ادائیگی ہٹا دتی جاوے گی۔</string>
+    <string name="mark_paid_action">ادا شدہ کرو</string>
+    <string name="mark_pending_action">باقی کرو</string>
+    <string name="record_payout_title">ادائیگی درج کریئے؟</string>
+    <string name="no_internet_title">انٹرنیٹ نہیں چل رہیا</string>
+    <string name="no_internet_message">بیک اپ تے بحالی لئی انٹرنیٹ چاہیدا اے۔ تہاڈیاں کمیٹیاں تے یاد دہانیاں آف لائن وی چلدیاں نیں۔</string>
+    <string name="try_again">فیر کوشش کرو</string>
+    <string name="continue_offline">آف لائن جاری رکھو</string>
+    <string name="still_offline">حالے وی آف لائن</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">رکیا ہویا</string>
+    <string name="manage_members">انتظام</string>
+    <string name="members_title">ممبر</string>
+    <string name="mark_selected_active">چنے ہوئے چالو کرو</string>
+    <string name="pause_selected">چنے ہوئے روکو (%1$d)</string>
+    <string name="delete_selected">چنے ہوئے مٹاؤ (%1$d)</string>
+    <string name="select_members_first">پہلاں ممبر چنو</string>
+    <string name="members_marked_active">%1$d ممبر چالو ہو گئے</string>
+    <string name="members_paused">%1$d ممبر روک دتے گئے</string>
+    <string name="delete_members_title">%1$d ممبر مٹا دیئے؟</string>
+    <string name="delete_members_message">اوہناں نوں %1$s وچوں ہٹا دتا جاوے گا تے اوہناں دیاں ادائیگیاں دا ریکارڈ مٹ جاوے گا۔</string>
+    <string name="delete">مٹاؤ</string>
+    <string name="start_qura_title">%1$s دا قرعہ شروع کریئے؟</string>
+    <string name="start_qura_message">سارے چالو ممبراں وچوں اک جیتو اتفاقی طور تے چنیا جاوے گا۔ نتیجہ کمیٹی وچ محفوظ ہو جاوے گا۔</string>
+    <string name="start_draw">قرعہ شروع کرو</string>
+    <string name="payout_to_winner">جیتو نوں ادائیگی</string>
+    <string name="winner_month_line">جیتو · مہینہ %1$d · %2$s</string>
+    <string name="full_settlement">ایس مہینے دی پوری رقم</string>
+    <string name="receives">ملن گے</string>
+    <string name="collected_label">جمع</string>
+    <string name="pending_label">باقی</string>
+    <string name="key_information">ضروری گل</string>
+    <string name="key_information_text">کمیٹی دے اصولاں مطابق %1$s نوں پوری رقم %2$s (جمع + باقی) ملے گی۔</string>
+    <string name="payout_history_note">ایہہ ادائیگی ساریاں ممبراں لئی کمیٹی دی ہسٹری وچ درج ہو جاوے گی۔</string>
+    <string name="pay_now">ہنے ادا کرو (%1$s)</string>
+    <string name="add_to_pending_members">باقی ممبراں وچ پاؤ</string>
+    <string name="payout_kept_pending">ادائیگی باقی رکھی گئی۔ تسی %1$s بعد وچ حساب توں دے سکدے او۔</string>
+    <string name="payout_recorded_title">ادائیگی درج ہو گئی</string>
+    <string name="amount_paid_to">%1$s، %2$s نوں دے دتے گئے</string>
+    <string name="payout_recorded_message">%1$s دی ادائیگی کمیٹی دی ہسٹری وچ درج ہو گئی اے۔ ہن سارے ممبر ایہہ اپ ڈیٹ ویکھ سکدے نیں۔</string>
+    <string name="share_receipt_whatsapp">رسید WhatsApp تے شیئر کرو</string>
+    <string name="back_to_qura">قرعے ول واپس</string>
+    <string name="payout_receipt">ادائیگی دی رسید\n%1$s · مہینہ %2$d (%3$s)\nلین والا: %4$s\nرقم: %5$s\nتاریخ: %6$s</string>
+    <string name="draw_winner_first_title">حالے کوئی جیتو نہیں</string>
+    <string name="no_committees_desc">شروع کرن لئی اپنی پہلی کمیٹی بناؤ تے اوہدے ممبر شامل کرو۔</string>
+    <string name="create_first_committee">پہلی کمیٹی بناؤ</string>
+    <string name="committee_name_required">کمیٹی دا ناں لکھو</string>
+    <string name="next_payment_short">اگلی: %1$s</string>
+    <string-array name="committee_types">
+        <item>فیملی ویلفیئر</item>
+        <item>بچت</item>
+        <item>دفتر</item>
+        <item>برادری</item>
+        <item>ہور</item>
+    </string-array>
+    <string name="parchi_says">پرچی تے ناں اے</string>
+    <string name="qura_complete">قرعہ پورا ہو گیا</string>
+    <string name="save">محفوظ کرو</string>
+    <string name="set_winner_title">مہینہ %1$d (%2$s) کس نوں ملیا؟</string>
+    <string name="winner_recorded">مہینہ %2$d لئی %1$s محفوظ ہو گیا</string>
+    <string name="due_day_each_month">ہر مہینے دی %1$s تاریخ</string>
+    <string name="setting_color_theme">رنگ دی تھیم</string>
+    <string name="theme_navy_gold">رائل نیوی تے گولڈ</string>
+    <string name="theme_purple_rose">جامنی تے روز گولڈ</string>
+    <string name="theme_emerald">زمردی ہرا</string>
+    <string name="theme_royal_silver">رائل بلیو تے سلور</string>
+    <string name="theme_sunset_red">سن سیٹ ریڈ تے گولڈ</string>
+    <string name="theme_cream_champagne">کریم تے شیمپین گولڈ</string>
+</resources>

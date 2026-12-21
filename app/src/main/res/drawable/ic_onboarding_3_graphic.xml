@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Background glow -->
+    <path
+        android:fillColor="#FFF7E6"
+        android:pathData="M120,120 A85,85 0 1,1 120,119.9 Z"/>
+
+    <!-- Left Navy Card (Tilted) -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M35,60 C35,55 40,50 45,50 L105,65 C110,66 113,71 113,76 L95,175 C94,180 89,183 84,182 L24,167 C19,166 16,161 17,156 Z"/>
+    <!-- Left Card icon (People) -->
+    <path
+        android:fillColor="?attr/brand700"
+        android:pathData="M55,100 A8,8 0 1,1 55,84 A8,8 0 1,1 55,100 Z M70,105 A6,6 0 1,1 70,93 A6,6 0 1,1 70,105 Z"/>
+
+    <!-- Right Yellow Card (Tilted) -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M135,65 C135,60 140,56 145,57 L205,70 C210,71 213,76 212,81 L195,180 C194,185 189,188 184,187 L124,174 C119,173 116,168 117,163 Z"/>
+    <!-- Right Card icon (Calendar) -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M150,90 H175 V110 H150 Z M150,90 H175 V95 H150 Z"/>
+
+    <!-- Center White Card (Front Elevated) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,40 H170 C176,40 180,44 180,50 V175 C180,181 176,185 170,185 H70 C64,185 60,181 60,175 V50 C60,44 64,40 70,40 Z"/>
+
+    <!-- Circle Icon on Center Card -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M120,80 A18,18 0 1,1 120,79.9 Z"/>
+    <!-- People inside yellow circle -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M120,74 A4,4 0 1,1 120,66 A4,4 0 1,1 120,74 Z M112,85 C112,79 128,79 128,85 Z"/>
+
+    <!-- Text line representation "Your Committee" -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M80,110 H160 V116 H80 Z"/>
+
+    <!-- Subtitle representation "Monthly Amount" -->
+    <path
+        android:fillColor="#8A99AD"
+        android:pathData="M95,130 H145 V133 H95 Z"/>
+
+    <!-- Bold Amount "Rs 60k" representation -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M85,145 H155 V155 H85 Z"/>
+
+    <!-- Top spark rays -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="?attr/accent500"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M190,40 L200,30 M180,25 L183,12 M205,50 L218,48"/>
+
+</vector>

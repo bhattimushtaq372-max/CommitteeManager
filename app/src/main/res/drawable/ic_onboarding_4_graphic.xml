@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="180dp"
+    android:height="180dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- Background glow -->
+    <path
+        android:fillColor="#FFF7E6"
+        android:pathData="M120,120 A85,85 0 1,1 120,119.9 Z"/>
+
+    <!-- Top Calendar graphic -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M65,30 H175 V130 C175,135 170,140 165,140 H75 C70,140 65,135 65,130 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,45 H168 V133 H72 Z"/>
+    <!-- Calendar Rings -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M85,20 H95 V35 H85 Z M120,20 H130 V35 H120 Z M155,20 H165 V35 H155 Z"/>
+
+    <!-- Calendar Grid (Dots & Checked date) -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M85,60 H100 V72 H85 Z M112,60 H127 V72 H112 Z M140,60 H155 V72 H140 Z M85,82 H100 V94 H85 Z M140,82 H155 V94 H140 Z"/>
+    <!-- Highlighted checked date -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M112,82 H127 V94 H112 Z"/>
+
+    <!-- Bell Icon with Badge on Top Right -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M185,80 C185,68 205,68 205,80 L212,95 H178 L185,80 Z"/>
+    <!-- Bell Clapper -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M190,95 A5,5 0 0,0 200,95 Z"/>
+    <!-- Notification Badge "1" -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M200,65 A9,9 0 1,1 200,64.9 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M199,60 H201 V70 H199 Z"/>
+
+    <!-- Next Payment Card (Front Overlay) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,110 H190 C196,110 200,114 200,120 V205 C200,211 196,215 190,215 H50 C44,215 40,211 40,205 V120 C40,114 44,110 50,110 Z"/>
+
+    <!-- Card Header: Bell + "Next Payment" -->
+    <path
+        android:fillColor="?attr/accent500"
+        android:pathData="M55,123 A6,6 0 1,1 55,122.9 Z"/>
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M70,120 H150 V127 H70 Z"/>
+
+    <!-- Row 1: Ahmad - Paid -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M55,142 H95 V147 H55 Z"/>
+    <!-- Paid Green Tag -->
+    <path
+        android:fillColor="#D1F2DE"
+        android:pathData="M150,138 H185 C187,138 189,140 189,142 V150 C189,152 187,154 185,154 H150 C148,154 146,152 146,150 V142 C146,140 148,138 150,138 Z"/>
+
+    <!-- Row 2: Sara - Unpaid -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M55,166 H85 V171 H55 Z"/>
+    <!-- Unpaid Red Tag -->
+    <path
+        android:fillColor="#FCE8E6"
+        android:pathData="M145,162 H185 C187,162 189,164 189,166 V174 C189,176 187,178 185,178 H145 C143,178 141,176 141,174 V166 C141,164 143,162 145,162 Z"/>
+
+    <!-- Row 3: Bilal - Paid -->
+    <path
+        android:fillColor="?attr/brand900"
+        android:pathData="M55,190 H90 V195 H55 Z"/>
+    <!-- Paid Green Tag -->
+    <path
+        android:fillColor="#D1F2DE"
+        android:pathData="M150,186 H185 C187,186 189,188 189,190 V198 C189,200 187,202 185,202 H150 C148,202 146,200 146,198 V190 C146,188 148,186 150,186 Z"/>
+
+</vector>

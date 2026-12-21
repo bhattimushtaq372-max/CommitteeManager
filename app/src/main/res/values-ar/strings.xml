@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تطبيق الجمعية</string>
+    <string name="app_tagline">خطّط • أدِر • انمُ</string>
+
+    <!-- Language Screen -->
+    <string name="welcome">أهلاً بك!</string>
+    <string name="choose_your_language">اختر\nلغتك</string>
+    <string name="select_preferred_language">اختر لغتك المفضلة للمتابعة</string>
+    <string name="search_language_hint">ابحث عن اللغة…</string>
+    <string name="no_languages_found">لم يتم العثور على لغات مطابقة</string>
+    <string name="lang_urdu">الأردية</string>
+    <string name="lang_urdu_sub">اردو زبان</string>
+    <string name="lang_english">الإنجليزية</string>
+    <string name="lang_english_sub">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_arabic_sub">العربية</string>
+    <string name="btn_continue">متابعة</string>
+
+    <!-- Onboarding -->
+    <string name="btn_skip">تخطي</string>
+    <string name="btn_next">التالي</string>
+    <string name="btn_get_started">ابدأ الآن</string>
+    <string name="badge_manage_members">إدارة\nالأعضاء</string>
+    <string name="badge_fair_draw">سحب\nعادل</string>
+    <string name="badge_transparent">100%\nشفاف</string>
+
+    <string name="onboarding_title_1">أنشئ جمعيتك في دقيقة واحدة</string>
+    <string name="onboarding_desc_1">أضف الأعضاء، حدد الأهداف وأدر جمعيتك بكل سهولة.</string>
+
+    <string name="onboarding_title_2">طريقة أذكى لإدارة جمعيتك</string>
+    <string name="onboarding_highlight_2">جمعيتك</string>
+    <string name="onboarding_desc_2">جدول الاجتماعات، تابع المهام وابقَ منظماً دائماً.</string>
+
+    <string name="onboarding_title_3">قرعة عادلة في كل مرة</string>
+    <string name="onboarding_highlight_3">عادلة</string>
+    <string name="onboarding_desc_3">اسحب ورقة، اكشف الفائز وشارك النتيجة مع مجموعتك. بلا خلافات.</string>
+
+    <string name="onboarding_title_4">لا تفوّت موعد الدفع أبداً</string>
+    <string name="onboarding_highlight_4">الدفع</string>
+    <string name="onboarding_desc_4">تذكيرات، تتبع النشاط وجداول تبقي جمعيتك تسير بسلاسة.</string>
+
+    <!-- Premium Screen -->
+    <string name="kameti_book">دفتر الجمعية</string>
+    <string name="premium">بريميوم</string>
+    <string name="premium_subtitle">افتح المزيد من المزايا وأدر جمعيتك باحترافية.</string>
+    <string name="feature_1">جمعيات غير محدودة</string>
+    <string name="feature_2">إضافة أعضاء بلا حدود</string>
+    <string name="feature_3">نسخ احتياطي ومزامنة سحابية</string>
+    <string name="feature_4">بدون إعلانات ودعم أولوية</string>
+    <string name="monthly">شهري</string>
+    <string name="price_monthly">Rs 299</string>
+    <string name="per_month">/ شهر</string>
+    <string name="yearly">سنوي</string>
+    <string name="price_yearly">Rs 2,499</string>
+    <string name="per_year">/ سنة</string>
+    <string name="best_value">أفضل قيمة</string>
+    <string name="save_30">وفّر 30%</string>
+    <string name="start_premium">ابدأ بريميوم</string>
+    <string name="maybe_later">ربما لاحقاً</string>
+    <string name="premium_footer">استعادة المشتريات • الشروط • الخصوصية</string>
+    <string name="plan_yearly_label">سنوي (Rs 2,499)</string>
+    <string name="plan_monthly_label">شهري (Rs 299)</string>
+    <string name="subscribing_plan">جارٍ الاشتراك في الخطة %1$s…</string>
+
+    <!-- Main / Home Screen -->
+    <string name="welcome_back">مرحباً بعودتك!</string>
+    <string name="welcome_home">مرحباً بك في مدير الجمعيات!</string>
+    <string name="your_committees">جمعياتك</string>
+    <string name="home_empty_desc">ابدأ بإنشاء وإدارة جمعياتك مع قرعة عادلة ومتابعة المدفوعات.</string>
+    <string name="btn_create_committee">إنشاء جمعية جديدة</string>
+    <string name="change_language">تغيير اللغة</string>
+
+    <string name="collected_this_month">المحصّل هذا الشهر</string>
+    <string name="collected_amount_default">Rs 0</string>
+    <string name="active_committees_label">الجمعيات النشطة</string>
+    <string name="next_payment_label">الدفعة القادمة</string>
+    <string name="see_all">عرض الكل</string>
+    <string name="active">نشطة</string>
+    <string name="paid_suffix">%1$d%% مدفوع</string>
+
+    <!-- Bottom Navigation -->
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_committees">الجمعيات</string>
+    <string name="tab_calendar">التقويم</string>
+    <string name="tab_profile">الملف</string>
+
+    <!-- Screen 2: Empty Committees Screen -->
+    <string name="no_committees_yet">لا توجد جمعيات بعد</string>
+    <string name="empty_committees_desc">ابدأ جمعيتك الأولى\nوأدر أعضاءك بسهولة.</string>
+    <string name="btn_create_first_committee">أنشئ جمعيتك الأولى</string>
+
+    <!-- Screen 3: New Committee Screen -->
+    <string name="title_new_committee">جمعية جديدة</string>
+    <string name="committee_name_label">اسم الجمعية</string>
+    <string name="committee_name_hint">جمعية العائلة</string>
+    <string name="monthly_amount_label">المبلغ الشهري (Rs)</string>
+    <string name="monthly_amount_hint">10,000</string>
+    <string name="duration_months_label">المدة (بالأشهر)</string>
+    <string name="duration_months_hint">12</string>
+    <string name="start_date_label">تاريخ البدء</string>
+    <string name="start_date_hint">5 يناير 2027</string>
+    <string name="end_of_month_label">آخر موعد في الشهر</string>
+    <string name="end_of_month_hint">يوم 5 من كل شهر</string>
+    <string name="committee_type_label">نوع الجمعية</string>
+    <string name="members_label">الأعضاء</string>
+    <string name="btn_add_member">إضافة عضو</string>
+    <string name="member_name_hint">اسم العضو</string>
+    <string name="phone_optional_hint">الهاتف (اختياري)</string>
+    <string name="add_members_or_purpose">أضف أعضاء أو أضف الغرض</string>
+    <string name="btn_save_committee">حفظ الجمعية</string>
+    <string name="committee_saved">تم حفظ الجمعية بنجاح!</string>
+    <string name="fill_all_fields">يرجى إدخال اسم الجمعية والمبلغ</string>
+    <string name="valid_amount_error">أدخل مبلغاً أكبر من صفر</string>
+    <string name="valid_duration_error">أدخل مدة من 1 إلى 60 شهراً</string>
+    <string name="add_at_least_one_member">أضف عضواً واحداً على الأقل</string>
+    <string name="confirm_remove_member">إزالة %1$s من هذه الجمعية؟</string>
+    <string name="mark_as_paid">تحديد هذا الشهر كمدفوع؟</string>
+    <string name="mark_as_pending">تحديد هذا الشهر كمعلّق؟</string>
+    <string name="all_members_drawn">كل الأعضاء حصلوا على القرعة بالفعل.</string>
+    <string name="confirm_payout">تسجيل الصرف لـ %1$s عن %2$s؟ هذا يسجّل الصرف في التطبيق فقط ولا يحوّل أي أموال.</string>
+    <string name="payout_recorded">تم تسجيل الصرف لـ %1$s</string>
+    <string name="payout_already_recorded">تم تسجيل الصرف لهذا الشهر مسبقاً</string>
+    <string name="whatsapp_unavailable">لا يوجد تطبيق لإرسال هذا التذكير</string>
+    <string name="collection_open_winner">التحصيل مفتوح - فائز القرعة: %1$s</string>
+    <string name="winner_not_selected">لم يتم اختيار فائز</string>
+    <string name="payout_recorded_button">تم تسجيل الصرف</string>
+    <string name="amount_rs">Rs %1$s</string>
+    <string name="percent_value">%1$d%%</string>
+    <string name="paid_on_date">مدفوع · %1$s</string>
+    <string name="pending_payment">معلّق</string>
+    <string name="owes_amount">عليه Rs %1$s</string>
+    <string name="committee_not_found">تعذّر العثور على الجمعية</string>
+    <string name="add">إضافة</string>
+    <string name="remove">إزالة</string>
+    <string name="record_payout">تسجيل الصرف</string>
+    <string name="draw_winner_before_payout">اسحب فائز هذا الشهر قبل تسجيل الصرف</string>
+    <string name="share_payment_reminder">مشاركة تذكير الدفع</string>
+    <string name="qura_winner_title">فائز القرعة</string>
+    <string name="qura_winner_message">الفائز عن %1$s هو %2$s.</string>
+    <string name="winner_selected_button">الفائز: %1$s</string>
+    <string name="committee_card_details">Rs %1$s / شهر • %2$s</string>
+    <string name="qura_winner_subtitle">فائز قرعة هذا الشهر هو %1$s.</string>
+
+    <!-- Committee Details Screen & Sub-Tabs -->
+    <string name="total_pot_label">إجمالي المبلغ</string>
+    <string name="total_pot_value">Rs 120,000</string>
+    <string name="members_count_label">الأعضاء</string>
+    <string name="months_left_label">الأشهر المتبقية</string>
+    <string name="tab_members">الأعضاء</string>
+    <string name="tab_schedule">الجدول</string>
+    <string name="tab_hisaab">الحساب</string>
+    <string name="tab_qura">القرعة</string>
+
+    <string name="collection_open_banner">التحصيل مفتوح - فائز القرعة: الكل</string>
+    <string name="days_left_banner">باقي 5 أيام</string>
+    <string name="pending">معلّق</string>
+    <string name="paid">مدفوع</string>
+    <string name="add_member">+ إضافة عضو</string>
+    <string name="next_qura_draw">القرعة القادمة</string>
+    <string name="not_drawn_yet">لم تُسحب بعد</string>
+    <string name="winner_prefix">الفائز: %1$s</string>
+    <string name="this_month">هذا الشهر</string>
+    <string name="paid_stat_count">دفع %1$d من %2$d</string>
+    <string name="still_pending_count">%1$d ما زالوا معلّقين</string>
+    <string name="collected_stat_label">المحصّل</string>
+    <string name="pending_stat_label">المعلّق</string>
+    <string name="payout_stat_label">الصرف</string>
+    <string name="member_wise_hisaab">الحساب حسب العضو</string>
+    <string name="send_payout_to_winner">إرسال المبلغ للفائز</string>
+    <string name="qura_title">قرعة الحظ</string>
+    <string name="qura_subtitle">اسحب ورقة لتكشف فائز هذا الشهر!</string>
+    <string name="btn_draw_parchi">اسحب الورقة / القرعة</string>
+    <string name="select_language">اختر اللغة</string>
+    <string name="back">رجوع</string>
+    <string name="notifications">الإشعارات</string>
+    <!-- Reports -->
+    <string name="tab_reports">التقارير</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="monthly_collection">التحصيل الشهري</string>
+    <string name="legend_paid">مدفوع</string>
+    <string name="legend_pending">معلّق</string>
+    <string name="report_unit">%1$s · Rs</string>
+    <string name="paid_vs_pending">المدفوع مقابل المعلّق · %1$s</string>
+    <string name="paid_amount">مدفوع Rs %1$s</string>
+    <string name="pending_amount">معلّق Rs %1$s</string>
+    <string name="export_pdf">تصدير PDF</string>
+    <string name="share_image">مشاركة كصورة</string>
+    <string name="report_file_title">%1$s · تقرير</string>
+    <string name="report_generated">أُنشئ في %1$s</string>
+    <string name="export_failed">تعذّر إنشاء الملف</string>
+    <string name="choose_committee">اختر الجمعية</string>
+
+    <!-- Settings -->
+    <string name="your_plan">خطتك</string>
+    <string name="free_plan">الخطة المجانية</string>
+    <string name="go_premium">اشترك في بريميوم</string>
+    <string name="section_preferences">التفضيلات</string>
+    <string name="section_data">البيانات</string>
+    <string name="section_more">المزيد</string>
+    <string name="setting_language">اللغة</string>
+    <string name="setting_theme">المظهر</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="dark_theme_soon">المظهر الداكن قادم قريباً</string>
+    <string name="setting_notifications">الإشعارات</string>
+    <string name="notifications_on">تشغيل</string>
+    <string name="notifications_off">إيقاف</string>
+    <string name="setting_backup">النسخ الاحتياطي والاستعادة</string>
+    <string name="backup_never">أبداً</string>
+    <string name="backup_today">اليوم</string>
+    <string name="rate_app">قيّم التطبيق</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="privacy_soon">ستتوفر سياسة الخصوصية قريباً</string>
+    <string name="about">حول التطبيق</string>
+    <string name="about_message">%1$s\nالإصدار %2$s\n\nخطّط • أدِر • انمُ</string>
+    <string name="version_format">v%1$s</string>
+    <string name="ok">حسناً</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_status">حالة النسخ الاحتياطي</string>
+    <string name="backup_safe">بياناتك آمنة</string>
+    <string name="backup_none">لا توجد نسخة احتياطية بعد</string>
+    <string name="last_backup">آخر نسخة احتياطية</string>
+    <string name="saved_label">المحفوظ</string>
+    <string name="saved_summary">%1$d جمعيات • %2$s</string>
+    <string name="backup_now">نسخ احتياطي الآن</string>
+    <string name="backup_done">تم حفظ النسخة الاحتياطية</string>
+    <string name="auto_backup">نسخ احتياطي تلقائي</string>
+    <string name="auto_backup_desc">نسخ احتياطي تلقائي كل يوم</string>
+    <string name="premium_badge">بريميوم</string>
+    <string name="restore_from_backup">الاستعادة من نسخة احتياطية</string>
+    <string name="cloud">السحابة</string>
+    <string name="restore">استعادة</string>
+    <string name="backup_item_summary">%1$d جمعيات، %2$d أعضاء</string>
+    <string name="no_backups">لا توجد نسخ احتياطية بعد. اضغط \"نسخ احتياطي الآن\" لإنشاء واحدة.</string>
+    <string name="restore_from_file">الاستعادة من ملف</string>
+    <string name="restore_confirm_title">استعادة هذه النسخة؟</string>
+    <string name="restore_confirm_message">سيتم استبدال جمعياتك الحالية بالجمعيات الموجودة في هذه النسخة.</string>
+    <string name="restore_done">تمت استعادة النسخة الاحتياطية</string>
+    <string name="restore_failed">هذا الملف ليس نسخة احتياطية صالحة لتطبيق الجمعية</string>
+    <string name="share_backup">مشاركة النسخة الاحتياطية</string>
+    <string name="today_at">اليوم، %1$s</string>
+    <!-- Qura tab -->
+    <string name="committees_count">%1$d جمعيات</string>
+    <string name="qura_this_month">هذا الشهر · %1$s</string>
+    <string name="qura_ready">جاهز للسحب</string>
+    <string name="qura_in_draw">في القرعة</string>
+    <string name="qura_already_won">فاز سابقاً</string>
+    <string name="past_winners">الفائزون السابقون</string>
+    <string name="no_winners_yet">لم يتم سحب أي فائز بعد</string>
+    <string name="open_committee">فتح الجمعية</string>
+    <!-- Committee details -->
+    <string name="days_left">باقي %1$d أيام</string>
+    <string name="due_today">مستحق اليوم</string>
+    <string name="overdue">متأخر</string>
+    <string name="start_qura">ابدأ القرعة</string>
+    <string name="qura_done_for">تمت القرعة · %1$s</string>
+    <string name="drawn_in">سُحبت في %1$s</string>
+    <string name="month_number">الشهر %1$d</string>
+    <string name="month_label">الشهر %1$d · %2$s</string>
+    <string name="replay_result">إعادة عرض النتيجة</string>
+    <string name="collection_open_all">التحصيل مفتوح - فائز القرعة: الكل</string>
+
+    <!-- Qura draw / winner / share -->
+    <string name="qura_draw_title">سحب القرعة</string>
+    <string name="qura_draw_subtitle">%1$s · الشهر %2$d · %3$s</string>
+    <string name="who_in_draw">من في القرعة؟</string>
+    <string name="draw_left_won">باقي %1$d · فاز %2$d سابقاً</string>
+    <string name="drawing">جارٍ السحب…</string>
+    <string name="qura_winner_screen">فائز القرعة</string>
+    <string name="winner_label">الفائز</string>
+    <string name="receives_amount">يستلم %1$s</string>
+    <string name="winner_confirm_note">بعد التأكيد، سيتم تحديد %1$s كفائز ويُفتح التحصيل للجميع.</string>
+    <string name="winner_confirmed_note">فاز %1$s بقرعة %2$s.</string>
+    <string name="save_as_video">حفظ كفيديو</string>
+    <string name="share_on_whatsapp">مشاركة على WhatsApp</string>
+    <string name="confirm_winner">تأكيد الفائز</string>
+    <string name="share_result">مشاركة النتيجة</string>
+    <string name="saving">جارٍ الحفظ…</string>
+    <string name="video_saved">تم حفظ الفيديو في مجلد الأفلام</string>
+    <string name="image_saved">تم الحفظ في المعرض</string>
+    <string name="save_failed">تعذّر الحفظ. حاول مرة أخرى.</string>
+    <string name="storage_permission_needed">يلزم إذن التخزين للحفظ</string>
+    <string name="share_qura_result">مشاركة نتيجة القرعة</string>
+    <string name="qura_draw_caps">سحب القرعة</string>
+    <string name="message_label">الرسالة</string>
+    <string name="send_to">إرسال إلى</string>
+    <string name="save_to_gallery">حفظ في المعرض</string>
+    <string name="more_apps">تطبيقات أخرى</string>
+    <string name="result_message">%1$s، قرعة %2$s: الفائز هو %3$s وسيستلم %4$s.</string>
+    <string name="month_year_index">%1$s · الشهر %2$d</string>
+
+    <!-- Remind sheet -->
+    <string name="remind_name">تذكير %1$s</string>
+    <string name="pending_due">معلّق · %1$s · مستحق %2$s</string>
+    <string name="message_editable">الرسالة (يمكنك تعديلها)</string>
+    <string name="tone_friendly">ودّي</string>
+    <string name="tone_polite">مهذّب</string>
+    <string name="tone_urgent">عاجل</string>
+    <string name="tone_urdu">أردو</string>
+    <string name="send_on_whatsapp">إرسال على WhatsApp</string>
+    <string name="members_still_pending">%1$d أعضاء ما زالوا معلّقين</string>
+    <string name="pending_names_more">%1$s و%2$d آخرون</string>
+    <string name="remind_all">تذكير الجميع</string>
+    <string name="close">إغلاق</string>
+
+    <!-- Reminders screen -->
+    <string name="reminders_title">التذكيرات</string>
+    <string name="preview_caps">معاينة</string>
+    <string name="reminder_word">تذكير</string>
+    <string name="now_label">الآن</string>
+    <string name="reminder_preview_title">موعد دفع الجمعية غداً</string>
+    <string name="reminder_preview_body">%1$s · %2$s · مستحق %3$s</string>
+    <string name="remind_before">ذكّرني قبل الموعد النهائي</string>
+    <string name="two_days_before">قبل يومين</string>
+    <string name="two_days_desc">تذكير لطيف للاستعداد</string>
+    <string name="one_day_before">قبل يوم واحد</string>
+    <string name="one_day_desc">آخر تذكير قبل الموعد</string>
+    <string name="qura_day">يوم القرعة (للمسؤول)</string>
+    <string name="qura_day_desc">تنبيه في يوم الموعد النهائي</string>
+    <string name="reminder_time">وقت التذكير</string>
+    <string name="same_time">نفس الوقت لكل التذكيرات</string>
+    <string name="save_reminders">حفظ التذكيرات</string>
+    <string name="reminders_saved">تم حفظ التذكيرات</string>
+    <string name="reminders_need_permission">اسمح بالإشعارات لتلقي التذكيرات</string>
+    <string name="notif_due_in_days">الدفع مستحق خلال %1$d أيام</string>
+    <string name="notif_due_tomorrow">الدفع مستحق غداً</string>
+    <string name="notif_due_today">يوم القرعة: الدفع مستحق اليوم</string>
+    <string name="reminder_channel">تذكيرات الدفع</string>
+    <!-- Empty members / dialogs / offline -->
+    <string name="no_members_yet">لا يوجد أعضاء بعد</string>
+    <string name="no_members_desc">أضف الأشخاص المشاركين في هذه الجمعية. لا يوجد حد لعدد الأعضاء.</string>
+    <string name="add_first_member">أضف أول عضو</string>
+    <string name="add_many_at_once">إضافة عدة أعضاء معاً</string>
+    <string name="add_many_title">إضافة عدة أعضاء</string>
+    <string name="add_many_message">اكتب اسماً واحداً في كل سطر.</string>
+    <string name="add_many_hint">أحمد\nسناء\nبلال</string>
+    <string name="members_added">تمت إضافة %1$d أعضاء</string>
+    <string name="remove_member_title">إزالة %1$s؟</string>
+    <string name="remove_member_message">ستتم إزالة %1$s من %2$s وحذف سجلات الدفع الخاصة به.</string>
+    <string name="mark_paid_title">تحديد %1$s كمدفوع؟</string>
+    <string name="mark_pending_title">تحديد %1$s كمعلّق؟</string>
+    <string name="mark_paid_message">سيتم تسجيل دفعة هذا الشهر بقيمة %1$s بتاريخ اليوم.</string>
+    <string name="mark_pending_message">سيتم حذف الدفعة المسجلة لهذا الشهر.</string>
+    <string name="mark_paid_action">تحديد كمدفوع</string>
+    <string name="mark_pending_action">تحديد كمعلّق</string>
+    <string name="record_payout_title">تسجيل الصرف؟</string>
+    <string name="no_internet_title">لا يوجد اتصال بالإنترنت</string>
+    <string name="no_internet_message">النسخ الاحتياطي والاستعادة يحتاجان إلى الإنترنت. جمعياتك وتذكيراتك تعمل بدون اتصال.</string>
+    <string name="try_again">حاول مرة أخرى</string>
+    <string name="continue_offline">المتابعة بدون اتصال</string>
+    <string name="still_offline">ما زلت غير متصل</string>
+    <!-- Manage members / start qura / payout -->
+    <string name="paused">متوقف</string>
+    <string name="manage_members">إدارة</string>
+    <string name="members_title">الأعضاء</string>
+    <string name="mark_selected_active">تفعيل المحددين</string>
+    <string name="pause_selected">إيقاف المحددين (%1$d)</string>
+    <string name="delete_selected">حذف المحددين (%1$d)</string>
+    <string name="select_members_first">حدد الأعضاء أولاً</string>
+    <string name="members_marked_active">تم تفعيل %1$d أعضاء</string>
+    <string name="members_paused">تم إيقاف %1$d أعضاء</string>
+    <string name="delete_members_title">حذف %1$d أعضاء؟</string>
+    <string name="delete_members_message">ستتم إزالتهم من %1$s وحذف سجلات الدفع الخاصة بهم.</string>
+    <string name="delete">حذف</string>
+    <string name="start_qura_title">بدء القرعة لـ %1$s؟</string>
+    <string name="start_qura_message">سيتم اختيار فائز عشوائياً من جميع الأعضاء النشطين. ستُحفظ النتيجة في الجمعية.</string>
+    <string name="start_draw">ابدأ السحب</string>
+    <string name="payout_to_winner">الصرف للفائز</string>
+    <string name="winner_month_line">الفائز · الشهر %1$d · %2$s</string>
+    <string name="full_settlement">المبلغ الكامل المستحق لهذا الشهر</string>
+    <string name="receives">يستلم</string>
+    <string name="collected_label">المحصّل</string>
+    <string name="pending_label">المعلّق</string>
+    <string name="key_information">معلومات مهمة</string>
+    <string name="key_information_text">سيستلم %1$s المبلغ الكامل %2$s (المحصّل + المعلّق) حسب قواعد الجمعية.</string>
+    <string name="payout_history_note">سيُسجَّل الصرف في سجل الجمعية لجميع الأعضاء.</string>
+    <string name="pay_now">ادفع الآن (%1$s)</string>
+    <string name="add_to_pending_members">إضافة إلى الأعضاء المعلّقين</string>
+    <string name="payout_kept_pending">تم إبقاء الصرف معلّقاً. يمكنك دفع %1$s لاحقاً من الحساب.</string>
+    <string name="payout_recorded_title">تم تسجيل الصرف</string>
+    <string name="amount_paid_to">تم دفع %1$s إلى %2$s</string>
+    <string name="payout_recorded_message">تم تسجيل مستحقات %1$s في سجل الجمعية. يمكن لجميع الأعضاء رؤية هذا التحديث الآن.</string>
+    <string name="share_receipt_whatsapp">مشاركة الإيصال على WhatsApp</string>
+    <string name="back_to_qura">العودة إلى القرعة</string>
+    <string name="payout_receipt">إيصال الصرف\n%1$s · الشهر %2$d (%3$s)\nالمستلم: %4$s\nالمبلغ: %5$s\nالتاريخ: %6$s</string>
+    <string name="draw_winner_first_title">لا يوجد فائز بعد</string>
+    <string name="no_committees_desc">أنشئ جمعيتك الأولى وأضف أعضاءها للبدء.</string>
+    <string name="create_first_committee">أنشئ أول جمعية</string>
+    <string name="committee_name_required">أدخل اسم الجمعية</string>
+    <string name="next_payment_short">القادم: %1$s</string>
+    <string-array name="committee_types">
+        <item>رعاية الأسرة</item>
+        <item>ادخار</item>
+        <item>العمل</item>
+        <item>المجتمع</item>
+        <item>أخرى</item>
+    </string-array>
+    <string name="parchi_says">الورقة تقول</string>
+    <string name="qura_complete">اكتملت القرعة</string>
+    <string name="save">حفظ</string>
+    <string name="set_winner_title">من استلم الشهر %1$d (%2$s)؟</string>
+    <string name="winner_recorded">تم تسجيل %1$s للشهر %2$d</string>
+    <string name="due_day_each_month">اليوم %1$s من كل شهر</string>
+    <string name="setting_color_theme">لون السمة</string>
+    <string name="theme_navy_gold">كحلي ملكي وذهبي</string>
+    <string name="theme_purple_rose">بنفسجي وذهبي وردي</string>
+    <string name="theme_emerald">أخضر زمردي</string>
+    <string name="theme_royal_silver">أزرق ملكي وفضي</string>
+    <string name="theme_sunset_red">أحمر الغروب وذهبي</string>
+    <string name="theme_cream_champagne">كريمي وذهبي شمبانيا</string>
+</resources>

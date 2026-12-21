@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_47sdp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/_12sdp">
+
+    <FrameLayout
+        android:id="@+id/layoutAvatar"
+        android:layout_width="@dimen/_28sdp"
+        android:layout_height="@dimen/_28sdp"
+        android:background="@drawable/bg_avatar_yellow">
+
+        <TextView
+            android:id="@+id/tvInitial"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="sans-serif"
+            android:textColor="?attr/brand900"
+            android:textSize="@dimen/_12ssp"
+            android:textStyle="bold"
+            tools:text="A" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvWinnerName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif"
+        android:maxLines="1"
+        android:textColor="@color/text_dark"
+        android:textSize="@dimen/_13ssp"
+        android:textStyle="bold"
+        tools:text="Ahmed" />
+
+    <TextView
+        android:id="@+id/tvWinnerMonth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_chip_cloud"
+        android:fontFamily="sans-serif-medium"
+        android:paddingHorizontal="@dimen/_8sdp"
+        android:paddingVertical="@dimen/_3sdp"
+        android:textColor="?attr/appInkBrand"
+        android:textSize="@dimen/_10ssp"
+        tools:text="Jan 2027" />
+</LinearLayout>
